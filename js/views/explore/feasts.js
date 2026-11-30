@@ -16,7 +16,8 @@
  * dates each feast falls on (feast-calendar.js), a table of all of them, and
  * the sources.
  *
- * Content: data/study/explore/feasts.json. Pictures: img/feasts/.
+ * Content: data/study/explore/feasts.json, in English and Russian (the
+ * Russian quotes the Synodal translation). Pictures: img/feasts/.
  * ?part=<feast> keeps the choice in the URL.
  */
 import { chapterTitle, getLanguage, t } from '../../i18n.js';
@@ -276,10 +277,10 @@ export function renderFeasts({ data, partId, onChange, passageText }) {
         'li',
         { class: 'fe-month' },
         el('p', { class: 'fe-month-n' }, t('feasts.month'), el('span', {}, month.n)),
-        el('p', { class: 'fe-month-names' }, month.names.map((name, i) => [i ? ' · ' : '', el('b', {}, name.later ? `${name.name}*` : name.name), name.ref && [' ', el('span', { class: 'rv-part-refs' }, richHtml(localize(name.ref)))]])),
+        el('p', { class: 'fe-month-names' }, month.names.map((name, i) => [i ? ' · ' : '', el('b', {}, name.later ? `${localize(name.name)}*` : localize(name.name)), name.ref && [' ', el('span', { class: 'rv-part-refs' }, richHtml(localize(name.ref)))]])),
         el('p', { class: 'fe-month-modern' }, localize(month.modern)),
         el('p', { class: 'fe-month-season' }, localize(month.season)),
-        month.feasts.length ? el('ul', { role: 'list' }, month.feasts.map((entry) => el('li', {}, feastButton(entry.id, el('b', {}, entry.day), el('span', {}, localize(entry.title)))))) : el('p', { class: 'fe-month-none' }, t('feasts.noFeast')),
+        month.feasts.length ? el('ul', { role: 'list' }, month.feasts.map((entry) => el('li', {}, feastButton(entry.id, el('b', {}, localize(entry.day)), el('span', {}, localize(entry.title)))))) : el('p', { class: 'fe-month-none' }, t('feasts.noFeast')),
       ),
     ),
   );
@@ -292,6 +293,8 @@ export function renderFeasts({ data, partId, onChange, passageText }) {
   const later = el('button', { type: 'button', class: 'statue-pager-button', 'aria-label': t('feasts.laterLabel') }, `${t('feasts.later')} →`);
   const dateRows = el('tbody');
   const moons = el('p', { class: 'statue-intro fe-moons' });
+  // "14 Nisan" with the month's name in the interface language.
+  const jewishDate = (text) => text.replace(/[A-Z][a-z]+(?: II)?$/, (month) => t(`feasts.jewishMonth.${month}`));
   function drawYear() {
     const calendar = feastYear(year);
     const now = today();
@@ -310,7 +313,7 @@ export function renderFeasts({ data, partId, onChange, passageText }) {
           { 'data-state': state },
           el('th', { scope: 'row' }, feastButton(row.id, t(`feasts.name.${row.name}`)), state === 'now' || state === 'next' ? el('span', { class: 'fe-flag' }, t(`feasts.${state}`)) : null),
           el('td', {}, t(`feasts.date.${row.name}`)),
-          el('td', {}, row.jewishDate),
+          el('td', {}, jewishDate(row.jewishDate)),
           el('td', {}, formatSpan(row.from, row.to, locale())),
         );
       }),

@@ -77,7 +77,7 @@ test('every verse link exists and every tag is one the page renders', () => {
   const ALLOWED = /^<\/?(b|i|cite)>$|^<\/(a|span)>$|^<a data-ref="[1-3]?[A-Z]{2,3} \d+:\d+(-(\d+:)?\d+)?">$|^<span class="cite-ref">$|^<a class="cite-ref" data-work="[a-z0-9-]+" data-part="\d+">$/;
   const problems = [];
   for (const [path, text] of strings(page)) {
-    if (/\.(src|thumb|href|id|verse|kind|level|day|name|jewishDate)$/.test(path)) continue;
+    if (/\.(src|thumb|href|id|verse|kind|level)$/.test(path)) continue;
     for (const tag of text.match(/<[^>]+>/g) ?? []) if (!ALLOWED.test(tag)) problems.push(`${path}: tag ${tag} isn't allowed`);
     for (const [, text2] of text.matchAll(/data-ref="([^"]+)"/g)) {
       const ref = parseRef(text2);
@@ -91,6 +91,24 @@ test('every verse link exists and every tag is one the page renders', () => {
   }
   assert.deepEqual(problems, []);
   for (const feast of page.feasts) assert.ok(parseRef(feast.verse).verse <= versesIn(parseRef(feast.verse).book, parseRef(feast.verse).chapter), feast.id);
+});
+
+test('every text has Russian, with the same markup as the English', () => {
+  const CYRILLIC = /[А-Яа-яЁё]/;
+  const tags = (html) => (html.match(/<[^>]+>/g) ?? []).join('');
+  const problems = [];
+  const walk = (value, path) => {
+    if (Array.isArray(value)) value.forEach((item, i) => walk(item, `${path}[${i}]`));
+    else if (value && typeof value === 'object') {
+      if (typeof value.en === 'string') {
+        // A string of references or figures alone may be the same in both languages.
+        if (typeof value.ru !== 'string' || !(CYRILLIC.test(value.ru) || !/[A-Za-z]{3}/.test(value.en.replace(/<[^>]+>/g, '')))) problems.push(`${path}.ru is missing or not in Russian`);
+        else if (tags(value.ru) !== tags(value.en)) problems.push(`${path}: English and Russian markup differ`);
+      } else for (const [key, item] of Object.entries(value)) walk(item, `${path}.${key}`);
+    }
+  };
+  walk(page, 'page');
+  assert.deepEqual(problems, []);
 });
 
 test('the calendar, the table and the sources point at real feasts and safe addresses', () => {
@@ -139,6 +157,7 @@ test('the date finder matches published dates', () => {
 test('the labels exist in English and Russian', () => {
   const keys = Object.keys(en.strings ?? en).filter((key) => key.startsWith('feasts.'));
   assert.ok(keys.length > 50);
+  for (const row of feastYear(2026).rows) assert.ok(keys.includes(`feasts.jewishMonth.${row.jewishDate.match(/[A-Z][a-z]+(?: II)?$/)[0]}`), row.jewishDate);
   for (const row of feastYear(2026).rows) for (const prefix of ['feasts.name.', 'feasts.date.']) assert.ok(keys.includes(prefix + row.name), prefix + row.name);
   const russian = ru.strings ?? ru;
   for (const key of keys) assert.match(russian[key] ?? '', /[А-Яа-яЁё]/, key);
