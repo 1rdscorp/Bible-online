@@ -47,6 +47,38 @@
     "REV 17",
     "REV 19"
    ]
+  },
+  {
+   "id": "feasts",
+   "file": "explore/feasts.json",
+   "icon": "calendar",
+   "title": {
+    "en": "The Feasts of the Bible",
+    "ru": "Праздники Библии"
+   },
+   "summary": {
+    "en": "The Sabbath, Passover, Pentecost, the Day of Atonement, Tabernacles and the rest: fifteen pictures with numbered points, what the Old and New Testaments say about each, Ellen G. White’s comments, and the dates each falls on.",
+    "ru": "Суббота, Пасха, Пятидесятница, День очищения, Кущи и другие: пятнадцать рисунков с пронумерованными деталями, слова Ветхого и Нового Завета о каждом, комментарии Эллен Г. Уайт и даты каждого праздника. Текст страницы пока только на английском."
+   },
+   "books": [
+    "LEV",
+    "EXO",
+    "NUM",
+    "DEU",
+    "EST",
+    "ZEC"
+   ],
+   "chapters": [
+    "LEV 23",
+    "LEV 16",
+    "LEV 25",
+    "EXO 12",
+    "NUM 28",
+    "NUM 29",
+    "DEU 16",
+    "EST 9",
+    "ZEC 8"
+   ]
   }
  ]
 }

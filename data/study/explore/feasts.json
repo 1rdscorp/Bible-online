@@ -1,0 +1,3543 @@
+{
+ "formatVersion": 1,
+ "id": "feasts",
+ "title": {
+  "en": "The Feasts of the Bible"
+ },
+ "eyebrow": {
+  "en": "Genesis to John · fifteen plates"
+ },
+ "summary": {
+  "en": "Every Jewish holy day, feast and fast named in Scripture, with what the Law commands, how Israel kept it, where it appears in the New Testament, and what Ellen G. White wrote about it."
+ },
+ "banner": {
+  "src": "img/feasts/hero.webp",
+  "width": 1600,
+  "height": 873,
+  "alt": {
+   "en": "A painted overview of the feasts of the Bible, from the Sabbath to Tabernacles."
+  }
+ },
+ "list": [
+  {
+   "en": "<a data-ref=\"LEV 23:1\">Leviticus 23</a> calls these days “the feasts of the LORD.” The Hebrew word is <i>mo‘ed</i>, an appointed time. The chapter lists the weekly Sabbath and then the yearly feasts, usually counted as seven. <a data-ref=\"NUM 28:1\">Numbers 28</a> adds the New Moon, and <a data-ref=\"LEV 25:1\">Leviticus 25</a> the Sabbath year and the Jubilee."
+  },
+  {
+   "en": "Purim and the Feast of Dedication were added centuries later. Zechariah names four fasts kept after Jerusalem fell. The months are counted from spring (<a data-ref=\"EXO 12:2\">Exod 12:2</a>), and each day begins at sunset (<a data-ref=\"LEV 23:32\">Lev 23:32</a>)."
+  }
+ ],
+ "about": [
+  {
+   "en": "Ellen G. White (1827–1915) was a founder of the Seventh-day Adventist Church. She reads the yearly feasts as pictures of Christ’s work and holds that the seventh-day Sabbath is still binding. Other Christian traditions, and Jewish tradition, read these days differently. Each plate reports her comments, with book and page, and says so where none was found."
+  }
+ ],
+ "kinds": {
+  "law": {
+   "en": "Commanded in the Law of Moses"
+  },
+  "later": {
+   "en": "Added later in Israel’s history"
+  },
+  "passing": {
+   "en": "Named in passing"
+  }
+ },
+ "pilgrim": {
+  "en": "Pilgrim feast"
+ },
+ "levels": {
+  "detail": {
+   "en": "White explains it in detail"
+  },
+  "brief": {
+   "en": "White touches on it"
+  },
+  "none": {
+   "en": "No direct comment found"
+  }
+ },
+ "feasts": [
+  {
+   "id": "sabbath",
+   "level": "detail",
+   "kind": "law",
+   "pilgrim": false,
+   "verse": "LEV 23:3",
+   "title": {
+    "en": "The Sabbath"
+   },
+   "short": {
+    "en": "Sabbath"
+   },
+   "chapter": {
+    "en": "Leviticus 23:3"
+   },
+   "name": {
+    "en": "Hebrew <i>Shabbat</i>, “rest”"
+   },
+   "when": {
+    "en": "Every seventh day, from evening to evening"
+   },
+   "where": {
+    "en": "<a data-ref=\"GEN 2:2-3\">Gen 2:2–3</a>; <a data-ref=\"EXO 16:22-30\">Exod 16:22–30</a>; <a data-ref=\"EXO 20:8-11\">20:8–11</a>; <a data-ref=\"EXO 31:12-17\">31:12–17</a>; <a data-ref=\"LEV 23:3\">Lev 23:3</a>; <a data-ref=\"NUM 28:9-10\">Num 28:9–10</a>; <a data-ref=\"DEU 5:12-15\">Deut 5:12–15</a>; <a data-ref=\"NEH 13:15-22\">Neh 13:15–22</a>; <a data-ref=\"ISA 58:13-14\">Isa 58:13–14</a>; <a data-ref=\"MRK 2:27-28\">Mark 2:27–28</a>; <a data-ref=\"LUK 4:16\">Luke 4:16</a>"
+   },
+   "summary": {
+    "en": "The seventh day of every week, a day of rest and holy assembly. It stands first in the list of appointed times in Leviticus 23."
+   },
+   "picture": {
+    "en": "Sunset over a walled city with its gate shut. An ox and a donkey rest by an idle plough, bowls of manna stand on the ground and twelve loaves lie on a table."
+   },
+   "parts": [
+    {
+     "at": [
+      312,
+      50
+     ],
+     "title": {
+      "en": "The seventh day"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 2:2-3\">Gen 2:2–3</a>; <a data-ref=\"EXO 20:11\">Exod 20:11</a>"
+     },
+     "text": {
+      "en": "Six days of work and then a day set apart. God rested on the seventh day of creation, blessed it and made it holy."
+     }
+    },
+    {
+     "at": [
+      138,
+      158
+     ],
+     "title": {
+      "en": "From evening to evening"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 1:5\">Gen 1:5</a>; <a data-ref=\"LEV 23:32\">Lev 23:32</a>; <a data-ref=\"MRK 1:32\">Mark 1:32</a>"
+     },
+     "text": {
+      "en": "Days in Scripture run from sunset to sunset. When the Sabbath ended “at even, when the sun did set,” people brought their sick to Jesus."
+     }
+    },
+    {
+     "at": [
+      359,
+      355
+     ],
+     "title": {
+      "en": "A double portion of manna"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EXO 16:22-30\">Exod 16:22–30</a>"
+     },
+     "text": {
+      "en": "On the sixth day twice as much manna fell, and none fell on the seventh. This is the first place the Bible uses the word Sabbath."
+     }
+    },
+    {
+     "at": [
+      525,
+      270
+     ],
+     "title": {
+      "en": "The showbread"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 24:5-9\">Lev 24:5–9</a>"
+     },
+     "text": {
+      "en": "Every Sabbath twelve fresh loaves were set in two rows on the golden table, with frankincense on each row."
+     }
+    },
+    {
+     "at": [
+      295,
+      274
+     ],
+     "title": {
+      "en": "The plough left idle"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EXO 20:10\">Exod 20:10</a>; <a data-ref=\"EXO 23:12\">23:12</a>; <a data-ref=\"EXO 34:21\">34:21</a>"
+     },
+     "text": {
+      "en": "Rest was for everyone: sons and daughters, servants, strangers, the ox and the ass. It held even “in earing time and in harvest.”"
+     }
+    },
+    {
+     "at": [
+      478,
+      147
+     ],
+     "title": {
+      "en": "The gates shut"
+     },
+     "refs": {
+      "en": "<a data-ref=\"NEH 13:15-22\">Neh 13:15–22</a>; <a data-ref=\"JER 17:21-27\">Jer 17:21–27</a>"
+     },
+     "text": {
+      "en": "Nehemiah closed the gates of Jerusalem as it grew dark before the Sabbath, to stop the traders. Jeremiah had warned against carrying burdens through them."
+     }
+    }
+   ],
+   "columns": [
+    {
+     "title": {
+      "en": "In the Old Testament"
+     },
+     "text": [
+      {
+       "en": "The Sabbath is older than Israel in the Bible’s own telling. It is set at creation (<a data-ref=\"GEN 2:2-3\">Gen 2:2–3</a>), appears with the manna before Sinai (<a data-ref=\"EXO 16:1\">Exod 16</a>), and is the fourth of the Ten Commandments (<a data-ref=\"EXO 20:8-11\">Exod 20:8–11</a>)."
+      },
+      {
+       "en": "The two versions of the commandment give two reasons. Exodus points to creation. Deuteronomy points to the rescue from slavery in Egypt (<a data-ref=\"DEU 5:15\">Deut 5:15</a>)."
+      },
+      {
+       "en": "It is called a sign between God and Israel (<a data-ref=\"EXO 31:13-17\">Exod 31:13–17</a>; <a data-ref=\"EZK 20:12\">Ezek 20:12</a>, <a data-ref=\"EZK 20:20\">20</a>). Two more lambs were offered on it besides the daily offering (<a data-ref=\"NUM 28:9-10\">Num 28:9–10</a>). Isaiah calls it “a delight” (<a data-ref=\"ISA 58:13\">Isa 58:13</a>) and looks ahead to all flesh worshipping “from one sabbath to another” (<a data-ref=\"ISA 66:23\">Isa 66:23</a>)."
+      }
+     ]
+    },
+    {
+     "title": {
+      "en": "In the New Testament"
+     },
+     "text": [
+      {
+       "en": "Jesus went to the synagogue on the Sabbath, “as his custom was” (<a data-ref=\"LUK 4:16\">Luke 4:16</a>). He healed on it and was challenged for it (<a data-ref=\"MRK 3:1-6\">Mark 3:1–6</a>; <a data-ref=\"LUK 13:10-17\">Luke 13:10–17</a>; <a data-ref=\"JHN 5:1-18\">John 5:1–18</a>; <a data-ref=\"JHN 9:14\">9:14</a>)."
+      },
+      {
+       "en": "He said, “The sabbath was made for man, and not man for the sabbath: therefore the Son of man is Lord also of the sabbath” (<a data-ref=\"MRK 2:27-28\">Mark 2:27–28</a>)."
+      },
+      {
+       "en": "The women rested after the crucifixion “according to the commandment” (<a data-ref=\"LUK 23:56\">Luke 23:56</a>). Paul reasoned in the synagogues on the Sabbath in city after city (<a data-ref=\"ACT 13:14\">Acts 13:14</a>, <a data-ref=\"ACT 13:42-44\">42–44</a>; <a data-ref=\"ACT 17:2\">17:2</a>; <a data-ref=\"ACT 18:4\">18:4</a>). Hebrews says, “There remaineth therefore a rest to the people of God” (<a data-ref=\"HEB 4:9\">Heb 4:9</a>)."
+      }
+     ]
+    }
+   ],
+   "white": [
+    {
+     "en": "She traces the Sabbath to Eden, before there was a Hebrew nation. God rested on the seventh day, blessed it, and gave it to Adam as a memorial of creation <span class=\"cite-ref\">DA 281</span>. She writes that God saw a Sabbath was “essential for man, even in Paradise,” and that it was given to all mankind, with nothing in it that was a shadow of things to come or limited to one people <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"2\">PP 47–48</a>."
+    },
+    {
+     "en": "Because Christ made all things, she calls the Sabbath a sign of His power to create and to make holy. It is the Lord’s day and belongs to Him <span class=\"cite-ref\">DA 288</span>. In the grainfield and the synagogue Jesus set aside the rabbis’ rules but kept the commandment. Works of need and mercy fit the day <span class=\"cite-ref\">DA 284–287</span>."
+    },
+    {
+     "en": "Here she parts from most other Christians. She holds that the seventh-day Sabbath is still binding, like the rest of the Ten Commandments <span class=\"cite-ref\">DA 283</span>. Jesus rested in the tomb over the Sabbath, and she expects the day to be kept on the new earth <span class=\"cite-ref\">DA 769–770</span> <span class=\"cite-ref\">6T 368</span>."
+    }
+   ],
+   "today": {
+    "en": "Shabbat, from Friday sunset to Saturday nightfall."
+   },
+   "image": {
+    "src": "img/feasts/sabbath.webp",
+    "width": 1600,
+    "height": 1020,
+    "thumb": "img/feasts/sabbath-thumb.webp"
+   }
+  },
+  {
+   "id": "passover",
+   "level": "detail",
+   "kind": "law",
+   "pilgrim": false,
+   "verse": "EXO 12:13",
+   "title": {
+    "en": "The Passover"
+   },
+   "short": {
+    "en": "Passover"
+   },
+   "chapter": {
+    "en": "Exodus 12"
+   },
+   "name": {
+    "en": "Hebrew <i>Pesach</i>, “passing over”"
+   },
+   "when": {
+    "en": "14th day of the first month, in the evening"
+   },
+   "where": {
+    "en": "<a data-ref=\"EXO 12:1-28\">Exod 12:1–28</a>, <a data-ref=\"EXO 12:43-51\">43–51</a>; <a data-ref=\"LEV 23:5\">Lev 23:5</a>; <a data-ref=\"NUM 9:1-14\">Num 9:1–14</a>; <a data-ref=\"NUM 28:16\">28:16</a>; <a data-ref=\"DEU 16:1-8\">Deut 16:1–8</a>; <a data-ref=\"JOS 5:10-11\">Josh 5:10–11</a>; <a data-ref=\"2KI 23:21-23\">2 Kgs 23:21–23</a>; <a data-ref=\"2CH 30:1\">2 Chr 30</a>; <a data-ref=\"2CH 35:1-19\">35:1–19</a>; <a data-ref=\"EZR 6:19-22\">Ezra 6:19–22</a>; <a data-ref=\"LUK 2:41-42\">Luke 2:41–42</a>; <a data-ref=\"LUK 22:7-20\">22:7–20</a>; <a data-ref=\"JHN 2:13\">John 2:13</a>; <a data-ref=\"JHN 6:4\">6:4</a>; <a data-ref=\"JHN 11:55\">11:55</a>; <a data-ref=\"1CO 5:7\">1 Cor 5:7</a>"
+   },
+   "summary": {
+    "en": "The night God passed over the houses marked with the blood of a lamb and brought Israel out of Egypt."
+   },
+   "picture": {
+    "en": "A mud-brick house at night under a full moon, blood on its doorposts and lintel. A lamb is tied by the door, with a basin and hyssop, flat bread, a staff and sandals."
+   },
+   "parts": [
+    {
+     "at": [
+      76,
+      276
+     ],
+     "title": {
+      "en": "The lamb"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EXO 12:3-6\">Exod 12:3–6</a>, <a data-ref=\"EXO 12:46\">46</a>"
+     },
+     "text": {
+      "en": "A male of the first year, without blemish, chosen on the tenth day and kept until the fourteenth. Not one of its bones was to be broken."
+     }
+    },
+    {
+     "at": [
+      254,
+      90
+     ],
+     "title": {
+      "en": "Blood on the doorposts"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EXO 12:7\">Exod 12:7</a>, <a data-ref=\"EXO 12:13\">13</a>, <a data-ref=\"EXO 12:23\">23</a>"
+     },
+     "text": {
+      "en": "The blood was put on the two side posts and on the lintel of each house. Where the LORD saw it, the destroyer did not enter."
+     }
+    },
+    {
+     "at": [
+      386,
+      322
+     ],
+     "title": {
+      "en": "Hyssop and the basin"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EXO 12:22\">Exod 12:22</a>"
+     },
+     "text": {
+      "en": "A bunch of hyssop was dipped in the blood in the basin and struck on the doorway. No one was to go out of the house until morning."
+     }
+    },
+    {
+     "at": [
+      482,
+      240
+     ],
+     "title": {
+      "en": "Roast lamb, unleavened bread, bitter herbs"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EXO 12:8-10\">Exod 12:8–10</a>"
+     },
+     "text": {
+      "en": "The lamb was roasted whole with fire and eaten that night with unleavened bread and bitter herbs. Nothing was left until morning."
+     }
+    },
+    {
+     "at": [
+      538,
+      214
+     ],
+     "title": {
+      "en": "Staff and sandals"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EXO 12:11\">Exod 12:11</a>"
+     },
+     "text": {
+      "en": "They ate dressed for the road: loins girded, shoes on their feet and staff in hand. “Ye shall eat it in haste: it is the LORD’S passover.”"
+     }
+    },
+    {
+     "at": [
+      552,
+      110
+     ],
+     "title": {
+      "en": "The moon of the fourteenth"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EXO 12:2\">Exod 12:2</a>, <a data-ref=\"EXO 12:6\">6</a>; <a data-ref=\"LEV 23:5\">Lev 23:5</a>"
+     },
+     "text": {
+      "en": "The month of the Exodus became the first month of the year. The lamb was killed on its fourteenth day “in the evening,” when the moon is full."
+     }
+    }
+   ],
+   "columns": [
+    {
+     "title": {
+      "en": "In the Old Testament"
+     },
+     "text": [
+      {
+       "en": "Passover is the first of the yearly appointed times (<a data-ref=\"LEV 23:5\">Lev 23:5</a>). It remembers the tenth plague and the Exodus, and each generation was to explain it to its children (<a data-ref=\"EXO 12:26-27\">Exod 12:26–27</a>)."
+      },
+      {
+       "en": "Anyone unclean or away on a journey could keep it a month later, on the fourteenth day of the second month (<a data-ref=\"NUM 9:6-13\">Num 9:6–13</a>). Hezekiah used that provision for the whole nation (<a data-ref=\"2CH 30:2\">2 Chr 30:2</a>, <a data-ref=\"2CH 30:15\">15</a>)."
+      },
+      {
+       "en": "Scripture records Passovers at Sinai (<a data-ref=\"NUM 9:1-5\">Num 9:1–5</a>), at Gilgal on entering Canaan (<a data-ref=\"JOS 5:10-11\">Josh 5:10–11</a>), under Hezekiah (<a data-ref=\"2CH 30:1\">2 Chr 30</a>), under Josiah (<a data-ref=\"2KI 23:21-23\">2 Kgs 23:21–23</a>; <a data-ref=\"2CH 35:1-19\">2 Chr 35:1–19</a>) and after the return from Babylon (<a data-ref=\"EZR 6:19-22\">Ezra 6:19–22</a>)."
+      },
+      {
+       "en": "Deuteronomy moves the sacrifice from the home to “the place which the LORD thy God shall choose” (<a data-ref=\"DEU 16:5-7\">Deut 16:5–7</a>)."
+      }
+     ]
+    },
+    {
+     "title": {
+      "en": "In the New Testament"
+     },
+     "text": [
+      {
+       "en": "Jesus went up to the Passover at twelve years old (<a data-ref=\"LUK 2:41-42\">Luke 2:41–42</a>). John’s Gospel names three Passovers during his ministry (<a data-ref=\"JHN 2:13\">John 2:13</a>; <a data-ref=\"JHN 6:4\">6:4</a>; <a data-ref=\"JHN 11:55\">11:55</a>)."
+      },
+      {
+       "en": "In Matthew, Mark and Luke the Last Supper is a Passover meal. There Jesus gave the bread and the cup as his body and his blood (<a data-ref=\"LUK 22:7-20\">Luke 22:7–20</a>)."
+      },
+      {
+       "en": "John notes that not a bone of Jesus was broken, as the Passover law required (<a data-ref=\"JHN 19:36\">John 19:36</a>; <a data-ref=\"EXO 12:46\">Exod 12:46</a>). Paul writes, “Christ our passover is sacrificed for us” (<a data-ref=\"1CO 5:7\">1 Cor 5:7</a>). Peter speaks of “a lamb without blemish and without spot” (<a data-ref=\"1PE 1:19\">1 Pet 1:19</a>)."
+      },
+      {
+       "en": "The King James Version has “Easter” in <a data-ref=\"ACT 12:4\">Acts 12:4</a>. The Greek word there is <i>pascha</i>, Passover."
+      }
+     ]
+    }
+   ],
+   "white": [
+    {
+     "en": "She calls the Passover “commemorative and typical.” It looked back to the night in Egypt and forward to Christ freeing His people from sin. The lamb stood for Christ. Killing it was not enough. The blood had to be put on the doorposts, and so each person must claim Christ’s sacrifice for himself <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"24\">PP 277</a>."
+    },
+    {
+     "en": "She gives each part of the meal a meaning. The hyssop meant cleansing. Eating the flesh meant taking in Christ’s word. The bitter herbs recalled slavery and call for sorrow over sin <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"24\">PP 277–278</a>. The families had to act on what they believed that night: mark the door and stay inside <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"24\">PP 278–279</a>."
+    },
+    {
+     "en": "At the Last Supper, she writes, Jesus stood at “the point of transition between two economies.” The Passover had reached what it pointed to, and He gave the Lord’s Supper in its place, to be kept until He comes <span class=\"cite-ref\">DA 652–653</span> <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"52\">PP 539</a>. She notes that the type was met at its own time: Christ was taken and crucified at the Passover, in the first month <span class=\"cite-ref\">GC 399</span>."
+    }
+   ],
+   "today": {
+    "en": "Pesach. Passover and Unleavened Bread are kept as one festival from 15 to 21 Nisan (to the 22nd outside Israel), as they already are in <a data-ref=\"LUK 22:1\">Luke 22:1</a>."
+   },
+   "image": {
+    "src": "img/feasts/passover.webp",
+    "width": 1600,
+    "height": 997,
+    "thumb": "img/feasts/passover-thumb.webp"
+   }
+  },
+  {
+   "id": "unleavened-bread",
+   "level": "brief",
+   "kind": "law",
+   "pilgrim": true,
+   "verse": "EXO 12:17",
+   "title": {
+    "en": "The Feast of Unleavened Bread"
+   },
+   "short": {
+    "en": "Unleavened Bread"
+   },
+   "chapter": {
+    "en": "Exodus 12–13"
+   },
+   "name": {
+    "en": "Hebrew <i>Chag HaMatzot</i>"
+   },
+   "when": {
+    "en": "15th to 21st day of the first month"
+   },
+   "where": {
+    "en": "<a data-ref=\"EXO 12:15-20\">Exod 12:15–20</a>, <a data-ref=\"EXO 12:34\">34</a>, <a data-ref=\"EXO 12:39\">39</a>; <a data-ref=\"EXO 13:3-10\">13:3–10</a>; <a data-ref=\"EXO 23:15\">23:15</a>; <a data-ref=\"EXO 34:18\">34:18</a>; <a data-ref=\"LEV 23:6-8\">Lev 23:6–8</a>; <a data-ref=\"NUM 28:17-25\">Num 28:17–25</a>; <a data-ref=\"DEU 16:3-4\">Deut 16:3–4</a>, <a data-ref=\"DEU 16:8\">8</a>, <a data-ref=\"DEU 16:16\">16</a>; <a data-ref=\"2CH 30:21-23\">2 Chr 30:21–23</a>; <a data-ref=\"EZR 6:22\">Ezra 6:22</a>; <a data-ref=\"ACT 12:3\">Acts 12:3</a>; <a data-ref=\"ACT 20:6\">20:6</a>; <a data-ref=\"1CO 5:6-8\">1 Cor 5:6–8</a>"
+   },
+   "summary": {
+    "en": "Seven days of bread made without leaven, beginning the day after the Passover lamb was killed. It is the first of the three pilgrim feasts."
+   },
+   "picture": {
+    "en": "Families leave a house beside a ripe barley field carrying kneading troughs on their shoulders. Flat bread is stacked on low tables and seven suns arc across the sky."
+   },
+   "parts": [
+    {
+     "at": [
+      152,
+      260
+     ],
+     "title": {
+      "en": "Unleavened bread"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EXO 12:15\">Exod 12:15</a>; <a data-ref=\"DEU 16:3\">Deut 16:3</a>"
+     },
+     "text": {
+      "en": "Flat bread baked without leaven, eaten for seven days. Deuteronomy calls it “the bread of affliction,” because Israel left Egypt in haste."
+     }
+    },
+    {
+     "at": [
+      605,
+      149
+     ],
+     "title": {
+      "en": "Leaven put out of the house"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EXO 12:15\">Exod 12:15</a>, <a data-ref=\"EXO 12:19\">19</a>; <a data-ref=\"EXO 13:7\">13:7</a>"
+     },
+     "text": {
+      "en": "On the first day all leaven was removed. None was to be found in their houses or seen within their borders for the seven days."
+     }
+    },
+    {
+     "at": [
+      328,
+      190
+     ],
+     "title": {
+      "en": "The kneading troughs"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EXO 12:34\">Exod 12:34</a>, <a data-ref=\"EXO 12:39\">39</a>"
+     },
+     "text": {
+      "en": "The people carried their dough before it was leavened, with their kneading troughs bound up in their clothes on their shoulders."
+     }
+    },
+    {
+     "at": [
+      321,
+      53
+     ],
+     "title": {
+      "en": "Seven days, two holy assemblies"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EXO 12:16\">Exod 12:16</a>; <a data-ref=\"LEV 23:7-8\">Lev 23:7–8</a>"
+     },
+     "text": {
+      "en": "The first day and the seventh were holy convocations with no servile work. An offering by fire was made on each of the seven days."
+     }
+    },
+    {
+     "at": [
+      448,
+      180
+     ],
+     "title": {
+      "en": "The month Abib"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EXO 13:4\">Exod 13:4</a>; <a data-ref=\"EXO 23:15\">23:15</a>; <a data-ref=\"DEU 16:1\">Deut 16:1</a>"
+     },
+     "text": {
+      "en": "<i>Abib</i> means young ears of grain. The feast came as the barley ripened. After the exile the month is called Nisan (<a data-ref=\"NEH 2:1\">Neh 2:1</a>; <a data-ref=\"EST 3:7\">Esth 3:7</a>)."
+     }
+    }
+   ],
+   "columns": [
+    {
+     "title": {
+      "en": "In the Old Testament"
+     },
+     "text": [
+      {
+       "en": "The feast begins on the fifteenth day of the first month, the day Israel marched out of Egypt (<a data-ref=\"NUM 33:3\">Num 33:3</a>), and lasts seven days (<a data-ref=\"LEV 23:6\">Lev 23:6</a>)."
+      },
+      {
+       "en": "It is one of three times in the year when every man was to appear before the LORD, and not empty-handed (<a data-ref=\"EXO 23:14-17\">Exod 23:14–17</a>; <a data-ref=\"DEU 16:16\">Deut 16:16</a>)."
+      },
+      {
+       "en": "It was to be “a sign unto thee upon thine hand, and for a memorial between thine eyes” (<a data-ref=\"EXO 13:9\">Exod 13:9</a>). Hezekiah’s people kept it “with great gladness” and then kept seven days more (<a data-ref=\"2CH 30:21-23\">2 Chr 30:21–23</a>). The returned exiles kept it “with joy” (<a data-ref=\"EZR 6:22\">Ezra 6:22</a>)."
+      }
+     ]
+    },
+    {
+     "title": {
+      "en": "In the New Testament"
+     },
+     "text": [
+      {
+       "en": "The Gospels use the two names together: “the feast of unleavened bread … which is called the Passover” (<a data-ref=\"LUK 22:1\">Luke 22:1</a>). Jesus was crucified and lay in the tomb during this feast."
+      },
+      {
+       "en": "Peter was arrested during “the days of unleavened bread” (<a data-ref=\"ACT 12:3\">Acts 12:3</a>). Paul sailed from Philippi when they were over (<a data-ref=\"ACT 20:6\">Acts 20:6</a>)."
+      },
+      {
+       "en": "Paul turns the custom into a lesson: “Purge out therefore the old leaven … let us keep the feast, not with old leaven, neither with the leaven of malice and wickedness; but with the unleavened bread of sincerity and truth” (<a data-ref=\"1CO 5:7-8\">1 Cor 5:7–8</a>)."
+      },
+      {
+       "en": "Jesus also used leaven as a picture of false teaching and hypocrisy (<a data-ref=\"MAT 16:6\">Matt 16:6</a>, <a data-ref=\"MAT 16:12\">12</a>; <a data-ref=\"LUK 12:1\">Luke 12:1</a>)."
+      }
+     ]
+    }
+   ],
+   "white": [
+    {
+     "en": "She describes the feast in a few lines: seven days following the Passover, with the first and the seventh kept as holy gatherings on which no servile work was done <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"52\">PP 539</a>."
+    },
+    {
+     "en": "The meaning she draws is from the leaven. None was to be found in the house, and she reads this with Paul in 1 Corinthians 5:7–8: those who take their life from Christ must put sin away <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"24\">PP 278</a>. The unleavened cakes of the Passover season were on the table at the Last Supper, where Jesus made the bread the emblem of His body <span class=\"cite-ref\">DA 653</span>."
+    }
+   ],
+   "today": {
+    "en": "The seven days of Pesach. Leaven is still cleared from the house before the feast."
+   },
+   "image": {
+    "src": "img/feasts/unleavened-bread.webp",
+    "width": 1600,
+    "height": 859,
+    "thumb": "img/feasts/unleavened-bread-thumb.webp"
+   }
+  },
+  {
+   "id": "firstfruits",
+   "level": "detail",
+   "kind": "law",
+   "pilgrim": false,
+   "verse": "LEV 23:10-11",
+   "title": {
+    "en": "The sheaf of firstfruits"
+   },
+   "short": {
+    "en": "Sheaf of firstfruits"
+   },
+   "chapter": {
+    "en": "Leviticus 23:9–14"
+   },
+   "name": {
+    "en": "Hebrew <i>omer</i>, “sheaf”"
+   },
+   "when": {
+    "en": "“The morrow after the sabbath,” during Unleavened Bread"
+   },
+   "where": {
+    "en": "<a data-ref=\"LEV 23:9-14\">Lev 23:9–14</a> (compare <a data-ref=\"EXO 23:19\">Exod 23:19</a>; <a data-ref=\"DEU 16:9\">Deut 16:9</a>; <a data-ref=\"DEU 26:1-11\">26:1–11</a>; <a data-ref=\"JOS 5:11\">Josh 5:11</a>); <a data-ref=\"1CO 15:20-23\">1 Cor 15:20–23</a>"
+   },
+   "summary": {
+    "en": "The first sheaf of the harvest was waved before the LORD. From this day Israel counted fifty days to the Feast of Weeks."
+   },
+   "picture": {
+    "en": "A priest lifts his hands before a sheaf of barley on a stone altar in a ripe field, with a lamb, a jar and a bowl of flour. Three men watch, and a counting wheel stands at the left."
+   },
+   "parts": [
+    {
+     "at": [
+      382,
+      161
+     ],
+     "title": {
+      "en": "The first sheaf"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 23:10\">Lev 23:10</a>"
+     },
+     "text": {
+      "en": "A sheaf of the first grain cut. Barley is the first crop to ripen in the land (<a data-ref=\"EXO 9:31-32\">Exod 9:31–32</a>; <a data-ref=\"RUT 1:22\">Ruth 1:22</a>), so this was a barley sheaf."
+     }
+    },
+    {
+     "at": [
+      228,
+      120
+     ],
+     "title": {
+      "en": "Waved before the LORD"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 23:11\">Lev 23:11</a>"
+     },
+     "text": {
+      "en": "The priest waved it “to be accepted for you.” The harvest was given to God before anyone used it."
+     }
+    },
+    {
+     "at": [
+      480,
+      36
+     ],
+     "title": {
+      "en": "The morrow after the sabbath"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 23:11\">Lev 23:11</a>, <a data-ref=\"LEV 23:15\">15</a>"
+     },
+     "text": {
+      "en": "Jews have counted this day two ways. The Pharisees took “the sabbath” to be the first day of Unleavened Bread, which puts the sheaf on the 16th. The Sadducees, and later the Karaites, took it to be the weekly Sabbath, which puts the sheaf on a Sunday. <span class=\"cite-ref\">TheTorah.com</span> <span class=\"cite-ref\">Ellicott on Lev 23:11</span>"
+     }
+    },
+    {
+     "at": [
+      394,
+      290
+     ],
+     "title": {
+      "en": "A lamb, flour and wine"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 23:12-13\">Lev 23:12–13</a>"
+     },
+     "text": {
+      "en": "With the sheaf came a male lamb of the first year for a burnt offering, fine flour mingled with oil, and a drink offering of wine."
+     }
+    },
+    {
+     "at": [
+      242,
+      240
+     ],
+     "title": {
+      "en": "Nothing eaten before it"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 23:14\">Lev 23:14</a>"
+     },
+     "text": {
+      "en": "No bread, parched grain or green ears of the new crop could be eaten until the sheaf had been offered."
+     }
+    },
+    {
+     "at": [
+      110,
+      207
+     ],
+     "title": {
+      "en": "The count begins"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 23:15-16\">Lev 23:15–16</a>; <a data-ref=\"DEU 16:9\">Deut 16:9</a>"
+     },
+     "text": {
+      "en": "Seven full weeks were counted from this day, “from such time as thou beginnest to put the sickle to the corn.” The fiftieth day was the Feast of Weeks."
+     }
+    }
+   ],
+   "columns": [
+    {
+     "title": {
+      "en": "In the Old Testament"
+     },
+     "text": [
+      {
+       "en": "<a data-ref=\"LEV 23:1\">Leviticus 23</a> gives this day a paragraph of its own, opening with “And the LORD spake unto Moses.” It could only be kept in the land: “When ye be come into the land … and shall reap the harvest thereof.”"
+      },
+      {
+       "en": "The Bible gives the day no name. It is often called Firstfruits, from the phrase “the firstfruits of your harvest.” The Law also commands firstfruits in general (<a data-ref=\"EXO 23:19\">Exod 23:19</a>; <a data-ref=\"DEU 26:1-11\">Deut 26:1–11</a>), and the Feast of Weeks is itself called “the day of the firstfruits” (<a data-ref=\"NUM 28:26\">Num 28:26</a>)."
+      },
+      {
+       "en": "It is not a rest day. No holy convocation is commanded for it."
+      }
+     ]
+    },
+    {
+     "title": {
+      "en": "In the New Testament"
+     },
+     "text": [
+      {
+       "en": "The New Testament does not mention the ceremony. Paul uses its language for the resurrection: “But now is Christ risen from the dead, and become the firstfruits of them that slept” (<a data-ref=\"1CO 15:20\">1 Cor 15:20</a>), and “Christ the firstfruits; afterward they that are Christ’s at his coming” (<a data-ref=\"1CO 15:23\">1 Cor 15:23</a>)."
+      },
+      {
+       "en": "Jesus rose on “the first day of the week,” the day after the Sabbath of Passover week (<a data-ref=\"LUK 23:56-24:1\">Luke 23:56–24:1</a>). Many Christians have seen the wave sheaf fulfilled on that morning."
+      },
+      {
+       "en": "Believers are also called “a kind of firstfruits” (<a data-ref=\"JAS 1:18\">Jas 1:18</a>; compare <a data-ref=\"ROM 8:23\">Rom 8:23</a>; <a data-ref=\"REV 14:4\">Rev 14:4</a>)."
+      }
+     ]
+    }
+   ],
+   "white": [
+    {
+     "en": "On the second day of the feast a sheaf of barley, the first grain to ripen, was waved by the priest before the altar. It said that the whole harvest was God’s. No one could begin reaping until this was done <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"52\">PP 539</a>."
+    },
+    {
+     "en": "She reads the sheaf as a picture of the resurrection. Christ rose on the very day the sheaf was presented in the temple. As the sheaf stood for the whole harvest, His rising is the pledge that all who sleep in Him will rise <span class=\"cite-ref\">DA 785–786</span>."
+    },
+    {
+     "en": "She uses it to show that the spring feasts were fulfilled at their own times: the lamb at the Passover, the sheaf on the third day <span class=\"cite-ref\">GC 399</span>."
+    }
+   ],
+   "today": {
+    "en": "The start of “counting the omer,” on the evening after the first day of Pesach (16 Nisan)."
+   },
+   "image": {
+    "src": "img/feasts/firstfruits.webp",
+    "width": 1600,
+    "height": 973,
+    "thumb": "img/feasts/firstfruits-thumb.webp"
+   }
+  },
+  {
+   "id": "weeks",
+   "level": "detail",
+   "kind": "law",
+   "pilgrim": true,
+   "verse": "LEV 23:15-16",
+   "title": {
+    "en": "The Feast of Weeks"
+   },
+   "short": {
+    "en": "Weeks (Pentecost)"
+   },
+   "chapter": {
+    "en": "Leviticus 23:15–22"
+   },
+   "name": {
+    "en": "Hebrew <i>Shavuot</i>, “weeks”; Greek <i>Pentecost</i>, “fiftieth”"
+   },
+   "when": {
+    "en": "The fiftieth day from the sheaf, early in the third month"
+   },
+   "where": {
+    "en": "<a data-ref=\"EXO 23:16\">Exod 23:16</a>; <a data-ref=\"EXO 34:22\">34:22</a>; <a data-ref=\"LEV 23:15-22\">Lev 23:15–22</a>; <a data-ref=\"NUM 28:26-31\">Num 28:26–31</a>; <a data-ref=\"DEU 16:9-12\">Deut 16:9–12</a>, <a data-ref=\"DEU 16:16\">16</a>; <a data-ref=\"2CH 8:13\">2 Chr 8:13</a>; <a data-ref=\"ACT 2:1\">Acts 2:1</a>; <a data-ref=\"ACT 20:16\">20:16</a>; <a data-ref=\"1CO 16:8\">1 Cor 16:8</a>"
+   },
+   "summary": {
+    "en": "The wheat-harvest feast, fifty days after the sheaf. It is the second pilgrim feast, and the New Testament calls it Pentecost."
+   },
+   "picture": {
+    "en": "Two large loaves on a stone in a wheat field. A family shares a table of fruit, a counting wheel stands on a stone base, and the clouds above curl like flames."
+   },
+   "parts": [
+    {
+     "at": [
+      305,
+      296
+     ],
+     "title": {
+      "en": "Two loaves baked with leaven"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 23:17\">Lev 23:17</a>, <a data-ref=\"LEV 23:20\">20</a>"
+     },
+     "text": {
+      "en": "Two loaves of fine flour from the new wheat were waved before the LORD as firstfruits. Unlike the Passover bread, they were baked with leaven."
+     }
+    },
+    {
+     "at": [
+      258,
+      206
+     ],
+     "title": {
+      "en": "The wheat harvest"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EXO 23:16\">Exod 23:16</a>; <a data-ref=\"EXO 34:22\">34:22</a>"
+     },
+     "text": {
+      "en": "Exodus calls it the feast of harvest, “the firstfruits of thy labours,” and the feast of weeks, “of the firstfruits of wheat harvest.”"
+     }
+    },
+    {
+     "at": [
+      126,
+      141
+     ],
+     "title": {
+      "en": "Fifty days counted"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 23:15-16\">Lev 23:15–16</a>; <a data-ref=\"DEU 16:9-10\">Deut 16:9–10</a>"
+     },
+     "text": {
+      "en": "Seven sabbaths complete, and one day more. The Law gives this feast no day of the month. It is found by counting."
+     }
+    },
+    {
+     "at": [
+      339,
+      189
+     ],
+     "title": {
+      "en": "The corner left standing"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 23:22\">Lev 23:22</a>"
+     },
+     "text": {
+      "en": "In the middle of the feast laws stands a harvest law: do not reap the corners of the field or gather the gleanings. Leave them for the poor and the stranger."
+     }
+    },
+    {
+     "at": [
+      494,
+      243
+     ],
+     "title": {
+      "en": "A freewill offering, and a shared table"
+     },
+     "refs": {
+      "en": "<a data-ref=\"DEU 16:10-12\">Deut 16:10–12</a>; <a data-ref=\"DEU 26:2\">26:2</a>"
+     },
+     "text": {
+      "en": "Each brought a gift as God had blessed him, and rejoiced with sons, daughters, servants, the Levite, the stranger, the fatherless and the widow."
+     }
+    },
+    {
+     "at": [
+      325,
+      57
+     ],
+     "title": {
+      "en": "Tongues like as of fire"
+     },
+     "refs": {
+      "en": "<a data-ref=\"ACT 2:1-4\">Acts 2:1–4</a>"
+     },
+     "text": {
+      "en": "“When the day of Pentecost was fully come,” the Holy Spirit came on the disciples in Jerusalem with a sound like a rushing mighty wind."
+     }
+    }
+   ],
+   "columns": [
+    {
+     "title": {
+      "en": "In the Old Testament"
+     },
+     "text": [
+      {
+       "en": "It has three names: the feast of harvest (<a data-ref=\"EXO 23:16\">Exod 23:16</a>), the feast of weeks (<a data-ref=\"EXO 34:22\">Exod 34:22</a>; <a data-ref=\"DEU 16:10\">Deut 16:10</a>) and the day of the firstfruits (<a data-ref=\"NUM 28:26\">Num 28:26</a>). It is a single day, a holy convocation with no servile work (<a data-ref=\"LEV 23:21\">Lev 23:21</a>)."
+      },
+      {
+       "en": "It is the second of the three pilgrim feasts (<a data-ref=\"DEU 16:16\">Deut 16:16</a>). Solomon ordered the temple offerings by all three (<a data-ref=\"2CH 8:13\">2 Chr 8:13</a>)."
+      },
+      {
+       "en": "Israel reached Sinai “in the third month” (<a data-ref=\"EXO 19:1\">Exod 19:1</a>), the month of this feast. Later Jewish tradition made the feast the anniversary of the giving of the Law. The Bible itself does not say so. <span class=\"cite-ref\">TheTorah.com</span> <span class=\"cite-ref\">Encyclopaedia Judaica</span>"
+      },
+      {
+       "en": "The book of Ruth is set in the barley and wheat harvests (<a data-ref=\"RUT 1:22\">Ruth 1:22</a>; <a data-ref=\"RUT 2:23\">2:23</a>) and is read in the synagogue at this feast."
+      }
+     ]
+    },
+    {
+     "title": {
+      "en": "In the New Testament"
+     },
+     "text": [
+      {
+       "en": "Jews “out of every nation under heaven” were in Jerusalem for the feast when the Spirit came (<a data-ref=\"ACT 2:1-11\">Acts 2:1–11</a>). About three thousand were baptized that day (<a data-ref=\"ACT 2:41\">Acts 2:41</a>)."
+      },
+      {
+       "en": "Peter explained the event from <a data-ref=\"JOL 2:28-32\">Joel 2:28–32</a>. The first harvest of the church was gathered at the harvest feast."
+      },
+      {
+       "en": "Paul planned his travels around it. He stayed at Ephesus “until Pentecost” (<a data-ref=\"1CO 16:8\">1 Cor 16:8</a>) and later hurried to reach Jerusalem for the day (<a data-ref=\"ACT 20:16\">Acts 20:16</a>)."
+      }
+     ]
+    }
+   ],
+   "white": [
+    {
+     "en": "Fifty days after the sheaf came Pentecost, which she also calls the feast of harvest and the feast of weeks. Two loaves baked with leaven were offered as thanks for the grain made ready for food. It lasted one day <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"52\">PP 540</a>."
+    },
+    {
+     "en": "Her fullest treatment is of <a data-ref=\"ACT 2:1\">Acts 2</a>. The disciples spent the days before in prayer and put away their rivalries <span class=\"cite-ref\">AA 35–37</span>. The coming of the Spirit was heaven’s signal that Christ had been enthroned as priest and king <span class=\"cite-ref\">AA 38–39</span>. The feast had filled Jerusalem with Jews of every language, and the gift of tongues let each hear in his own <span class=\"cite-ref\">AA 39–40</span>."
+    },
+    {
+     "en": "She calls the three thousand converts a harvest from seed that Christ Himself had sown <span class=\"cite-ref\">AA 44–45</span>. That outpouring was the early rain. She expects a latter rain before the last harvest <span class=\"cite-ref\">AA 54–55</span>."
+    }
+   ],
+   "today": {
+    "en": "Shavuot, 6 Sivan, kept as the festival of the giving of the Law."
+   },
+   "image": {
+    "src": "img/feasts/weeks.webp",
+    "width": 1600,
+    "height": 873,
+    "thumb": "img/feasts/weeks-thumb.webp"
+   }
+  },
+  {
+   "id": "trumpets",
+   "level": "brief",
+   "kind": "law",
+   "pilgrim": false,
+   "verse": "LEV 23:24",
+   "title": {
+    "en": "The Feast of Trumpets"
+   },
+   "short": {
+    "en": "Trumpets"
+   },
+   "chapter": {
+    "en": "Leviticus 23:23–25"
+   },
+   "name": {
+    "en": "Hebrew <i>Yom Teruah</i>, “day of blowing”; later <i>Rosh Hashanah</i>"
+   },
+   "when": {
+    "en": "1st day of the seventh month"
+   },
+   "where": {
+    "en": "<a data-ref=\"LEV 23:23-25\">Lev 23:23–25</a>; <a data-ref=\"NUM 29:1-6\">Num 29:1–6</a>; <a data-ref=\"EZR 3:1-6\">Ezra 3:1–6</a>; <a data-ref=\"NEH 8:1-12\">Neh 8:1–12</a> (compare <a data-ref=\"NUM 10:1-10\">Num 10:1–10</a>; <a data-ref=\"PSA 81:3\">Ps 81:3</a>)"
+   },
+   "summary": {
+    "en": "A day of rest announced with trumpet blasts on the first day of the seventh month. The Law says very little else about it."
+   },
+   "picture": {
+    "en": "A man blows a ram’s horn at dusk under a thin new moon. Two silver trumpets lie by him, an altar burns, a table of food is set and people gather at a wooden pulpit with a scroll."
+   },
+   "parts": [
+    {
+     "at": [
+      282,
+      154
+     ],
+     "title": {
+      "en": "A memorial of blowing"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 23:24\">Lev 23:24</a>; <a data-ref=\"NUM 29:1\">Num 29:1</a>"
+     },
+     "text": {
+      "en": "The Hebrew word is <i>teruah</i>, a loud blast or shout. The Law does not name the instrument. Jewish practice uses the shofar, a ram’s horn. <span class=\"cite-ref\">Jewish Link</span>"
+     }
+    },
+    {
+     "at": [
+      522,
+      66
+     ],
+     "title": {
+      "en": "The new moon of the seventh month"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 23:24\">Lev 23:24</a>; <a data-ref=\"PSA 81:3\">Ps 81:3</a>"
+     },
+     "text": {
+      "en": "Every month began with trumpets. This new moon alone is a holy convocation. It opens the month of the Day of Atonement and the Feast of Tabernacles."
+     }
+    },
+    {
+     "at": [
+      258,
+      310
+     ],
+     "title": {
+      "en": "The two silver trumpets"
+     },
+     "refs": {
+      "en": "<a data-ref=\"NUM 10:1-10\">Num 10:1–10</a>"
+     },
+     "text": {
+      "en": "Moses made two trumpets of beaten silver for the priests, to call the assembly and to sound over the offerings on feast days and new moons."
+     }
+    },
+    {
+     "at": [
+      103,
+      267
+     ],
+     "title": {
+      "en": "An offering made by fire"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 23:25\">Lev 23:25</a>; <a data-ref=\"NUM 29:2-6\">Num 29:2–6</a>"
+     },
+     "text": {
+      "en": "A young bullock, a ram and seven lambs, with a goat for a sin offering, on top of the new-moon and daily offerings."
+     }
+    },
+    {
+     "at": [
+      437,
+      347
+     ],
+     "title": {
+      "en": "Ezra’s pulpit of wood"
+     },
+     "refs": {
+      "en": "<a data-ref=\"NEH 8:1-8\">Neh 8:1–8</a>"
+     },
+     "text": {
+      "en": "On this day, after the exile, Ezra stood on a wooden pulpit and read the Law from morning until midday. The Levites gave the sense so that the people understood."
+     }
+    },
+    {
+     "at": [
+      120,
+      358
+     ],
+     "title": {
+      "en": "Portions sent"
+     },
+     "refs": {
+      "en": "<a data-ref=\"NEH 8:9-12\">Neh 8:9–12</a>"
+     },
+     "text": {
+      "en": "The people wept. Nehemiah told them to eat the fat, drink the sweet and send portions to those with nothing prepared, “for the joy of the LORD is your strength.”"
+     }
+    }
+   ],
+   "columns": [
+    {
+     "title": {
+      "en": "In the Old Testament"
+     },
+     "text": [
+      {
+       "en": "Leviticus calls it “a sabbath, a memorial of blowing of trumpets.” Numbers calls it “a day of blowing the trumpets.” No reason is given for it, as there is for Passover or Tabernacles."
+      },
+      {
+       "en": "Trumpets in Scripture gather the people, sound the alarm and announce a king (<a data-ref=\"NUM 10:1-10\">Num 10:1–10</a>; <a data-ref=\"JOL 2:1\">Joel 2:1</a>, <a data-ref=\"JOL 2:15\">15</a>; <a data-ref=\"1KI 1:34\">1 Kgs 1:34</a>, <a data-ref=\"1KI 1:39\">39</a>). A day of trumpets ten days before the Day of Atonement works as a call to get ready."
+      },
+      {
+       "en": "The altar was rebuilt and the daily offerings began again on this day after the return from Babylon (<a data-ref=\"EZR 3:1-6\">Ezra 3:1–6</a>)."
+      },
+      {
+       "en": "The name Rosh Hashanah, “head of the year,” is not used for this day in the Bible, which counts the months from spring (<a data-ref=\"EXO 12:2\">Exod 12:2</a>). The autumn new year belongs to later Jewish tradition. <span class=\"cite-ref\">Britannica</span>"
+      }
+     ]
+    },
+    {
+     "title": {
+      "en": "In the New Testament"
+     },
+     "text": [
+      {
+       "en": "The New Testament does not name this feast."
+      },
+      {
+       "en": "It does use the trumpet for the return of Christ and the resurrection: “the trump of God” (<a data-ref=\"1TH 4:16\">1 Thess 4:16</a>), “the last trump” (<a data-ref=\"1CO 15:52\">1 Cor 15:52</a>) and “a great sound of a trumpet” to gather the elect (<a data-ref=\"MAT 24:31\">Matt 24:31</a>). Seven trumpets sound in <a data-ref=\"REV 8:1\">Revelation 8</a> to 11."
+      },
+      {
+       "en": "Many Christian readers connect these passages with the Feast of Trumpets. The link is an inference. No verse states it."
+      }
+     ]
+    }
+   ],
+   "white": [
+    {
+     "en": "Her chapter on the yearly feasts does not describe this day. She names it once, in telling Nehemiah 8: the great gathering in Jerusalem took place at the time of the Feast of Trumpets. Ezra read the law and the Levites explained it. The people wept, were told the day was holy and a day for joy, and went home to feast and to send portions to those who had nothing <span class=\"cite-ref\">PK 661–662</span>."
+    },
+    {
+     "en": "They went on to keep the Day of Atonement on the tenth and then the Feast of Tabernacles <span class=\"cite-ref\">PK 665</span>. No statement of hers on what the trumpets themselves pointed to was found."
+    }
+   ],
+   "today": {
+    "en": "Rosh Hashanah, 1 and 2 Tishri, the Jewish New Year."
+   },
+   "image": {
+    "src": "img/feasts/trumpets.webp",
+    "width": 1600,
+    "height": 1000,
+    "thumb": "img/feasts/trumpets-thumb.webp"
+   }
+  },
+  {
+   "id": "atonement",
+   "level": "detail",
+   "kind": "law",
+   "pilgrim": false,
+   "verse": "LEV 16:30",
+   "title": {
+    "en": "The Day of Atonement"
+   },
+   "short": {
+    "en": "Day of Atonement"
+   },
+   "chapter": {
+    "en": "Leviticus 16"
+   },
+   "name": {
+    "en": "Hebrew <i>Yom Kippur</i>"
+   },
+   "when": {
+    "en": "10th day of the seventh month"
+   },
+   "where": {
+    "en": "<a data-ref=\"LEV 16:1\">Lev 16</a>; <a data-ref=\"LEV 23:26-32\">23:26–32</a>; <a data-ref=\"LEV 25:9\">25:9</a>; <a data-ref=\"NUM 29:7-11\">Num 29:7–11</a>; <a data-ref=\"EXO 30:10\">Exod 30:10</a>; <a data-ref=\"ACT 27:9\">Acts 27:9</a>; <a data-ref=\"HEB 9:6-14\">Heb 9:6–14</a>, <a data-ref=\"HEB 9:24-28\">24–28</a>; <a data-ref=\"HEB 10:1-4\">10:1–4</a>, <a data-ref=\"HEB 10:19-22\">19–22</a>"
+   },
+   "summary": {
+    "en": "The one day in the year when the high priest went behind the veil to make atonement for the sanctuary and the people. It is the only fast commanded in the Law."
+   },
+   "picture": {
+    "en": "The high priest in white linen holds a censer before the golden ark as incense rises. Beyond the embroidered veil two goats stand by a basket with two lots."
+   },
+   "parts": [
+    {
+     "at": [
+      285,
+      240
+     ],
+     "title": {
+      "en": "The high priest in plain linen"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 16:4\">Lev 16:4</a>, <a data-ref=\"LEV 16:23-24\">23–24</a>"
+     },
+     "text": {
+      "en": "For this service Aaron laid aside his garments of gold and blue and wore a linen coat, breeches, girdle and mitre. He washed before and after."
+     }
+    },
+    {
+     "at": [
+      366,
+      110
+     ],
+     "title": {
+      "en": "Within the veil"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 16:2\">Lev 16:2</a>, <a data-ref=\"LEV 16:34\">34</a>; <a data-ref=\"HEB 9:7\">Heb 9:7</a>"
+     },
+     "text": {
+      "en": "The Most Holy Place was entered once a year, by the high priest alone, “not without blood.”"
+     }
+    },
+    {
+     "at": [
+      192,
+      148
+     ],
+     "title": {
+      "en": "The cloud of incense"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 16:12-13\">Lev 16:12–13</a>"
+     },
+     "text": {
+      "en": "He carried a censer of coals from the altar and two handfuls of sweet incense, so that the cloud covered the mercy seat, “that he die not.”"
+     }
+    },
+    {
+     "at": [
+      195,
+      301
+     ],
+     "title": {
+      "en": "Blood before the mercy seat"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 16:14-16\">Lev 16:14–16</a>"
+     },
+     "text": {
+      "en": "He sprinkled the blood of the bullock for himself, and then the blood of the goat for the people, on the mercy seat and seven times before it."
+     }
+    },
+    {
+     "at": [
+      473,
+      254
+     ],
+     "title": {
+      "en": "Two goats and two lots"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 16:7-10\">Lev 16:7–10</a>"
+     },
+     "text": {
+      "en": "Two goats stood at the door of the tabernacle. One lot fell “for the LORD,” and that goat became the sin offering. The other lot fell “for the scapegoat.”"
+     }
+    },
+    {
+     "at": [
+      594,
+      276
+     ],
+     "title": {
+      "en": "The goat sent away"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 16:20-22\">Lev 16:20–22</a>"
+     },
+     "text": {
+      "en": "Aaron laid both hands on the live goat and confessed over it all the sins of Israel. A man led it into the wilderness, to “a land not inhabited.” The Hebrew word is <i>Azazel</i>, and readers differ over its meaning."
+     }
+    }
+   ],
+   "columns": [
+    {
+     "title": {
+      "en": "In the Old Testament"
+     },
+     "text": [
+      {
+       "en": "“Ye shall afflict your souls,” the Law says more than once (<a data-ref=\"LEV 16:29\">Lev 16:29</a>, <a data-ref=\"LEV 16:31\">31</a>; <a data-ref=\"LEV 23:27-32\">23:27–32</a>). This has always been understood as fasting (compare <a data-ref=\"PSA 35:13\">Ps 35:13</a>; <a data-ref=\"ISA 58:3\">Isa 58:3</a>, <a data-ref=\"ISA 58:5\">5</a>). No work of any kind was allowed, and the day ran “from even unto even.”"
+      },
+      {
+       "en": "The service cleansed the sanctuary itself “because of the uncleanness of the children of Israel” (<a data-ref=\"LEV 16:16\">Lev 16:16</a>), as well as the priests and the people (<a data-ref=\"LEV 16:33\">Lev 16:33</a>)."
+      },
+      {
+       "en": "Whoever did not afflict his soul that day was to be “cut off from among his people” (<a data-ref=\"LEV 23:29\">Lev 23:29</a>). In the fiftieth year the Jubilee trumpet sounded on this day (<a data-ref=\"LEV 25:9\">Lev 25:9</a>)."
+      }
+     ]
+    },
+    {
+     "title": {
+      "en": "In the New Testament"
+     },
+     "text": [
+      {
+       "en": "Luke calls it simply “the fast.” Sailing had become dangerous “because the fast was now already past” (<a data-ref=\"ACT 27:9\">Acts 27:9</a>)."
+      },
+      {
+       "en": "Hebrews explains the day at length. The earthly high priest went in “once every year, not without blood” (<a data-ref=\"HEB 9:7\">Heb 9:7</a>). Christ entered “into heaven itself, now to appear in the presence of God for us” (<a data-ref=\"HEB 9:24\">Heb 9:24</a>), “by his own blood” (<a data-ref=\"HEB 9:12\">Heb 9:12</a>)."
+      },
+      {
+       "en": "“For it is not possible that the blood of bulls and of goats should take away sins” (<a data-ref=\"HEB 10:4\">Heb 10:4</a>). Believers now have “boldness to enter into the holiest … through the veil” (<a data-ref=\"HEB 10:19-20\">Heb 10:19–20</a>). When Jesus died, the veil of the temple was torn from top to bottom (<a data-ref=\"MAT 27:51\">Matt 27:51</a>)."
+      }
+     ]
+    }
+   ],
+   "white": [
+    {
+     "en": "Through the year, she explains, the sins of Israel were carried in figure into the sanctuary by the daily offerings. Once a year it was cleansed. Lots were cast on two goats. The Lord’s goat was killed and its blood sprinkled on the mercy seat. The high priest then confessed the people’s sins over the scapegoat, and it was led away into the wilderness <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"30\">PP 355–356</a> <span class=\"cite-ref\">GC 419–420</span>. All work stopped, and the people spent the day in prayer, fasting and searching of heart <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"30\">PP 355</a>."
+    },
+    {
+     "en": "She reads the day as a picture of the last part of Christ’s work in heaven. The sin offering is Christ the sacrifice. The high priest is Christ the mediator. The scapegoat is Satan, who will at last bear the guilt of the sins he caused <span class=\"cite-ref\">GC 422</span> <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"30\">PP 358</a>. Many other Christians read both goats as pictures of Christ."
+    },
+    {
+     "en": "She also dates the fulfilment. The 2300 days of Daniel 8:14 ended in 1844, on the tenth day of the seventh month, which fell on October 22 that year. Christ then began this closing work <span class=\"cite-ref\">GC 399–400</span> <span class=\"cite-ref\">GC 421–422</span>. So she writes that people are now “living in the great day of atonement” and should search their hearts as Israel did <span class=\"cite-ref\">GC 489–490</span>."
+    }
+   ],
+   "today": {
+    "en": "Yom Kippur, 10 Tishri, a fast of about twenty-five hours."
+   },
+   "image": {
+    "src": "img/feasts/atonement.webp",
+    "width": 1600,
+    "height": 1030,
+    "thumb": "img/feasts/atonement-thumb.webp"
+   }
+  },
+  {
+   "id": "tabernacles",
+   "level": "detail",
+   "kind": "law",
+   "pilgrim": true,
+   "verse": "LEV 23:42-43",
+   "title": {
+    "en": "The Feast of Tabernacles"
+   },
+   "short": {
+    "en": "Tabernacles"
+   },
+   "chapter": {
+    "en": "Leviticus 23:33–43"
+   },
+   "name": {
+    "en": "Hebrew <i>Sukkot</i>, “booths”; also the feast of ingathering"
+   },
+   "when": {
+    "en": "15th to 21st day of the seventh month"
+   },
+   "where": {
+    "en": "<a data-ref=\"EXO 23:16\">Exod 23:16</a>; <a data-ref=\"EXO 34:22\">34:22</a>; <a data-ref=\"LEV 23:33-43\">Lev 23:33–43</a>; <a data-ref=\"NUM 29:12-34\">Num 29:12–34</a>; <a data-ref=\"DEU 16:13-15\">Deut 16:13–15</a>; <a data-ref=\"DEU 31:10-13\">31:10–13</a>; <a data-ref=\"1KI 8:2\">1 Kgs 8:2</a>, <a data-ref=\"1KI 8:65\">65</a>; <a data-ref=\"EZR 3:4\">Ezra 3:4</a>; <a data-ref=\"NEH 8:13-18\">Neh 8:13–18</a>; <a data-ref=\"ZEC 14:16-19\">Zech 14:16–19</a>; <a data-ref=\"JHN 7:2-39\">John 7:2–39</a>"
+   },
+   "summary": {
+    "en": "Seven days of living in booths after the last harvest, to remember the journey through the wilderness. It is the third pilgrim feast and the most joyful."
+   },
+   "picture": {
+    "en": "A family eats by lamplight in a booth roofed with palm and leafy boughs and hung with fruit. Outside are sheaves, jars of grapes and a line of oxen led toward an altar."
+   },
+   "parts": [
+    {
+     "at": [
+      264,
+      164
+     ],
+     "title": {
+      "en": "The booth"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 23:42-43\">Lev 23:42–43</a>"
+     },
+     "text": {
+      "en": "A hut of branches, lived in for seven days, “that your generations may know that I made the children of Israel to dwell in booths” on the way out of Egypt."
+     }
+    },
+    {
+     "at": [
+      302,
+      93
+     ],
+     "title": {
+      "en": "Palm, leafy boughs and willows"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 23:40\">Lev 23:40</a>; <a data-ref=\"NEH 8:15\">Neh 8:15</a>"
+     },
+     "text": {
+      "en": "“The boughs of goodly trees, branches of palm trees, and the boughs of thick trees, and willows of the brook.” In Nehemiah’s day the people fetched olive, pine, myrtle and palm branches to build with."
+     }
+    },
+    {
+     "at": [
+      479,
+      244
+     ],
+     "title": {
+      "en": "The ingathering"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EXO 23:16\">Exod 23:16</a>; <a data-ref=\"DEU 16:13\">Deut 16:13</a>"
+     },
+     "text": {
+      "en": "The feast came “after that thou hast gathered in thy corn and thy wine,” when the threshing floor and the winepress were full."
+     }
+    },
+    {
+     "at": [
+      506,
+      160
+     ],
+     "title": {
+      "en": "Seventy bullocks"
+     },
+     "refs": {
+      "en": "<a data-ref=\"NUM 29:12-34\">Num 29:12–34</a>"
+     },
+     "text": {
+      "en": "Thirteen bullocks were offered on the first day, then one fewer each day, down to seven on the seventh. No other feast has so many offerings."
+     }
+    },
+    {
+     "at": [
+      538,
+      280
+     ],
+     "title": {
+      "en": "If any man thirst"
+     },
+     "refs": {
+      "en": "<a data-ref=\"JHN 7:37-39\">John 7:37–39</a>"
+     },
+     "text": {
+      "en": "At this feast Jesus stood in the temple and cried, “If any man thirst, let him come unto me, and drink.” Jewish sources describe water from the pool of Siloam being poured out at the altar during the feast. <span class=\"cite-ref\">Commentaries on John 7:37</span>"
+     }
+    },
+    {
+     "at": [
+      212,
+      216
+     ],
+     "title": {
+      "en": "The Law read aloud"
+     },
+     "refs": {
+      "en": "<a data-ref=\"DEU 31:10-13\">Deut 31:10–13</a>"
+     },
+     "text": {
+      "en": "Every seventh year, in the year of release, the whole Law was to be read at this feast to all Israel: men, women, children and strangers."
+     }
+    }
+   ],
+   "columns": [
+    {
+     "title": {
+      "en": "In the Old Testament"
+     },
+     "text": [
+      {
+       "en": "“Thou shalt rejoice in thy feast … thou shalt surely rejoice” (<a data-ref=\"DEU 16:14-15\">Deut 16:14–15</a>). The first day is a rest day. An eighth day of assembly follows the seven, and it has a plate of its own."
+      },
+      {
+       "en": "Solomon dedicated the temple at this feast, in the month Ethanim (<a data-ref=\"1KI 8:2\">1 Kgs 8:2</a>, <a data-ref=\"1KI 8:65\">65</a>). The returned exiles kept it before the temple foundation was laid (<a data-ref=\"EZR 3:4\">Ezra 3:4</a>)."
+      },
+      {
+       "en": "In Nehemiah’s time the people built booths on their roofs, in their courts and in the streets, “for since the days of Jeshua the son of Nun unto that day had not the children of Israel done so. And there was very great gladness” (<a data-ref=\"NEH 8:16-17\">Neh 8:16–17</a>)."
+      },
+      {
+       "en": "Zechariah foresees all nations coming up to Jerusalem year by year “to keep the feast of tabernacles” (<a data-ref=\"ZEC 14:16-19\">Zech 14:16–19</a>)."
+      }
+     ]
+    },
+    {
+     "title": {
+      "en": "In the New Testament"
+     },
+     "text": [
+      {
+       "en": "<a data-ref=\"JHN 7:1\">John 7</a> is set at this feast. Jesus went up “as it were in secret,” taught in the temple “about the midst of the feast,” and on the last day spoke of living water, meaning the Spirit (<a data-ref=\"JHN 7:10\">John 7:10</a>, <a data-ref=\"JHN 7:14\">14</a>, <a data-ref=\"JHN 7:37-39\">37–39</a>)."
+      },
+      {
+       "en": "“I am the light of the world” follows in <a data-ref=\"JHN 8:12\">John 8:12</a>. Jewish sources describe great lamps lit in the temple courts at this feast."
+      },
+      {
+       "en": "“The Word was made flesh, and dwelt among us” (<a data-ref=\"JHN 1:14\">John 1:14</a>). The Greek verb means to pitch a tent. Peter offered to build three tabernacles at the transfiguration (<a data-ref=\"MAT 17:4\">Matt 17:4</a>). Revelation ends with “the tabernacle of God is with men” (<a data-ref=\"REV 21:3\">Rev 21:3</a>), and its great multitude carries palm branches (<a data-ref=\"REV 7:9\">Rev 7:9</a>)."
+      }
+     ]
+    }
+   ],
+   "white": [
+    {
+     "en": "She calls it the closing gathering of the year and the most joyful. The harvest was in, the Day of Atonement had just passed, and the people felt at peace with God <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"52\">PP 540</a> <span class=\"cite-ref\">DA 447–448</span>. Families lived in booths of green branches to remember the tent life in the wilderness <span class=\"cite-ref\">DA 448</span>."
+    },
+    {
+     "en": "She describes the temple ceremonies of Jesus’ day. Lamps lit the court at night. At dawn a priest drew water from the Kidron and poured it out at the altar, recalling the water from the rock <span class=\"cite-ref\">DA 448–449</span>. Against that background Jesus stood on the last day and called the thirsty to come to Him <span class=\"cite-ref\">DA 453–454</span>."
+    },
+    {
+     "en": "The feast was a memorial and also a type. She says it pointed to the final ingathering, when the harvest of the earth is brought home <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"52\">PP 541</a>. She adds that it would be well for God’s people now “to have a Feast of Tabernacles,” a glad remembering of how God has led them <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"52\">PP 540–541</a>. A question-and-answer book by William Fagal of the White Estate reads this as a call for something like the feast, and compares camp meetings. He finds nothing in her writings that asks Christians to keep the feasts, and notes that she did not keep them herself <span class=\"cite-ref\">101 Questions, 165</span>."
+    }
+   ],
+   "today": {
+    "en": "Sukkot, 15 to 21 Tishri. Families still build a booth and take up the palm branch, myrtle, willow and citron."
+   },
+   "image": {
+    "src": "img/feasts/tabernacles.webp",
+    "width": 1600,
+    "height": 873,
+    "thumb": "img/feasts/tabernacles-thumb.webp"
+   }
+  },
+  {
+   "id": "eighth-day",
+   "level": "brief",
+   "kind": "law",
+   "pilgrim": false,
+   "verse": "NUM 29:35",
+   "title": {
+    "en": "The Eighth Day, a solemn assembly"
+   },
+   "short": {
+    "en": "The Eighth Day"
+   },
+   "chapter": {
+    "en": "Numbers 29:35–38"
+   },
+   "name": {
+    "en": "Hebrew <i>Shemini Atzeret</i>, “eighth day of assembly”"
+   },
+   "when": {
+    "en": "22nd day of the seventh month"
+   },
+   "where": {
+    "en": "<a data-ref=\"LEV 23:36\">Lev 23:36</a>, <a data-ref=\"LEV 23:39\">39</a>; <a data-ref=\"NUM 29:35-38\">Num 29:35–38</a>; <a data-ref=\"1KI 8:66\">1 Kgs 8:66</a>; <a data-ref=\"2CH 7:9-10\">2 Chr 7:9–10</a>; <a data-ref=\"NEH 8:18\">Neh 8:18</a> (compare <a data-ref=\"JHN 7:37\">John 7:37</a>)"
+   },
+   "summary": {
+    "en": "A closing day of assembly after the seven days of Tabernacles. The Law counts it separately and gives it offerings of its own."
+   },
+   "picture": {
+    "en": "A crowd stands before the temple at evening while others walk home past a half-dismantled booth. One bullock and lambs lie on a stone altar, and eight discs cross the sky, the last one bright."
+   },
+   "parts": [
+    {
+     "at": [
+      568,
+      78
+     ],
+     "title": {
+      "en": "A day of its own"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 23:36\">Lev 23:36</a>, <a data-ref=\"LEV 23:39\">39</a>"
+     },
+     "text": {
+      "en": "The booths were for seven days. The eighth day is a further “sabbath” and holy convocation, with no command to dwell in booths."
+     }
+    },
+    {
+     "at": [
+      120,
+      264
+     ],
+     "title": {
+      "en": "A solemn assembly"
+     },
+     "refs": {
+      "en": "<a data-ref=\"NUM 29:35\">Num 29:35</a>; <a data-ref=\"NEH 8:18\">Neh 8:18</a>"
+     },
+     "text": {
+      "en": "The Hebrew word is <i>atzeret</i>, a closing gathering. The same word is used for the seventh day of Unleavened Bread (<a data-ref=\"DEU 16:8\">Deut 16:8</a>)."
+     }
+    },
+    {
+     "at": [
+      404,
+      346
+     ],
+     "title": {
+      "en": "One bullock"
+     },
+     "refs": {
+      "en": "<a data-ref=\"NUM 29:36-38\">Num 29:36–38</a>"
+     },
+     "text": {
+      "en": "After seventy bullocks in seven days, the eighth day has one bullock, one ram and seven lambs. The count starts again."
+     }
+    },
+    {
+     "at": [
+      520,
+      240
+     ],
+     "title": {
+      "en": "Sent home glad"
+     },
+     "refs": {
+      "en": "<a data-ref=\"1KI 8:66\">1 Kgs 8:66</a>; <a data-ref=\"2CH 7:10\">2 Chr 7:10</a>"
+     },
+     "text": {
+      "en": "After Solomon’s feast the people went to their tents “joyful and glad of heart for all the goodness that the LORD had done.”"
+     }
+    },
+    {
+     "at": [
+      358,
+      202
+     ],
+     "title": {
+      "en": "The booth taken down"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 23:42\">Lev 23:42</a>"
+     },
+     "text": {
+      "en": "“Ye shall dwell in booths seven days.” On the eighth day the people were in their houses again."
+     }
+    }
+   ],
+   "columns": [
+    {
+     "title": {
+      "en": "In the Old Testament"
+     },
+     "text": [
+      {
+       "en": "Leviticus mentions the eighth day twice, and Numbers lists its offerings. Nehemiah records that it was kept “according unto the manner” (<a data-ref=\"NEH 8:18\">Neh 8:18</a>)."
+      },
+      {
+       "en": "Kings says Solomon sent the people away “on the eighth day” (<a data-ref=\"1KI 8:66\">1 Kgs 8:66</a>). Chronicles says they held a solemn assembly on the eighth day and went home on the twenty-third of the month (<a data-ref=\"2CH 7:9-10\">2 Chr 7:9–10</a>)."
+      },
+      {
+       "en": "Jewish tradition treats it as a festival in its own right. <span class=\"cite-ref\">Jewish Encyclopedia</span> <span class=\"cite-ref\">My Jewish Learning</span> The later custom of finishing and restarting the yearly reading of the Law on this day, called Simchat Torah, is not in the Bible."
+      }
+     ]
+    },
+    {
+     "title": {
+      "en": "In the New Testament"
+     },
+     "text": [
+      {
+       "en": "“In the last day, that great day of the feast, Jesus stood and cried” (<a data-ref=\"JHN 7:37\">John 7:37</a>). Commentators are divided over whether John means the seventh day of Tabernacles or this eighth day. <span class=\"cite-ref\">Commentaries on John 7:37</span> <span class=\"cite-ref\">NET Bible note</span>"
+      },
+      {
+       "en": "No other New Testament passage refers to it."
+      }
+     ]
+    }
+   ],
+   "white": [
+    {
+     "en": "She gives it one sentence. An eighth day was added to the seven and was kept in the same way as the first, as a holy gathering <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"52\">PP 540</a>. In telling Nehemiah 8 she dates the feast from the fifteenth to the twenty-second of the month, which takes in the eighth day <span class=\"cite-ref\">PK 665</span>."
+    },
+    {
+     "en": "In <i>The Desire of Ages</i> Jesus cries out on “the last day, that great day of the feast” <span class=\"cite-ref\">DA 453</span>. She does not say whether that was the seventh day or the eighth. No statement giving the eighth day a meaning of its own was found."
+    }
+   ],
+   "today": {
+    "en": "Shemini Atzeret, 22 Tishri, joined with Simchat Torah."
+   },
+   "image": {
+    "src": "img/feasts/eighth-day.webp",
+    "width": 1600,
+    "height": 1047,
+    "thumb": "img/feasts/eighth-day-thumb.webp"
+   }
+  },
+  {
+   "id": "new-moon",
+   "level": "brief",
+   "kind": "law",
+   "pilgrim": false,
+   "verse": "NUM 10:10",
+   "title": {
+    "en": "The New Moon"
+   },
+   "short": {
+    "en": "New Moon"
+   },
+   "chapter": {
+    "en": "Numbers 28:11–15"
+   },
+   "name": {
+    "en": "Hebrew <i>Rosh Chodesh</i>, “head of the month”"
+   },
+   "when": {
+    "en": "1st day of every month"
+   },
+   "where": {
+    "en": "<a data-ref=\"NUM 10:10\">Num 10:10</a>; <a data-ref=\"NUM 28:11-15\">28:11–15</a>; <a data-ref=\"1SA 20:5\">1 Sam 20:5</a>, <a data-ref=\"1SA 20:18\">18</a>, <a data-ref=\"1SA 20:24-27\">24–27</a>; <a data-ref=\"2KI 4:23\">2 Kgs 4:23</a>; <a data-ref=\"PSA 81:3\">Ps 81:3</a>; <a data-ref=\"ISA 1:13-14\">Isa 1:13–14</a>; <a data-ref=\"ISA 66:23\">66:23</a>; <a data-ref=\"EZK 46:1-6\">Ezek 46:1–6</a>; <a data-ref=\"HOS 2:11\">Hos 2:11</a>; <a data-ref=\"AMO 8:5\">Amos 8:5</a>; <a data-ref=\"EZR 3:5\">Ezra 3:5</a>; <a data-ref=\"NEH 10:33\">Neh 10:33</a>; <a data-ref=\"COL 2:16\">Col 2:16</a>"
+   },
+   "summary": {
+    "en": "The first day of each month, marked with trumpets and extra offerings. The whole calendar of feasts hangs on it."
+   },
+   "picture": {
+    "en": "Two priests blow silver trumpets beside a smoking altar under a thin crescent moon. A table is laid at the right and a market stall stands empty at the left."
+   },
+   "parts": [
+    {
+     "at": [
+      306,
+      60
+     ],
+     "title": {
+      "en": "The first sliver of the moon"
+     },
+     "refs": {
+      "en": "<a data-ref=\"NUM 28:11\">Num 28:11</a>, <a data-ref=\"NUM 28:14\">14</a>"
+     },
+     "text": {
+      "en": "A biblical month begins with the new moon. Passover on the 14th and Tabernacles on the 15th fall at full moon because the months start here."
+     }
+    },
+    {
+     "at": [
+      364,
+      138
+     ],
+     "title": {
+      "en": "Trumpets over the offerings"
+     },
+     "refs": {
+      "en": "<a data-ref=\"NUM 10:10\">Num 10:10</a>; <a data-ref=\"PSA 81:3\">Ps 81:3</a>"
+     },
+     "text": {
+      "en": "The priests blew the silver trumpets “in the beginnings of your months.” The psalm says, “Blow up the trumpet in the new moon.”"
+     }
+    },
+    {
+     "at": [
+      216,
+      234
+     ],
+     "title": {
+      "en": "The offering of the month"
+     },
+     "refs": {
+      "en": "<a data-ref=\"NUM 28:11-15\">Num 28:11–15</a>"
+     },
+     "text": {
+      "en": "Two young bullocks, a ram and seven lambs, with flour, oil and wine, and a goat for a sin offering. It is larger than the Sabbath offering."
+     }
+    },
+    {
+     "at": [
+      534,
+      302
+     ],
+     "title": {
+      "en": "The king’s table"
+     },
+     "refs": {
+      "en": "<a data-ref=\"1SA 20:5\">1 Sam 20:5</a>, <a data-ref=\"1SA 20:18\">18</a>, <a data-ref=\"1SA 20:24-27\">24–27</a>"
+     },
+     "text": {
+      "en": "Saul held a feast at the new moon and expected his household at the table. David’s empty place on the first day, and again on the second, gave him away."
+     }
+    },
+    {
+     "at": [
+      120,
+      310
+     ],
+     "title": {
+      "en": "Trade stopped"
+     },
+     "refs": {
+      "en": "<a data-ref=\"AMO 8:5\">Amos 8:5</a>"
+     },
+     "text": {
+      "en": "Dishonest merchants complained, “When will the new moon be gone, that we may sell corn?” The Law does not forbid work on the day, yet the markets were shut."
+     }
+    }
+   ],
+   "columns": [
+    {
+     "title": {
+      "en": "In the Old Testament"
+     },
+     "text": [
+      {
+       "en": "The new moon is not in the list of <a data-ref=\"LEV 23:1\">Leviticus 23</a>, and the Law never calls it a holy convocation. Its offerings come in <a data-ref=\"NUM 28:1\">Numbers 28</a>, between the Sabbath and the Passover."
+      },
+      {
+       "en": "The histories and the prophets pair it with the Sabbath again and again (<a data-ref=\"ISA 1:13\">Isa 1:13</a>; <a data-ref=\"EZK 46:1-3\">Ezek 46:1–3</a>; <a data-ref=\"HOS 2:11\">Hos 2:11</a>; <a data-ref=\"AMO 8:5\">Amos 8:5</a>). The Shunammite’s husband assumed a visit to the prophet belonged to “new moon” or “sabbath” (<a data-ref=\"2KI 4:23\">2 Kgs 4:23</a>). <span class=\"cite-ref\">Encyclopedia of the Bible</span>"
+      },
+      {
+       "en": "It was restored after the exile (<a data-ref=\"EZR 3:5\">Ezra 3:5</a>; <a data-ref=\"NEH 10:33\">Neh 10:33</a>). Isaiah’s last chapter looks to a time when “from one new moon to another, and from one sabbath to another, shall all flesh come to worship before me” (<a data-ref=\"ISA 66:23\">Isa 66:23</a>). In Ezekiel’s temple the east gate of the inner court is opened on the Sabbath and on the new moon (<a data-ref=\"EZK 46:1\">Ezek 46:1</a>)."
+      }
+     ]
+    },
+    {
+     "title": {
+      "en": "In the New Testament"
+     },
+     "text": [
+      {
+       "en": "The New Testament mentions the new moon once: “Let no man therefore judge you in meat, or in drink, or in respect of an holyday, or of the new moon, or of the sabbath days: which are a shadow of things to come; but the body is of Christ” (<a data-ref=\"COL 2:16-17\">Col 2:16–17</a>)."
+      },
+      {
+       "en": "Christians read this verse differently. Some apply it to every sabbath. Others apply it to the yearly feast sabbaths of <a data-ref=\"LEV 23:1\">Leviticus 23</a> and not to the weekly Sabbath."
+      }
+     ]
+    }
+   ],
+   "white": [
+    {
+     "en": "She touches on it in the story of David and Jonathan. She calls the new moon “a sacred festival,” at which both men were expected at Saul’s table. David’s empty seat brought the king’s anger into the open <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"64\">PP 654–655</a>."
+    },
+    {
+     "en": "She also echoes <a data-ref=\"ISA 66:23\">Isaiah 66:23</a>. The saved will meet to worship every Sabbath and every new moon <span class=\"cite-ref\">6T 368</span>. No statement on whether or how Christians should mark the new moon was found."
+    }
+   ],
+   "today": {
+    "en": "Rosh Chodesh, a minor festival at the start of each month."
+   },
+   "image": {
+    "src": "img/feasts/new-moon.webp",
+    "width": 1600,
+    "height": 1013,
+    "thumb": "img/feasts/new-moon-thumb.webp"
+   }
+  },
+  {
+   "id": "jubilee",
+   "level": "detail",
+   "kind": "law",
+   "pilgrim": false,
+   "verse": "LEV 25:10",
+   "title": {
+    "en": "The Sabbath year and the Jubilee"
+   },
+   "short": {
+    "en": "Sabbath year, Jubilee"
+   },
+   "chapter": {
+    "en": "Leviticus 25"
+   },
+   "name": {
+    "en": "Hebrew <i>Shemitah</i>, “release,” and <i>Yovel</i>, “ram’s horn”"
+   },
+   "when": {
+    "en": "Every seventh year, and the fiftieth year"
+   },
+   "where": {
+    "en": "<a data-ref=\"EXO 23:10-11\">Exod 23:10–11</a>; <a data-ref=\"LEV 25:1\">Lev 25</a>; <a data-ref=\"LEV 26:34-35\">26:34–35</a>; <a data-ref=\"LEV 27:16-24\">27:16–24</a>; <a data-ref=\"DEU 15:1-18\">Deut 15:1–18</a>; <a data-ref=\"DEU 31:10-13\">31:10–13</a>; <a data-ref=\"2CH 36:21\">2 Chr 36:21</a>; <a data-ref=\"NEH 10:31\">Neh 10:31</a>; <a data-ref=\"ISA 61:1-2\">Isa 61:1–2</a>; <a data-ref=\"JER 34:8-17\">Jer 34:8–17</a>; <a data-ref=\"EZK 46:17\">Ezek 46:17</a>; <a data-ref=\"LUK 4:16-21\">Luke 4:16–21</a>"
+   },
+   "summary": {
+    "en": "The Sabbath stretched to years. Every seventh year the land rested and debts were released. After seven of those came the Jubilee, when land and people went free."
+   },
+   "picture": {
+    "en": "An open gate with a family embracing before their house. In front, a plough lies idle in an unsown field where animals graze, beside a counting wheel, a broken tablet marked with a debt and a ram’s horn."
+   },
+   "parts": [
+    {
+     "at": [
+      324,
+      277
+     ],
+     "title": {
+      "en": "The land rests"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 25:2-5\">Lev 25:2–5</a>"
+     },
+     "text": {
+      "en": "“The seventh year shall be a sabbath of rest unto the land.” No sowing, no pruning and no gathered harvest."
+     }
+    },
+    {
+     "at": [
+      416,
+      152
+     ],
+     "title": {
+      "en": "The open gate"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EXO 23:11\">Exod 23:11</a>; <a data-ref=\"LEV 25:6-7\">Lev 25:6–7</a>"
+     },
+     "text": {
+      "en": "Whatever grew by itself was food for all alike: the owner, his servants, the poor, the stranger, the cattle and the wild animals."
+     }
+    },
+    {
+     "at": [
+      445,
+      370
+     ],
+     "title": {
+      "en": "Debts released"
+     },
+     "refs": {
+      "en": "<a data-ref=\"DEU 15:1-11\">Deut 15:1–11</a>"
+     },
+     "text": {
+      "en": "At the end of every seven years each creditor released what he had lent his neighbour. “It is called the LORD’S release.” Israel was warned not to refuse a loan because the seventh year was near."
+     }
+    },
+    {
+     "at": [
+      120,
+      170
+     ],
+     "title": {
+      "en": "Seven sabbaths of years"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 25:8\">Lev 25:8</a>"
+     },
+     "text": {
+      "en": "Seven times seven years make forty-nine. Jewish teachers have long debated whether the Jubilee was the forty-ninth year or the year after it. The text says “the fiftieth year.” <span class=\"cite-ref\">Wikipedia, Jubilee</span>"
+     }
+    },
+    {
+     "at": [
+      565,
+      333
+     ],
+     "title": {
+      "en": "The trumpet of the Jubilee"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 25:9-10\">Lev 25:9–10</a>"
+     },
+     "text": {
+      "en": "A ram’s horn sounded through the land on the Day of Atonement. The word jubilee comes from <i>yovel</i>, the Hebrew for that horn."
+     }
+    },
+    {
+     "at": [
+      546,
+      78
+     ],
+     "title": {
+      "en": "Every man to his possession"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 25:10\">Lev 25:10</a>, <a data-ref=\"LEV 25:13\">13</a>, <a data-ref=\"LEV 25:23-28\">23–28</a>"
+     },
+     "text": {
+      "en": "Land sold since the last Jubilee went back to the family that first received it. “The land shall not be sold for ever: for the land is mine.”"
+     }
+    },
+    {
+     "at": [
+      533,
+      118
+     ],
+     "title": {
+      "en": "Liberty"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LEV 25:10\">Lev 25:10</a>, <a data-ref=\"LEV 25:39-42\">39–42</a>"
+     },
+     "text": {
+      "en": "An Israelite who had sold himself for debt went free with his children. “For they are my servants, which I brought forth out of the land of Egypt.”"
+     }
+    }
+   ],
+   "columns": [
+    {
+     "title": {
+      "en": "In the Old Testament"
+     },
+     "text": [
+      {
+       "en": "These are years, not days. They belong with the feasts because the Law builds them on the same pattern of sevens, and Leviticus sets them straight after the feast calendar."
+      },
+      {
+       "en": "God promised a harvest in the sixth year large enough for three years (<a data-ref=\"LEV 25:20-22\">Lev 25:20–22</a>). A Hebrew servant was also freed after six years of service (<a data-ref=\"EXO 21:2\">Exod 21:2</a>; <a data-ref=\"DEU 15:12-18\">Deut 15:12–18</a>)."
+      },
+      {
+       "en": "The record of obedience is poor. Jeremiah condemns Jerusalem for freeing its slaves and then taking them back (<a data-ref=\"JER 34:8-17\">Jer 34:8–17</a>). Chronicles says the seventy years of exile let the land enjoy the sabbaths it had missed (<a data-ref=\"2CH 36:21\">2 Chr 36:21</a>; <a data-ref=\"LEV 26:34-35\">Lev 26:34–35</a>). After the exile the people vowed to keep the seventh year (<a data-ref=\"NEH 10:31\">Neh 10:31</a>)."
+      },
+      {
+       "en": "Scripture has no clear record of a Jubilee being kept. Ezekiel refers to it as “the year of liberty” (<a data-ref=\"EZK 46:17\">Ezek 46:17</a>). <span class=\"cite-ref\">Encyclopedia of the Bible</span>"
+      }
+     ]
+    },
+    {
+     "title": {
+      "en": "In the New Testament"
+     },
+     "text": [
+      {
+       "en": "In the synagogue at Nazareth Jesus read from Isaiah 61: “to preach deliverance to the captives … to set at liberty them that are bruised, to preach the acceptable year of the Lord.” Then he said, “This day is this scripture fulfilled in your ears” (<a data-ref=\"LUK 4:16-21\">Luke 4:16–21</a>)."
+      },
+      {
+       "en": "Isaiah’s phrase “proclaim liberty” uses the Jubilee word of <a data-ref=\"LEV 25:10\">Leviticus 25:10</a>. Many readers therefore hear the Jubilee behind Jesus’ announcement."
+      },
+      {
+       "en": "The Lord’s Prayer asks, “Forgive us our debts, as we forgive our debtors” (<a data-ref=\"MAT 6:12\">Matt 6:12</a>)."
+      }
+     ]
+    }
+   ],
+   "white": [
+    {
+     "en": "Every seventh year the land rested. Nothing was sown or pruned, and what grew by itself was free to the stranger, the orphan, the widow and even the animals <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"51\">PP 531</a>. She sees a double benefit. The soil recovered, and the people had time to rest, pray and teach their children. Hebrew servants went free with provisions, and debts were released <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"51\">PP 532</a>."
+    },
+    {
+     "en": "The fiftieth year was announced by trumpet on the Day of Atonement. Land went back to the family that first held it, and those still in bondage were freed <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"51\">PP 533</a>. She stresses the reason. The land was God’s and the people were His tenants, so the poor had as much right to a place in God’s world as the rich <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"51\">PP 534</a>."
+    },
+    {
+     "en": "She treats it as wise social law. It checked both great wealth and hopeless poverty. She argues that if its principles were followed now there would be far less want and far less conflict between classes <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"51\">PP 534–536</a>."
+    }
+   ],
+   "today": {
+    "en": "The Sabbath year is still counted in Israel. The last was 5782 (autumn 2021 to autumn 2022) and the next is 5789 (autumn 2028 to autumn 2029). The Jubilee is not counted."
+   },
+   "image": {
+    "src": "img/feasts/jubilee.webp",
+    "width": 1600,
+    "height": 1160,
+    "thumb": "img/feasts/jubilee-thumb.webp"
+   }
+  },
+  {
+   "id": "purim",
+   "level": "none",
+   "kind": "later",
+   "pilgrim": false,
+   "verse": "EST 9:22",
+   "title": {
+    "en": "Purim"
+   },
+   "short": {
+    "en": "Purim"
+   },
+   "chapter": {
+    "en": "Esther 9"
+   },
+   "name": {
+    "en": "Hebrew <i>Purim</i>, “lots”"
+   },
+   "when": {
+    "en": "14th and 15th days of the twelfth month, Adar"
+   },
+   "where": {
+    "en": "<a data-ref=\"EST 3:7\">Esth 3:7</a>; <a data-ref=\"EST 9:17-32\">9:17–32</a>, and the whole book of Esther"
+   },
+   "summary": {
+    "en": "Two days of feasting that remember how the Jews of the Persian empire were saved from Haman’s plot. The name comes from the lot he cast to choose the day."
+   },
+   "picture": {
+    "en": "A king on his throne holds out a golden sceptre. On the floor before him lie a board with dice, sackcloth and ashes and a sealed scroll. Tables hold food and gifts, and an open book lies by a crown."
+   },
+   "parts": [
+    {
+     "at": [
+      381,
+      346
+     ],
+     "title": {
+      "en": "Pur, the lot"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EST 3:7\">Esth 3:7</a>; <a data-ref=\"EST 9:24-26\">9:24–26</a>"
+     },
+     "text": {
+      "en": "Haman cast lots from month to month to find a day to destroy the Jews. The lot fell on the twelfth month, Adar. “Wherefore they called these days Purim after the name of Pur.”"
+     }
+    },
+    {
+     "at": [
+      320,
+      132
+     ],
+     "title": {
+      "en": "The golden sceptre"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EST 4:11\">Esth 4:11</a>; <a data-ref=\"EST 5:2\">5:2</a>; <a data-ref=\"EST 8:4\">8:4</a>"
+     },
+     "text": {
+      "en": "Anyone who came to the king unsummoned was put to death, unless he held out the golden sceptre. Esther went in, and he held it out."
+     }
+    },
+    {
+     "at": [
+      258,
+      413
+     ],
+     "title": {
+      "en": "The king’s ring"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EST 3:10-13\">Esth 3:10–13</a>; <a data-ref=\"EST 8:2\">8:2</a>, <a data-ref=\"EST 8:8-10\">8–10</a>"
+     },
+     "text": {
+      "en": "Haman’s decree was sealed with the king’s ring and could not be reversed. The same ring, given to Mordecai, sealed a second decree that let the Jews defend themselves."
+     }
+    },
+    {
+     "at": [
+      144,
+      360
+     ],
+     "title": {
+      "en": "Sackcloth and a three-day fast"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EST 4:1-3\">Esth 4:1–3</a>, <a data-ref=\"EST 4:16\">16</a>; <a data-ref=\"EST 9:31\">9:31</a>"
+     },
+     "text": {
+      "en": "Mordecai put on sackcloth with ashes. Esther asked all the Jews of Shushan to fast three days before she went to the king."
+     }
+    },
+    {
+     "at": [
+      316,
+      323
+     ],
+     "title": {
+      "en": "The twelfth month"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EST 9:1\">Esth 9:1</a>, <a data-ref=\"EST 9:17-21\">17–21</a>"
+     },
+     "text": {
+      "en": "The fighting was on the 13th of Adar. The Jews of the provinces rested on the 14th. In Shushan they fought a second day and rested on the 15th. Both days were kept."
+     }
+    },
+    {
+     "at": [
+      518,
+      252
+     ],
+     "title": {
+      "en": "Portions and gifts to the poor"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EST 9:19\">Esth 9:19</a>, <a data-ref=\"EST 9:22\">22</a>"
+     },
+     "text": {
+      "en": "The days were to be “days of feasting and joy, and of sending portions one to another, and gifts to the poor.”"
+     }
+    },
+    {
+     "at": [
+      590,
+      136
+     ],
+     "title": {
+      "en": "Written in the book"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EST 9:20\">Esth 9:20</a>, <a data-ref=\"EST 9:26-32\">26–32</a>"
+     },
+     "text": {
+      "en": "Mordecai and Esther wrote to all the Jews, confirming the days for every generation. “And the decree of Esther confirmed these matters of Purim; and it was written in the book.”"
+     }
+    }
+   ],
+   "columns": [
+    {
+     "title": {
+      "en": "In the Old Testament"
+     },
+     "text": [
+      {
+       "en": "Purim is the only feast in the Hebrew Bible that was not given through Moses. It was established by Mordecai and Esther, and the Jews took it “upon them, and upon their seed” (<a data-ref=\"EST 9:27\">Esth 9:27</a>)."
+      },
+      {
+       "en": "The events fall in the reign of Ahasuerus, usually identified with Xerxes I of Persia (486–465 B.C.)."
+      },
+      {
+       "en": "The book of Esther never mentions the name of God. Its turning point is Mordecai’s question: “Who knoweth whether thou art come to the kingdom for such a time as this?” (<a data-ref=\"EST 4:14\">Esth 4:14</a>)."
+      },
+      {
+       "en": "In the Apocrypha the 14th of Adar is called “Mordecai’s day” (2 Macc 15:36)."
+      }
+     ]
+    },
+    {
+     "title": {
+      "en": "In the New Testament"
+     },
+     "text": [
+      {
+       "en": "The New Testament does not mention Purim."
+      },
+      {
+       "en": "A few commentators have suggested that the unnamed “feast of the Jews” in <a data-ref=\"JHN 5:1\">John 5:1</a> was Purim. Most think it was Passover, Pentecost or Tabernacles, and the question is open. <span class=\"cite-ref\">Commentaries on John 5:1</span>"
+      }
+     ]
+    }
+   ],
+   "white": [
+    {
+     "en": "No statement of hers about the feast of Purim was found. She does tell the story behind it. She identifies Ahasuerus as Xerxes, sees Satan behind Haman’s plot, and says angels guarded the Jews on the day set for their destruction <span class=\"cite-ref\">PK 598–602</span>. She quotes <a data-ref=\"EST 8:17\">Esther 8:17</a>, that the Jews had “a feast and a good day,” but does not go on to the appointing of the days of Purim."
+    },
+    {
+     "en": "The lesson she draws is about the future. She expects a similar decree against those who keep God’s commandments in the last days, and says God will defend them as He did then <span class=\"cite-ref\">PK 605</span>."
+    }
+   ],
+   "today": {
+    "en": "Purim, 14 Adar (15 Adar in Jerusalem). The scroll of Esther is read aloud. In a leap year it is kept in the second Adar. <span class=\"cite-ref\">Wikipedia, Purim</span>"
+   },
+   "image": {
+    "src": "img/feasts/purim.webp",
+    "width": 1600,
+    "height": 1142,
+    "thumb": "img/feasts/purim-thumb.webp"
+   }
+  },
+  {
+   "id": "dedication",
+   "level": "none",
+   "kind": "later",
+   "pilgrim": false,
+   "verse": "JHN 10:22-23",
+   "title": {
+    "en": "The Feast of Dedication"
+   },
+   "short": {
+    "en": "Dedication (Hanukkah)"
+   },
+   "chapter": {
+    "en": "John 10:22"
+   },
+   "name": {
+    "en": "Hebrew <i>Hanukkah</i>, “dedication”"
+   },
+   "when": {
+    "en": "25th day of the ninth month, Chisleu, for eight days"
+   },
+   "where": {
+    "en": "<a data-ref=\"JHN 10:22-23\">John 10:22–23</a>. Background: 1 Macc 4:36–59; 2 Macc 10:1–8 (Apocrypha)"
+   },
+   "summary": {
+    "en": "An eight-day winter feast that remembers the cleansing of the temple after it had been defiled. Its story is told in the books of Maccabees, and John records Jesus in the temple at the feast."
+   },
+   "picture": {
+    "en": "A seven-branched lampstand burns in a temple colonnade on a rainy winter day, beside an altar of new stones, a jar of oil and palm branches. Men walk among the columns."
+   },
+   "parts": [
+    {
+     "at": [
+      488,
+      144
+     ],
+     "title": {
+      "en": "Solomon’s porch"
+     },
+     "refs": {
+      "en": "<a data-ref=\"JHN 10:23\">John 10:23</a>; <a data-ref=\"ACT 3:11\">Acts 3:11</a>; <a data-ref=\"ACT 5:12\">5:12</a>"
+     },
+     "text": {
+      "en": "A covered colonnade on the east side of the temple court. Jesus walked there at the feast, and the first believers later met there."
+     }
+    },
+    {
+     "at": [
+      249,
+      46
+     ],
+     "title": {
+      "en": "It was winter"
+     },
+     "refs": {
+      "en": "<a data-ref=\"JHN 10:22\">John 10:22</a>; 1 Macc 4:52"
+     },
+     "text": {
+      "en": "The feast begins on the 25th of Chisleu, the ninth month, which falls in late November or December."
+     }
+    },
+    {
+     "at": [
+      234,
+      240
+     ],
+     "title": {
+      "en": "The lampstand relit"
+     },
+     "refs": {
+      "en": "1 Macc 4:49–50"
+     },
+     "text": {
+      "en": "Judas Maccabeus and his brothers brought the lampstand, the altar of incense and the table back into the temple and lit the lamps, “that they might give light in the temple.”"
+     }
+    },
+    {
+     "at": [
+      109,
+      298
+     ],
+     "title": {
+      "en": "A new altar"
+     },
+     "refs": {
+      "en": "1 Macc 4:44–47, 52–54"
+     },
+     "text": {
+      "en": "The defiled altar was pulled down and its stones were stored away. A new one was built of whole stones, and sacrifice began again on the very day it had been profaned."
+     }
+    },
+    {
+     "at": [
+      370,
+      348
+     ],
+     "title": {
+      "en": "Eight days"
+     },
+     "refs": {
+      "en": "1 Macc 4:56–59; 2 Macc 10:6–7"
+     },
+     "text": {
+      "en": "They kept the dedication of the altar eight days with gladness and decreed that it be kept every year. Second Maccabees says it was kept like the Feast of Tabernacles, with branches and palms."
+     }
+    },
+    {
+     "at": [
+      319,
+      310
+     ],
+     "title": {
+      "en": "The jar of oil"
+     },
+     "refs": {
+      "en": "Later tradition"
+     },
+     "text": {
+      "en": "The story of one day’s oil burning for eight days is not in the Bible or in Maccabees. It comes from the Talmud, centuries later. So does the nine-branched Hanukkah lamp. The temple lampstand had seven branches (<a data-ref=\"EXO 25:31-37\">Exod 25:31–37</a>)."
+     }
+    }
+   ],
+   "columns": [
+    {
+     "title": {
+      "en": "Between the Testaments"
+     },
+     "text": [
+      {
+       "en": "This feast is not in the Old Testament. It arose in the second century B.C., after the last Old Testament book was written."
+      },
+      {
+       "en": "The Syrian king Antiochus IV Epiphanes banned the Jewish religion and defiled the temple in 167 B.C. A priestly family, the Maccabees, led a revolt, retook Jerusalem and rededicated the temple on 25 Chisleu, about 164 B.C. (1 Macc 1:41–64; 4:36–59). <span class=\"cite-ref\">ISBE</span> <span class=\"cite-ref\">Encyclopedia of the Bible</span>"
+      },
+      {
+       "en": "First and Second Maccabees are in the Apocrypha. Catholic and Orthodox Bibles include them. Protestant Bibles do not, though the King James Version of 1611 printed them between the Testaments."
+      },
+      {
+       "en": "The Hebrew word <i>hanukkah</i> is used in the Old Testament for other dedications: of the altar (<a data-ref=\"NUM 7:10-11\">Num 7:10–11</a>), of Solomon’s temple (<a data-ref=\"2CH 7:9\">2 Chr 7:9</a>) and of the wall of Jerusalem (<a data-ref=\"NEH 12:27\">Neh 12:27</a>). Josephus, in the first century, calls this feast “Lights.”"
+      }
+     ]
+    },
+    {
+     "title": {
+      "en": "In the New Testament"
+     },
+     "text": [
+      {
+       "en": "<a data-ref=\"JHN 10:22\">John 10:22</a> is the only mention of this feast in the Bible."
+      },
+      {
+       "en": "There the leaders asked Jesus, “If thou be the Christ, tell us plainly.” He answered, “My sheep hear my voice … I and my Father are one” (<a data-ref=\"JHN 10:24-30\">John 10:24–30</a>). They took up stones to stone him."
+      },
+      {
+       "en": "John does not say whether Jesus came up for the feast or was already in Jerusalem. He records the setting and the conversation."
+      }
+     ]
+    }
+   ],
+   "white": [
+    {
+     "en": "No statement of hers about the Feast of Dedication was found. Searches of her books for the feast by name and for <a data-ref=\"JHN 10:22\">John 10:22</a> turned up nothing."
+    },
+    {
+     "en": "A chapter on this feast does appear on the White Estate’s website. It is by Alfred Edersheim, from the reference library there, and is not hers."
+    }
+   ],
+   "today": {
+    "en": "Hanukkah, eight days from 25 Kislev, with one more lamp lit each night."
+   },
+   "image": {
+    "src": "img/feasts/dedication.webp",
+    "width": 1600,
+    "height": 1048,
+    "thumb": "img/feasts/dedication-thumb.webp"
+   }
+  },
+  {
+   "id": "four-fasts",
+   "level": "none",
+   "kind": "later",
+   "pilgrim": false,
+   "verse": "ZEC 8:19",
+   "title": {
+    "en": "The four fasts"
+   },
+   "short": {
+    "en": "The four fasts"
+   },
+   "chapter": {
+    "en": "Zechariah 8:19"
+   },
+   "name": {
+    "en": "The fasts of the fourth, fifth, seventh and tenth months"
+   },
+   "when": {
+    "en": "In the fourth, fifth, seventh and tenth months"
+   },
+   "where": {
+    "en": "<a data-ref=\"ZEC 7:1-7\">Zech 7:1–7</a>; <a data-ref=\"ZEC 8:18-19\">8:18–19</a>; <a data-ref=\"2KI 25:1-9\">2 Kgs 25:1–9</a>, <a data-ref=\"2KI 25:25\">25</a>; <a data-ref=\"JER 39:1-2\">Jer 39:1–2</a>; <a data-ref=\"JER 41:1-3\">41:1–3</a>; <a data-ref=\"JER 52:4-14\">52:4–14</a>; <a data-ref=\"EZK 24:1-2\">Ezek 24:1–2</a>"
+   },
+   "summary": {
+    "en": "Four yearly fasts that mourned the fall of Jerusalem to Babylon. Zechariah promised that they would become feasts of joy."
+   },
+   "picture": {
+    "en": "A city wall is breached and the temple burns behind it, with siege engines and tents outside. A man lies dead on a heap of stones among sackcloth and ashes, and a green shoot grows at the right."
+   },
+   "parts": [
+    {
+     "at": [
+      72,
+      164
+     ],
+     "title": {
+      "en": "Tenth month: the siege begins"
+     },
+     "refs": {
+      "en": "<a data-ref=\"2KI 25:1\">2 Kgs 25:1</a>; <a data-ref=\"JER 52:4\">Jer 52:4</a>; <a data-ref=\"EZK 24:1-2\">Ezek 24:1–2</a>"
+     },
+     "text": {
+      "en": "Nebuchadnezzar’s army camped against Jerusalem and built forts around it on the tenth day of the tenth month. God told Ezekiel in Babylon to write down that very date."
+     }
+    },
+    {
+     "at": [
+      264,
+      228
+     ],
+     "title": {
+      "en": "Fourth month: the wall is breached"
+     },
+     "refs": {
+      "en": "<a data-ref=\"2KI 25:3-4\">2 Kgs 25:3–4</a>; <a data-ref=\"JER 39:2\">Jer 39:2</a>; <a data-ref=\"JER 52:6-7\">52:6–7</a>"
+     },
+     "text": {
+      "en": "After about a year and a half the famine was severe, and the city was broken up on the ninth day of the fourth month."
+     }
+    },
+    {
+     "at": [
+      458,
+      142
+     ],
+     "title": {
+      "en": "Fifth month: the temple is burned"
+     },
+     "refs": {
+      "en": "<a data-ref=\"2KI 25:8-9\">2 Kgs 25:8–9</a>; <a data-ref=\"JER 52:12-13\">Jer 52:12–13</a>"
+     },
+     "text": {
+      "en": "Nebuzaradan burned the house of the LORD, the king’s house and all the great houses. Kings gives the seventh day of the month and Jeremiah the tenth."
+     }
+    },
+    {
+     "at": [
+      280,
+      302
+     ],
+     "title": {
+      "en": "Seventh month: Gedaliah is killed"
+     },
+     "refs": {
+      "en": "<a data-ref=\"2KI 25:25\">2 Kgs 25:25</a>; <a data-ref=\"JER 41:1-3\">Jer 41:1–3</a>"
+     },
+     "text": {
+      "en": "Gedaliah, the governor left over the remnant at Mizpah, was murdered. The survivors fled to Egypt, and the last Jewish rule in the land ended."
+     }
+    },
+    {
+     "at": [
+      240,
+      386
+     ],
+     "title": {
+      "en": "Sackcloth and ashes"
+     },
+     "refs": {
+      "en": "<a data-ref=\"ZEC 7:3-10\">Zech 7:3–10</a>; <a data-ref=\"ISA 58:3-7\">Isa 58:3–7</a>; <a data-ref=\"DAN 9:3\">Dan 9:3</a>"
+     },
+     "text": {
+      "en": "The people had fasted and mourned in these months for seventy years. Zechariah asked whether they had fasted for God at all, and called them to justice and mercy."
+     }
+    },
+    {
+     "at": [
+      502,
+      361
+     ],
+     "title": {
+      "en": "Turned to joy"
+     },
+     "refs": {
+      "en": "<a data-ref=\"ZEC 8:19\">Zech 8:19</a>"
+     },
+     "text": {
+      "en": "As the temple was being rebuilt, the word came that all four fasts would become glad feasts. “Therefore love the truth and peace.”"
+     }
+    }
+   ],
+   "columns": [
+    {
+     "title": {
+      "en": "In the Old Testament"
+     },
+     "text": [
+      {
+       "en": "No law commands these fasts. They grew up among the exiles, and the Bible mentions them only in Zechariah. In the fourth year of Darius, about 518 B.C., a delegation asked the priests whether to go on weeping in the fifth month (<a data-ref=\"ZEC 7:1-3\">Zech 7:1–3</a>)."
+      },
+      {
+       "en": "Zechariah names the months and not the events. Matching them to the events of <a data-ref=\"2KI 25:1\">2 Kings 25</a> and <a data-ref=\"JER 52:1\">Jeremiah 52</a> is the ancient Jewish explanation, and the dates fit. <span class=\"cite-ref\">TheTorah.com</span>"
+      },
+      {
+       "en": "The Bible also records fasts proclaimed for one occasion, for example at Mizpah (<a data-ref=\"1SA 7:6\">1 Sam 7:6</a>), by Jehoshaphat (<a data-ref=\"2CH 20:3\">2 Chr 20:3</a>), in Nineveh (<a data-ref=\"JON 3:5\">Jonah 3:5</a>), by Ezra (<a data-ref=\"EZR 8:21\">Ezra 8:21</a>) and by Esther (<a data-ref=\"EST 4:16\">Esth 4:16</a>). The Day of Atonement is the only fast in the Law."
+      }
+     ]
+    },
+    {
+     "title": {
+      "en": "In the New Testament"
+     },
+     "text": [
+      {
+       "en": "The New Testament does not mention these four fasts."
+      },
+      {
+       "en": "It takes fasting for granted. Jesus fasted forty days (<a data-ref=\"MAT 4:2\">Matt 4:2</a>) and said, “When ye fast, be not, as the hypocrites, of a sad countenance” (<a data-ref=\"MAT 6:16\">Matt 6:16</a>). The Pharisee in his parable fasted twice a week (<a data-ref=\"LUK 18:12\">Luke 18:12</a>). The church at Antioch fasted before sending out Barnabas and Saul (<a data-ref=\"ACT 13:2-3\">Acts 13:2–3</a>)."
+      },
+      {
+       "en": "Jesus foretold a second destruction of Jerusalem and its temple (<a data-ref=\"LUK 19:41-44\">Luke 19:41–44</a>; <a data-ref=\"LUK 21:20-24\">21:20–24</a>). It came in A.D. 70, and Jewish tradition places it on the same day of the fifth month."
+      }
+     ]
+    }
+   ],
+   "white": [
+    {
+     "en": "No statement of hers about these four fasts, or about <a data-ref=\"ZEC 8:19\">Zechariah 8:19</a>, was found."
+    }
+   ],
+   "today": {
+    "en": "The Tenth of Tevet, the Seventeenth of Tammuz, the Ninth of Av and the Fast of Gedaliah on 3 Tishri. The fourth-month fast is kept on the 17th, the day the wall was breached in A.D. 70. Jeremiah gives the 9th for the first breach. <span class=\"cite-ref\">Wikipedia, 17 Tammuz</span>"
+   },
+   "image": {
+    "src": "img/feasts/four-fasts.webp",
+    "width": 1600,
+    "height": 1133,
+    "thumb": "img/feasts/four-fasts-thumb.webp"
+   }
+  },
+  {
+   "id": "in-passing",
+   "level": "brief",
+   "kind": "passing",
+   "pilgrim": false,
+   "verse": "DEU 16:16",
+   "title": {
+    "en": "Named in passing"
+   },
+   "short": {
+    "en": "In passing"
+   },
+   "chapter": {
+    "en": "Other mentions"
+   },
+   "name": {
+    "en": "Feasts the Bible mentions briefly"
+   },
+   "when": {
+    "en": "Various"
+   },
+   "where": {
+    "en": "<a data-ref=\"EXO 23:14-17\">Exod 23:14–17</a>; <a data-ref=\"DEU 16:16\">Deut 16:16</a>; <a data-ref=\"JDG 21:19\">Judg 21:19</a>; <a data-ref=\"1SA 1:3\">1 Sam 1:3</a>; <a data-ref=\"1KI 12:32-33\">1 Kgs 12:32–33</a>; <a data-ref=\"NEH 10:34\">Neh 10:34</a>; <a data-ref=\"NEH 13:31\">13:31</a>; <a data-ref=\"JHN 5:1\">John 5:1</a>"
+   },
+   "summary": {
+    "en": "Yearly gatherings and observances that Scripture names without a law or a full description, and one feast it condemns."
+   },
+   "picture": {
+    "en": "A pool with porches below a hill road that leads to the temple. Dancers move in the vineyards at the left, a golden calf stands on a pedestal at the right, and a pile of wood lies by the road."
+   },
+   "parts": [
+    {
+     "at": [
+      184,
+      328
+     ],
+     "title": {
+      "en": "A feast of the Jews"
+     },
+     "refs": {
+      "en": "<a data-ref=\"JHN 5:1-2\">John 5:1–2</a>"
+     },
+     "text": {
+      "en": "Jesus went up to Jerusalem for a feast that John does not name, and healed a man at the pool of Bethesda, which had five porches. Passover, Pentecost, Tabernacles and Purim have all been proposed. <span class=\"cite-ref\">Commentaries on John 5:1</span>"
+     }
+    },
+    {
+     "at": [
+      112,
+      160
+     ],
+     "title": {
+      "en": "The yearly feast at Shiloh"
+     },
+     "refs": {
+      "en": "<a data-ref=\"JDG 21:19-21\">Judg 21:19–21</a>; <a data-ref=\"1SA 1:3\">1 Sam 1:3</a>, <a data-ref=\"1SA 1:21\">21</a>"
+     },
+     "text": {
+      "en": "“A feast of the LORD in Shiloh yearly,” with dancing in the vineyards. Elkanah and Hannah went up to Shiloh every year. It was probably one of the three pilgrim feasts."
+     }
+    },
+    {
+     "at": [
+      560,
+      126
+     ],
+     "title": {
+      "en": "Jeroboam’s feast"
+     },
+     "refs": {
+      "en": "<a data-ref=\"1KI 12:26-33\">1 Kgs 12:26–33</a>"
+     },
+     "text": {
+      "en": "Jeroboam set up golden calves at Bethel and Dan and ordained a feast on the fifteenth day of the eighth month, “like unto the feast that is in Judah.” Scripture says he devised the month “of his own heart.”"
+     }
+    },
+    {
+     "at": [
+      416,
+      336
+     ],
+     "title": {
+      "en": "The wood offering"
+     },
+     "refs": {
+      "en": "<a data-ref=\"NEH 10:34\">Neh 10:34</a>; <a data-ref=\"NEH 13:31\">13:31</a>"
+     },
+     "text": {
+      "en": "Families were chosen by lot to bring wood for the altar “at times appointed year by year.” Josephus later describes a festival of wood-carrying. <span class=\"cite-ref\">TheTorah.com</span> <span class=\"cite-ref\">Commentaries on Neh 10:34</span>"
+     }
+    },
+    {
+     "at": [
+      520,
+      278
+     ],
+     "title": {
+      "en": "Three times in the year"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EXO 23:14-17\">Exod 23:14–17</a>; <a data-ref=\"EXO 34:23-24\">34:23–24</a>; <a data-ref=\"DEU 16:16\">Deut 16:16</a>"
+     },
+     "text": {
+      "en": "Unleavened Bread, Weeks and Tabernacles were the pilgrim feasts. <a data-ref=\"PSA 120:1\">Psalms 120</a> to 134, the Songs of Degrees, are traditionally the songs of those going up."
+     }
+    },
+    {
+     "at": [
+      614,
+      272
+     ],
+     "title": {
+      "en": "Nicanor’s day"
+     },
+     "refs": {
+      "en": "1 Macc 7:48–49; 2 Macc 15:36"
+     },
+     "text": {
+      "en": "The books of Maccabees record a yearly feast on the 13th of Adar for the defeat of the Syrian general Nicanor. It is in the Apocrypha only and is no longer kept."
+     }
+    }
+   ],
+   "columns": [
+    {
+     "title": {
+      "en": "Also in the Bible"
+     },
+     "text": [
+      {
+       "en": "Some yearly gatherings were family or local affairs: a “yearly sacrifice” for David’s family at Bethlehem (<a data-ref=\"1SA 20:6\">1 Sam 20:6</a>, <a data-ref=\"1SA 20:29\">29</a>), and sheep-shearing feasts (<a data-ref=\"1SA 25:2-8\">1 Sam 25:2–8</a>; <a data-ref=\"2SA 13:23\">2 Sam 13:23</a>)."
+      },
+      {
+       "en": "Some dedications were single events and were not repeated as yearly feasts: Solomon’s temple (<a data-ref=\"1KI 8:1\">1 Kgs 8</a>), the second temple (<a data-ref=\"EZR 6:16-17\">Ezra 6:16–17</a>) and the wall of Jerusalem (<a data-ref=\"NEH 12:27-43\">Neh 12:27–43</a>)."
+      },
+      {
+       "en": "The second Passover of <a data-ref=\"NUM 9:9-13\">Numbers 9:9–13</a> is described under Passover."
+      }
+     ]
+    },
+    {
+     "title": {
+      "en": "Not in the Bible"
+     },
+     "text": [
+      {
+       "en": "Several days in today’s Jewish calendar came after the Bible was complete. Simchat Torah celebrates finishing the yearly reading of the Law. Tu BiShvat is the new year for trees. Lag BaOmer is the 33rd day of the count to the Feast of Weeks. The Fast of Esther is kept the day before Purim."
+      },
+      {
+       "en": "The 15th of Av is a minor festival first described in the Mishnah. The rabbis linked it with the dances at Shiloh in Judges 21."
+      },
+      {
+       "en": "Holocaust Remembrance Day (Yom HaShoah) and Israel’s Independence Day (Yom HaAtzma’ut) date from the twentieth century."
+      }
+     ]
+    }
+   ],
+   "white": [
+    {
+     "en": "The three yearly gatherings open her chapter on the feasts. The people met first at Shiloh and later at Jerusalem. She notes the danger of leaving homes unguarded with enemies all around, and God’s promise in <a data-ref=\"EXO 34:24\">Exodus 34:24</a> that no one would desire their land while they went up <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"52\">PP 537</a>. Those who lived far off spent more than a month of every year at the feasts. She takes this as a lesson in putting God first and in meeting together <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"52\">PP 541</a>."
+    },
+    {
+     "en": "Jeroboam’s feast she treats as part of a political plan. He feared that tribes who kept going up to Jerusalem would return to the house of David. So he set up calves at Bethel and Dan, made priests of men who were not Levites, and fixed a rival feast in the eighth month <span class=\"cite-ref\">PK 99–101</span>."
+    },
+    {
+     "en": "Nothing of hers was found on the wood offering or on Nicanor’s day."
+    }
+   ],
+   "image": {
+    "src": "img/feasts/in-passing.webp",
+    "width": 1600,
+    "height": 1155,
+    "thumb": "img/feasts/in-passing-thumb.webp"
+   }
+  }
+ ],
+ "calendar": {
+  "title": {
+   "en": "The feast calendar"
+  },
+  "intro": {
+   "en": "Twelve months, each beginning at the new moon. Every feast is tied to a day of a month and to a season of the farming year. Select a feast to go to its plate."
+  },
+  "months": [
+   {
+    "n": 1,
+    "names": [
+     {
+      "name": "Abib",
+      "ref": {
+       "en": "<a data-ref=\"EXO 13:4\">Exod 13:4</a>"
+      }
+     },
+     {
+      "name": "Nisan",
+      "ref": {
+       "en": "<a data-ref=\"NEH 2:1\">Neh 2:1</a>"
+      }
+     }
+    ],
+    "modern": {
+     "en": "March to April"
+    },
+    "season": {
+     "en": "Barley ripens. The latter rain."
+    },
+    "feasts": [
+     {
+      "day": "1",
+      "title": {
+       "en": "New Moon"
+      },
+      "id": "new-moon"
+     },
+     {
+      "day": "14",
+      "title": {
+       "en": "Passover"
+      },
+      "id": "passover"
+     },
+     {
+      "day": "15–21",
+      "title": {
+       "en": "Unleavened Bread"
+      },
+      "id": "unleavened-bread"
+     },
+     {
+      "day": "16",
+      "title": {
+       "en": "Sheaf of firstfruits"
+      },
+      "id": "firstfruits"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "names": [
+     {
+      "name": "Zif",
+      "ref": {
+       "en": "<a data-ref=\"1KI 6:1\">1 Kgs 6:1</a>"
+      }
+     },
+     {
+      "name": "Iyar",
+      "later": true
+     }
+    ],
+    "modern": {
+     "en": "April to May"
+    },
+    "season": {
+     "en": "Barley harvest."
+    },
+    "feasts": [
+     {
+      "day": "14",
+      "title": {
+       "en": "Second Passover"
+      },
+      "id": "passover"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "names": [
+     {
+      "name": "Sivan",
+      "ref": {
+       "en": "<a data-ref=\"EST 8:9\">Esth 8:9</a>"
+      }
+     }
+    ],
+    "modern": {
+     "en": "May to June"
+    },
+    "season": {
+     "en": "Wheat harvest."
+    },
+    "feasts": [
+     {
+      "day": "50th",
+      "title": {
+       "en": "Feast of Weeks, by count"
+      },
+      "id": "weeks"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "names": [
+     {
+      "name": "Tammuz",
+      "later": true
+     }
+    ],
+    "modern": {
+     "en": "June to July"
+    },
+    "season": {
+     "en": "Vines tended. First grapes."
+    },
+    "feasts": [
+     {
+      "day": "9",
+      "title": {
+       "en": "Fast of the fourth month"
+      },
+      "id": "four-fasts"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "names": [
+     {
+      "name": "Ab",
+      "later": true
+     }
+    ],
+    "modern": {
+     "en": "July to August"
+    },
+    "season": {
+     "en": "Summer fruit."
+    },
+    "feasts": [
+     {
+      "day": "7–10",
+      "title": {
+       "en": "Fast of the fifth month"
+      },
+      "id": "four-fasts"
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "names": [
+     {
+      "name": "Elul",
+      "ref": {
+       "en": "<a data-ref=\"NEH 6:15\">Neh 6:15</a>"
+      }
+     }
+    ],
+    "modern": {
+     "en": "August to September"
+    },
+    "season": {
+     "en": "Vintage. Figs and dates."
+    },
+    "feasts": []
+   },
+   {
+    "n": 7,
+    "names": [
+     {
+      "name": "Ethanim",
+      "ref": {
+       "en": "<a data-ref=\"1KI 8:2\">1 Kgs 8:2</a>"
+      }
+     },
+     {
+      "name": "Tishri",
+      "later": true
+     }
+    ],
+    "modern": {
+     "en": "September to October"
+    },
+    "season": {
+     "en": "Ingathering. The first rain."
+    },
+    "feasts": [
+     {
+      "day": "1",
+      "title": {
+       "en": "Trumpets"
+      },
+      "id": "trumpets"
+     },
+     {
+      "day": "—",
+      "title": {
+       "en": "Fast of the seventh month"
+      },
+      "id": "four-fasts"
+     },
+     {
+      "day": "10",
+      "title": {
+       "en": "Day of Atonement"
+      },
+      "id": "atonement"
+     },
+     {
+      "day": "15–21",
+      "title": {
+       "en": "Tabernacles"
+      },
+      "id": "tabernacles"
+     },
+     {
+      "day": "22",
+      "title": {
+       "en": "The Eighth Day"
+      },
+      "id": "eighth-day"
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "names": [
+     {
+      "name": "Bul",
+      "ref": {
+       "en": "<a data-ref=\"1KI 6:38\">1 Kgs 6:38</a>"
+      }
+     },
+     {
+      "name": "Marcheshvan",
+      "later": true
+     }
+    ],
+    "modern": {
+     "en": "October to November"
+    },
+    "season": {
+     "en": "Olives gathered. Ploughing."
+    },
+    "feasts": []
+   },
+   {
+    "n": 9,
+    "names": [
+     {
+      "name": "Chisleu",
+      "ref": {
+       "en": "<a data-ref=\"ZEC 7:1\">Zech 7:1</a>"
+      }
+     }
+    ],
+    "modern": {
+     "en": "November to December"
+    },
+    "season": {
+     "en": "Sowing. Winter rain."
+    },
+    "feasts": [
+     {
+      "day": "25",
+      "title": {
+       "en": "Dedication, eight days"
+      },
+      "id": "dedication"
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "names": [
+     {
+      "name": "Tebeth",
+      "ref": {
+       "en": "<a data-ref=\"EST 2:16\">Esth 2:16</a>"
+      }
+     }
+    ],
+    "modern": {
+     "en": "December to January"
+    },
+    "season": {
+     "en": "Winter rain."
+    },
+    "feasts": [
+     {
+      "day": "10",
+      "title": {
+       "en": "Fast of the tenth month"
+      },
+      "id": "four-fasts"
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "names": [
+     {
+      "name": "Sebat",
+      "ref": {
+       "en": "<a data-ref=\"ZEC 1:7\">Zech 1:7</a>"
+      }
+     }
+    ],
+    "modern": {
+     "en": "January to February"
+    },
+    "season": {
+     "en": "Almond trees blossom."
+    },
+    "feasts": []
+   },
+   {
+    "n": 12,
+    "names": [
+     {
+      "name": "Adar",
+      "ref": {
+       "en": "<a data-ref=\"EST 3:7\">Esth 3:7</a>"
+      }
+     }
+    ],
+    "modern": {
+     "en": "February to March"
+    },
+    "season": {
+     "en": "The last of the winter rain."
+    },
+    "feasts": [
+     {
+      "day": "14–15",
+      "title": {
+       "en": "Purim"
+      },
+      "id": "purim"
+     }
+    ]
+   }
+  ],
+  "note": {
+   "en": "The month names are spelled as in the King James Version, with the verse where each first appears. Names marked * came into Jewish use after the exile and are not in the Bible. The seasons are approximate. A thirteenth month is added about every third year to keep the months in step with the sun."
+  },
+  "finderNote": {
+   "en": "Each day begins at sunset on the evening before the date shown. The dates follow the fixed Jewish calendar in use today, which is calculated. In Bible times each month was begun by sighting the new moon, so the ancient dates could fall a day or two differently. A fast that lands on the Sabbath is moved to Sunday. The Sabbath itself is weekly, from Friday sunset to Saturday sunset."
+  }
+ },
+ "key": {
+  "title": {
+   "en": "At a glance"
+  },
+  "intro": {
+   "en": "The dates, lengths and rest days as the Bible gives them."
+  },
+  "rows": [
+   {
+    "id": "sabbath",
+    "title": {
+     "en": "The Sabbath"
+    },
+    "when": {
+     "en": "Every seventh day"
+    },
+    "length": {
+     "en": "One day"
+    },
+    "work": {
+     "en": "No work"
+    },
+    "refs": {
+     "en": "<a data-ref=\"LEV 23:3\">Lev 23:3</a>; <a data-ref=\"EXO 20:8-11\">Exod 20:8–11</a>"
+    }
+   },
+   {
+    "id": "passover",
+    "title": {
+     "en": "Passover"
+    },
+    "when": {
+     "en": "14th of the first month, at evening"
+    },
+    "length": {
+     "en": "One evening"
+    },
+    "work": {
+     "en": "Not a rest day"
+    },
+    "refs": {
+     "en": "<a data-ref=\"LEV 23:5\">Lev 23:5</a>; <a data-ref=\"EXO 12:1\">Exod 12</a>"
+    }
+   },
+   {
+    "id": "unleavened-bread",
+    "title": {
+     "en": "Unleavened Bread"
+    },
+    "when": {
+     "en": "15th to 21st of the first month"
+    },
+    "length": {
+     "en": "Seven days"
+    },
+    "work": {
+     "en": "No servile work on the first and seventh days"
+    },
+    "refs": {
+     "en": "<a data-ref=\"LEV 23:6-8\">Lev 23:6–8</a>"
+    }
+   },
+   {
+    "id": "firstfruits",
+    "title": {
+     "en": "Sheaf of firstfruits"
+    },
+    "when": {
+     "en": "The morrow after the sabbath"
+    },
+    "length": {
+     "en": "One day"
+    },
+    "work": {
+     "en": "Not a rest day"
+    },
+    "refs": {
+     "en": "<a data-ref=\"LEV 23:9-14\">Lev 23:9–14</a>"
+    }
+   },
+   {
+    "id": "weeks",
+    "title": {
+     "en": "Feast of Weeks"
+    },
+    "when": {
+     "en": "Fiftieth day from the sheaf"
+    },
+    "length": {
+     "en": "One day"
+    },
+    "work": {
+     "en": "No servile work"
+    },
+    "refs": {
+     "en": "<a data-ref=\"LEV 23:15-21\">Lev 23:15–21</a>"
+    }
+   },
+   {
+    "id": "trumpets",
+    "title": {
+     "en": "Feast of Trumpets"
+    },
+    "when": {
+     "en": "1st of the seventh month"
+    },
+    "length": {
+     "en": "One day"
+    },
+    "work": {
+     "en": "No servile work"
+    },
+    "refs": {
+     "en": "<a data-ref=\"LEV 23:23-25\">Lev 23:23–25</a>"
+    }
+   },
+   {
+    "id": "atonement",
+    "title": {
+     "en": "Day of Atonement"
+    },
+    "when": {
+     "en": "10th of the seventh month"
+    },
+    "length": {
+     "en": "One day"
+    },
+    "work": {
+     "en": "No work; a fast"
+    },
+    "refs": {
+     "en": "<a data-ref=\"LEV 16:1\">Lev 16</a>; <a data-ref=\"LEV 23:26-32\">23:26–32</a>"
+    }
+   },
+   {
+    "id": "tabernacles",
+    "title": {
+     "en": "Feast of Tabernacles"
+    },
+    "when": {
+     "en": "15th to 21st of the seventh month"
+    },
+    "length": {
+     "en": "Seven days"
+    },
+    "work": {
+     "en": "No servile work on the first day"
+    },
+    "refs": {
+     "en": "<a data-ref=\"LEV 23:33-43\">Lev 23:33–43</a>"
+    }
+   },
+   {
+    "id": "eighth-day",
+    "title": {
+     "en": "The Eighth Day"
+    },
+    "when": {
+     "en": "22nd of the seventh month"
+    },
+    "length": {
+     "en": "One day"
+    },
+    "work": {
+     "en": "No servile work"
+    },
+    "refs": {
+     "en": "<a data-ref=\"LEV 23:36\">Lev 23:36</a>; <a data-ref=\"NUM 29:35\">Num 29:35</a>"
+    }
+   },
+   {
+    "id": "new-moon",
+    "title": {
+     "en": "New Moon"
+    },
+    "when": {
+     "en": "1st of every month"
+    },
+    "length": {
+     "en": "One day"
+    },
+    "work": {
+     "en": "Not commanded"
+    },
+    "refs": {
+     "en": "<a data-ref=\"NUM 28:11-15\">Num 28:11–15</a>"
+    }
+   },
+   {
+    "id": "jubilee",
+    "title": {
+     "en": "Sabbath year"
+    },
+    "when": {
+     "en": "Every seventh year"
+    },
+    "length": {
+     "en": "One year"
+    },
+    "work": {
+     "en": "The land rests"
+    },
+    "refs": {
+     "en": "<a data-ref=\"LEV 25:1-7\">Lev 25:1–7</a>; <a data-ref=\"DEU 15:1-11\">Deut 15:1–11</a>"
+    }
+   },
+   {
+    "id": "jubilee",
+    "title": {
+     "en": "Jubilee"
+    },
+    "when": {
+     "en": "The fiftieth year"
+    },
+    "length": {
+     "en": "One year"
+    },
+    "work": {
+     "en": "The land rests"
+    },
+    "refs": {
+     "en": "<a data-ref=\"LEV 25:8-55\">Lev 25:8–55</a>"
+    }
+   },
+   {
+    "id": "purim",
+    "title": {
+     "en": "Purim"
+    },
+    "when": {
+     "en": "14th and 15th of the twelfth month"
+    },
+    "length": {
+     "en": "Two days"
+    },
+    "work": {
+     "en": "Days of feasting"
+    },
+    "refs": {
+     "en": "<a data-ref=\"EST 9:17-32\">Esth 9:17–32</a>"
+    }
+   },
+   {
+    "id": "dedication",
+    "title": {
+     "en": "Feast of Dedication"
+    },
+    "when": {
+     "en": "25th of the ninth month"
+    },
+    "length": {
+     "en": "Eight days"
+    },
+    "work": {
+     "en": "Not a rest day"
+    },
+    "refs": {
+     "en": "<a data-ref=\"JHN 10:22\">John 10:22</a>; 1 Macc 4:59"
+    }
+   },
+   {
+    "id": "four-fasts",
+    "title": {
+     "en": "The four fasts"
+    },
+    "when": {
+     "en": "Fourth, fifth, seventh and tenth months"
+    },
+    "length": {
+     "en": "One day each"
+    },
+    "work": {
+     "en": "Fasting"
+    },
+    "refs": {
+     "en": "<a data-ref=\"ZEC 8:19\">Zech 8:19</a>"
+    }
+   }
+  ],
+  "note": {
+   "en": "“No servile work” means no ordinary labour. Food could still be prepared on those days (<a data-ref=\"EXO 12:16\">Exod 12:16</a>). On the weekly Sabbath and the Day of Atonement no work at all was done (<a data-ref=\"LEV 23:3\">Lev 23:3</a>, <a data-ref=\"LEV 23:28\">28</a>)."
+  }
+ },
+ "sources": {
+  "title": {
+   "en": "Sources"
+  },
+  "intro": {
+   "en": "Ellen White’s books are cited by the pages of the standard English editions. Where this site has the book, a citation opens it here."
+  },
+  "groups": [
+   {
+    "title": {
+     "en": "Scripture"
+    },
+    "items": [
+     {
+      "en": "Every statement about a feast rests on the Bible passage cited beside it. The list was built by reading the feast laws (Exodus 12, 23 and 34; Leviticus 16, 23 and 25; Numbers 9, 10, 28 and 29; Deuteronomy 15, 16 and 31) and then following each feast through the histories, the prophets and the New Testament."
+     },
+     {
+      "en": "The Feast of Dedication and Nicanor’s day depend on 1 and 2 Maccabees. These books are in the Apocrypha and are cited as history, with chapter and verse."
+     },
+     {
+      "en": "Anything drawn from Jewish practice after Bible times is marked as tradition, with its source named. Where readers disagree, the entry says so."
+     }
+    ]
+   },
+   {
+    "title": {
+     "en": "Ellen G. White"
+    },
+    "items": [
+     {
+      "en": "<b>PP</b> <i>Patriarchs and Prophets</i> (1890). Chapter 52, “The Annual Feasts,” is her main treatment."
+     },
+     {
+      "en": "<b>PK</b> <i>Prophets and Kings</i> (1917)"
+     },
+     {
+      "en": "<b>DA</b> <i>The Desire of Ages</i> (1898)"
+     },
+     {
+      "en": "<b>AA</b> <i>The Acts of the Apostles</i> (1911)"
+     },
+     {
+      "en": "<b>GC</b> <i>The Great Controversy</i> (1911 edition)"
+     },
+     {
+      "en": "<b>6T</b> <i>Testimonies for the Church</i>, volume 6 (1901)"
+     },
+     {
+      "en": "<b>101 Questions</b> William Fagal of the White Estate, <i>101 Questions About Ellen White and Her Writings</i> (2010)"
+     }
+    ]
+   },
+   {
+    "title": {
+     "en": "Also consulted"
+    },
+    "links": [
+     {
+      "title": {
+       "en": "TheTorah.com, on the four ways Jews have read “the morrow after the sabbath”"
+      },
+      "href": "https://www.thetorah.com/article/counting-the-omer-began-at-harvest-once-shabbat-was-instituted-it-started-sunday"
+     },
+     {
+      "title": {
+       "en": "Bible Hub, collected commentaries on Leviticus 23:11"
+      },
+      "href": "https://biblehub.com/commentaries/leviticus/23-11.htm"
+     },
+     {
+      "title": {
+       "en": "TheTorah.com, “Shavuot: How the Festival of Harvest Grew”"
+      },
+      "href": "https://www.thetorah.com/article/shavuot-how-the-festival-of-harvest-grew"
+     },
+     {
+      "title": {
+       "en": "Encyclopaedia Judaica, “Shavuot”"
+      },
+      "href": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/shavuot"
+     },
+     {
+      "title": {
+       "en": "Encyclopaedia Britannica, “Rosh Hashana”"
+      },
+      "href": "https://britannica.com/EBchecked/topic/510009/Rosh-Hashana"
+     },
+     {
+      "title": {
+       "en": "Jewish Link, “Rosh Hashanah before the Mishna”"
+      },
+      "href": "https://jewishlink.news/rosh-hashanah-before-the-mishna/"
+     },
+     {
+      "title": {
+       "en": "Jewish Encyclopedia, “Shemini Azeret”"
+      },
+      "href": "https://www.studylight.org/encyclopedias/eng/tje/s/shemini-aeret.html"
+     },
+     {
+      "title": {
+       "en": "My Jewish Learning, on Shemini Atzeret in the Bible"
+      },
+      "href": "https://www.myjewishlearning.com/?p=22536"
+     },
+     {
+      "title": {
+       "en": "Bible Hub, collected commentaries on John 7:37"
+      },
+      "href": "https://mail.biblehub.com/commentaries/john/7-37.htm"
+     },
+     {
+      "title": {
+       "en": "NET Bible, note on John 7:37"
+      },
+      "href": "https://biblia.com/bible/net/john-7-37b"
+     },
+     {
+      "title": {
+       "en": "Bible Hub, collected commentaries on John 5:1"
+      },
+      "href": "https://biblehub.com/commentaries/john/5.htm"
+     },
+     {
+      "title": {
+       "en": "Encyclopedia of the Bible, “New Moon”"
+      },
+      "href": "https://new.biblegateway.com/resources/encyclopedia-of-the-bible/New-Moon"
+     },
+     {
+      "title": {
+       "en": "Encyclopedia of the Bible, “Jubilee Year”"
+      },
+      "href": "https://mobi.biblegateway.com/resources/encyclopedia-of-the-bible/Jubilee-Year"
+     },
+     {
+      "title": {
+       "en": "International Standard Bible Encyclopedia, “Dedication, Feast of”"
+      },
+      "href": "https://www.biblestudytools.com/encyclopedias/isbe/dedication-feast-of.html"
+     },
+     {
+      "title": {
+       "en": "Encyclopedia of the Bible, “Hanukkah”"
+      },
+      "href": "https://classic.biblegateway.com/resources/encyclopedia-of-the-bible/Hanukkah"
+     },
+     {
+      "title": {
+       "en": "TheTorah.com, on the dates of the fall of Jerusalem and the four fasts"
+      },
+      "href": "https://www.thetorah.com/article/did-they-fast-on-tisha-bav-during-the-second-temple-period"
+     },
+     {
+      "title": {
+       "en": "TheTorah.com, “The Wood Offering Celebration”"
+      },
+      "href": "https://thetorah.com/article/the-wood-offering-celebration-as-written-in-the-torah"
+     },
+     {
+      "title": {
+       "en": "Bible Hub, collected commentaries on Nehemiah 10:34"
+      },
+      "href": "https://biblehub.com/commentaries/nehemiah/10-34.htm"
+     },
+     {
+      "title": {
+       "en": "ESV Study Bible chart, “The Hebrew Calendar”"
+      },
+      "href": "https://blueletterbible.org/esv-study-bible/old-testament/charts/the-hebrew-calendar.cfm?a=69001"
+     },
+     {
+      "title": {
+       "en": "Dictionary of Bible Themes, “Month”"
+      },
+      "href": "https://www.biblegateway.com/resources/4951-month/dictionary-of-bible-themes"
+     },
+     {
+      "title": {
+       "en": "Hebcal, Jewish holiday dates used to check the date finder"
+      },
+      "href": "https://www.hebcal.com/holidays/2027"
+     }
+    ]
+   }
+  ]
+ },
+ "footer": [
+  {
+   "en": "The verse under each plate is quoted in the translation you are reading. Quotations within the text follow the King James Version, which is in the public domain."
+  },
+  {
+   "en": "Ellen White is paraphrased throughout. A few short phrases are quoted and marked. Where no statement of hers could be found, the entry says so. That means none turned up in searches of her published books. It does not prove she never wrote on the subject. Check a reference against the book before quoting it."
+  },
+  {
+   "en": "The pictures were made with an AI image generator. They are aids to memory, not reconstructions, and they do not follow the text in every detail: where a picture and the text differ, the text is right."
+  },
+  {
+   "en": "This page is in English only for now."
+  }
+ ]
+}

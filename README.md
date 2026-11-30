@@ -61,7 +61,7 @@ In the repository, go to **Settings → Pages → Build and deployment**. Set **
 | `#/john/intro` | Introduction to John: author, date, themes, outline, key verses, places, timeline events |
 | `#/timeline` | The Bible timeline (`?event=crucifixion` brings one event into view) |
 | `#/maps` | The maps; `#/maps/paul?place=a5feb15` opens one with a place selected |
-| `#/explore` | Interactive studies; `#/explore/daniel-statue?part=legs&reading=traditional` opens the statue of Daniel 2 at a part; `#/explore/revelation-animals?part=dragon` opens the animals of Revelation at a plate |
+| `#/explore` | Interactive studies; `#/explore/daniel-statue?part=legs&reading=traditional` opens the statue of Daniel 2 at a part; `#/explore/revelation-animals?part=dragon` opens the animals of Revelation at a plate; `#/explore/feasts?part=atonement` opens the feasts of the Bible at a plate |
 | `#/topics` | Topics (`?q=prayer` fills the search box); `#/topics/faith` one topic (`?s=12` opens at its 13th statement, with its verses shown) |
 | `#/plans` | Reading plans; `#/plans/bible-year` one plan: start it, today's reading, progress, every day |
 | `#/commentary` | Adventist commentary: the books; `#/commentary/desire-of-ages` one book's contents (`?book=daniel` only its chapters on Daniel); `#/commentary/desire-of-ages/17` a chapter (`?v=3` scrolls to where verse 3 is discussed, in a verse-by-verse commentary); `?p=44` on a book or chapter opens at that printed page |
@@ -219,6 +219,13 @@ Word highlights work in KJV+ as elsewhere, and the words stay tappable.
     - **The plates are pictures** made with an AI image generator, each shown whole at its own shape. They don't follow the text in every detail (a count of heads, horns or seals, or something the picture leaves out); the points' text follows the Bible, and the page's footer says so. A plate is a picture when its creature has an `image` in the content.
     - **A plate can be a drawing instead** (none is at present): an SVG at `tools/art/revelation/<id>.svg`, drawn on a 640 × 400 grid with no words in it, for a creature that has no `image`. `node tools/build-revelation.mjs` (`npm run build-revelation`) writes the drawings into `js/views/explore/revelation-plates.js` and refuses anything that could run or load; the page loads that file only when a plate needs it. Each point's position is its `at` in `data/study/explore/revelation-animals.json`.
     - **To use a picture for a plate:** save it as WebP in `img/revelation/`, about 1600 pixels wide (under 400 KB), with a small copy for the gallery (about 480 wide). In `data/study/explore/revelation-animals.json` give the creature an `"image": { "src", "thumb", "width", "height" }` (the larger file's size in pixels), describe the picture in `"picture"`, and place each point's `"at"` on a grid 640 wide and as high as the picture's shape makes it (a 1600 × 900 picture: 640 × 360). Delete the plate's SVG if it had one, then run `npm run build-revelation`, `node tools/build-study.mjs` and `npm run build-offline`. The picture is shown whole, at its own shape; `npm test` checks the files against the content.
+  - The third is **the feasts of the Bible** (`#/explore/feasts`), linked from Leviticus 16, 23 and 25, Exodus 12, Numbers 28 and 29, Deuteronomy 16, Esther 9 and Zechariah 8, from those books' introductions and from the book list.
+    - **Fifteen plates:** the Sabbath, Passover, Unleavened Bread, the sheaf of firstfruits, Weeks (Pentecost), Trumpets, the Day of Atonement, Tabernacles, the Eighth Day, the New Moon, the Sabbath year and the Jubilee, Purim, the Feast of Dedication, the four fasts of Zechariah, and the feasts named in passing. A label says how each came into the Bible (commanded in the Law, added later, named in passing) and which are pilgrim feasts.
+    - **Numbered points** (89 in all) and **full screen** work as on the animals of Revelation; the page shares that page's styles (`css/revelation.css`) and adds its own in `css/feasts.css`.
+    - **Three columns under each plate:** the Old Testament, the New Testament, and what Ellen G. White wrote, paraphrased with page references and marked by how far her comment goes. References to *The Desire of Ages*, *The Acts of the Apostles* and *Prophets and Kings* open the page cited; those to *Patriarchs and Prophets* open the chapter; *The Great Controversy* and the *Testimonies* open in EGW Writings.
+    - **The feast calendar:** the twelve months with their Bible names, seasons and feasts, and a date finder that gives the days each feast falls on in any year from 1900 to 2200, by the fixed Jewish calendar (`js/views/explore/feast-calendar.js`; `tests/feasts.test.js` checks it against published dates). Then a table of every feast, and the sources. The outside links under "Also consulted" are the only ones on the page that leave the site, and only `https` addresses are let through.
+    - **The pictures** (`img/feasts/`, WebP, 1600 wide with a 480-wide copy for the gallery) were supplied by the site's owner; numbers painted into them were removed so that only the page's own points show. To replace one, save the new file under the same name, set its `width` and `height` and each point's `at` (on a grid 640 wide) in `data/study/explore/feasts.json`, then run `node tools/build-study.mjs` and `node tools/build-offline.mjs`.
+    - **English only for now:** the labels are in both languages, but the text of the page has no Russian yet, so the Russian interface shows it in English.
 
 - **Adventist commentary** (`#/commentary`), linked next to Interactive studies on the book list. It holds classic Seventh-day Adventist books that are now in the public domain:
   - Ellen G. White's **Conflict of the Ages**, which retells the Bible story chapter by chapter: *Patriarchs and Prophets* (1890; the 1913 edition), *Prophets and Kings* (1917), *The Desire of Ages* (1898) and *The Acts of the Apostles* (1911).
@@ -337,10 +344,10 @@ To add another interface language:
 index.html            App shell: header, settings panel, <main> where views render
 sw.js                 Service worker: the offline copy of the site (file list by tools/build-offline.mjs)
 manifest.webmanifest  The installed app's name, icons and look; icons/ holds the PNG icons
-img/                  Pictures a page shows: daniel-statue/ the statue of Daniel 2, revelation/ the picture plates of the animals of Revelation
+img/                  Pictures a page shows: daniel-statue/ the statue of Daniel 2, revelation/ the picture plates of the animals of Revelation, feasts/ those of the feasts of the Bible
 css/                  themes.css (colour tokens), base, layout, picker, reader, parallel, translate,
                       search, study, research (the Research panel), pages (study pages, maps),
-                      explore (the statue), revelation (the animals of Revelation), commentary, audio (the player), formatting (a formatted
+                      explore (the statue), revelation (the animals of Revelation), feasts (what the feasts page adds to it), commentary, audio (the player), formatting (a formatted
                       text's headings, poetry, footnotes), plans (reading plans), topics
 js/
   main.js             Entry point: routes → views, translation choice, keyboard, last-read
@@ -372,7 +379,7 @@ js/
   views/              Book/chapter picker, reader (single + parallel), verse alignment,
                       search page, My Study, Translations page, book introductions, timeline,
                       maps, commentary, reading plans, topics, messages; templates/ holds the study-page building blocks;
-                      explore/ holds the interactive studies (the statue of Daniel 2, the animals of Revelation)
+                      explore/ holds the interactive studies (the statue of Daniel 2, the animals of Revelation, the feasts of the Bible with its calendar arithmetic)
 data/                 translations.json + one JSON file per translation; research.json lists the
                       research data: xref/ (cross-references), strongs/ (dictionaries), geo/
                       (places, basemap), study/ (introductions, timeline, maps), commentary/, audio/.
@@ -410,4 +417,5 @@ tests/                node --test suites
 - [x] **Offline support:** the site opens and works without a connection (everything already opened on the device), installs as an app on phones and computers, and offers new versions with a Reload message
 - [x] **Reading plans:** six plans balanced by reading time (including the Bible in chronological order), a plan page with progress and every day, "Mark as read · Next" under each chapter of the reading, today's reading on the home page, in backups and offline
 - [x] **Topics:** Torrey's New Topical Textbook (624 topics, 38,571 references) in English and Russian (titles and an AI translation of every statement), a searchable list, topic pages that quote the verses in your translation, and a Topics tab in the Research panel
+- [x] **The feasts of the Bible:** a third interactive study, with fifteen picture plates, Ellen G. White's comments and a feast calendar with a date finder (English text; Russian to follow)
 - [ ] Later: cloud sync
