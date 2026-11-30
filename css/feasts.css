@@ -1,0 +1,306 @@
+/*
+ * #/explore/feasts: what "The Feasts of the Bible" adds to the styles it
+ * shares with "The Animals of Revelation" (css/revelation.css).
+ */
+
+.fe-page {
+  --fe-second: #1f6b4a; /* the New Testament column */
+}
+
+:root[data-theme="dark"] .fe-page {
+  --fe-second: #7fc7a2;
+}
+
+/* The overview picture between the title and the gallery. */
+.fe-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 1.75rem;
+  border: 1.5px solid var(--color-text);
+}
+
+.fe-page .rv-mast .rv-legend {
+  margin-top: 1rem;
+}
+
+.fe-page .rv-about h2:not(:first-child) {
+  margin-top: 0.5rem;
+}
+
+/* How a feast came into the Bible; a pilgrim feast. */
+.fe-kind {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.5rem;
+  border-radius: 2px;
+  background: var(--color-surface-hover);
+  color: var(--color-text-muted);
+  font-family: var(--font-ui);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.fe-kind::before {
+  content: "";
+  flex: none;
+  width: 0.55rem;
+  height: 0.55rem;
+  border: 1.5px solid currentColor;
+}
+
+.fe-kind[data-kind="law"] {
+  color: var(--statue-ok);
+}
+
+.fe-kind[data-kind="law"]::before {
+  background: currentColor;
+}
+
+.fe-kind[data-kind="later"] {
+  color: var(--statue-question);
+}
+
+.fe-kind[data-kind="later"]::before {
+  background: linear-gradient(90deg, currentColor 50%, transparent 50%);
+}
+
+.fe-kind[data-kind="pilgrim"] {
+  color: var(--color-accent);
+}
+
+.fe-kind[data-kind="pilgrim"]::before {
+  background: currentColor;
+  transform: rotate(45deg);
+}
+
+.fe-name {
+  color: var(--color-text-muted);
+}
+
+.rv-head .rv-meta + .rv-meta {
+  margin-top: 0.4rem;
+}
+
+/* Three columns: Old Testament, New Testament, Ellen G. White. */
+.fe-columns {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.fe-second h3 {
+  border-top-color: var(--fe-second);
+  color: var(--fe-second);
+}
+
+.fe-level {
+  order: -1;
+}
+
+.fe-columns .rv-column h3 {
+  order: -2;
+}
+
+.fe-today {
+  margin-top: 1.5rem;
+}
+
+/* A feast's name where choosing it opens its plate. */
+.fe-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-accent);
+  font: inherit;
+  text-align: left;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+  cursor: pointer;
+}
+
+.fe-link:hover {
+  text-decoration-thickness: 2px;
+}
+
+/* ---------- the calendar ---------- */
+
+.fe-months {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1.25rem 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.fe-month {
+  display: grid;
+  gap: 0.25rem;
+  align-content: start;
+  padding: 0.75rem 0.85rem 0.9rem;
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-text);
+  background: var(--color-surface);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.fe-month p {
+  margin: 0;
+}
+
+.fe-month-n {
+  color: var(--color-text-muted);
+  font-family: var(--font-ui);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.fe-month-n span {
+  margin-left: 0.35rem;
+  color: var(--color-text);
+  font-size: 1.1rem;
+  letter-spacing: 0;
+}
+
+.fe-month-modern,
+.fe-month-season,
+.fe-month-none {
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+}
+
+.fe-month ul {
+  display: grid;
+  gap: 0.3rem;
+  margin: 0.45rem 0 0;
+  padding: 0.45rem 0 0;
+  border-top: 1px dashed var(--color-border-strong);
+  list-style: none;
+}
+
+.fe-month .fe-link {
+  display: grid;
+  grid-template-columns: 3.1em minmax(0, 1fr);
+  gap: 0.4rem;
+  width: 100%;
+  text-decoration: none;
+}
+
+.fe-month .fe-link b {
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+}
+
+.fe-month .fe-link:hover span {
+  text-decoration: underline;
+}
+
+.fe-month-none {
+  margin-top: 0.45rem;
+  padding-top: 0.45rem;
+  border-top: 1px dashed var(--color-border-strong);
+}
+
+.fe-finder {
+  margin-top: 2rem;
+}
+
+.fe-finder-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.fe-finder-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.fe-year {
+  min-width: 13.5em;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  text-align: center;
+}
+
+.fe-dates tr[data-state="past"] td,
+.fe-dates tr[data-state="past"] th {
+  opacity: 0.6;
+}
+
+.fe-dates tr[data-state="now"],
+.fe-dates tr[data-state="next"] {
+  background: var(--color-accent-soft);
+}
+
+.fe-flag {
+  margin-left: 0.5rem;
+  padding: 0.1rem 0.35rem;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  color: var(--color-accent);
+  font-family: var(--font-ui);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.fe-moons b {
+  color: var(--color-text);
+}
+
+/* ---------- narrower screens ---------- */
+
+@media (max-width: 69.99rem) {
+  .fe-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .fe-columns .rv-white {
+    grid-column: 1 / -1;
+  }
+
+  .fe-months {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 44rem) {
+  .fe-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .fe-months {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .fe-year {
+    order: -1;
+    flex: 1 1 100%;
+    min-width: 0;
+    text-align: left;
+  }
+}
+
+@media (max-width: 26rem) {
+  .fe-months {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
