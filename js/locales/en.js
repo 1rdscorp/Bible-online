@@ -565,7 +565,6 @@ export default {
     'revelation.whereSaid': 'Where the Bible says so',
     'revelation.chartLabel': 'Time chart, A.D. 1 to 2000. The periods are described in the list below.',
     'revelation.yearOne': 'A.D. 1',
-    'lineage.bannerOpen': 'Open the picture at full size',
     'lineage.jumpTree': 'Family tree',
     'lineage.jumpPlates': 'Ancestors',
     'lineage.jumpMap': 'Map',

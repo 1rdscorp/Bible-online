@@ -645,7 +645,6 @@ export default {
     'revelation.whereSaid': 'Где об этом сказано в Библии',
     'revelation.chartLabel': 'Шкала времени, с 1 по 2000 год н. э. Периоды описаны в списке ниже.',
     'revelation.yearOne': '1 г. н. э.',
-    'lineage.bannerOpen': 'Открыть рисунок в полном размере',
     'lineage.jumpTree': 'Родословное древо',
     'lineage.jumpPlates': 'Предки',
     'lineage.jumpMap': 'Карта',
