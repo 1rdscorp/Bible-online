@@ -475,6 +475,7 @@ async function showExplorePage(route, isCurrent, rerender) {
     places,
     basemap,
     partId: route.params.part ?? null,
+    params: route.params,
     readingId: route.params.reading ?? null,
     passageText,
     // Keep the choice in the URL (for sharing) without a history entry per click.

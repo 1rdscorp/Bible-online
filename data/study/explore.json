@@ -79,6 +79,35 @@
     "EST 9",
     "ZEC 8"
    ]
+  },
+  {
+   "id": "lineage",
+   "file": "explore/lineage.json",
+   "icon": "tree",
+   "title": {
+    "en": "The Lineage of Jesus",
+    "ru": "Родословие Иисуса Христа"
+   },
+   "summary": {
+    "en": "From Adam to Jesus: both Gospel genealogies on one family tree, sixteen key ancestors with the Bible account and Ellen G. White’s comments, a map of the family’s journeys from Ur to Bethlehem, and why Matthew’s list and Luke’s differ.",
+    "ru": "От Адама до Иисуса: оба евангельских родословия на одном древе, шестнадцать главных предков с библейским рассказом и комментариями Эллен Г. Уайт, карта путешествий этой семьи от Ура до Вифлеема и объяснение, почему списки Матфея и Луки различаются."
+   },
+   "books": [
+    "MAT",
+    "LUK",
+    "RUT",
+    "1CH"
+   ],
+   "chapters": [
+    "MAT 1",
+    "LUK 3",
+    "GEN 5",
+    "GEN 11",
+    "RUT 4",
+    "1CH 1",
+    "1CH 2",
+    "1CH 3"
+   ]
   }
  ]
 }
