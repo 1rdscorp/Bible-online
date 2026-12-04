@@ -552,3 +552,18 @@
 .rv-meta.ln-on-tree {
   display: block;
 }
+
+/* -------- the picture above the title -------- */
+
+.ln-banner {
+  display: block;
+  margin-bottom: 1.5rem;
+  border: 1.5px solid var(--color-text);
+  line-height: 0;
+}
+
+.ln-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
