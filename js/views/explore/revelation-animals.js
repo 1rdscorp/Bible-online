@@ -242,23 +242,33 @@ export function renderRevelationAnimals({ data, partId, onChange, passageText })
     }
   }
 
-  /** The plate full screen: choosing a number there shows its point (js/ui/picture-viewer.js). */
+  /**
+   * The plate full screen (js/ui/picture-viewer.js): choosing a number there
+   * shows its point; Previous / Next picture (↑ / ↓) go through the creatures
+   * that have a picture, and the page follows.
+   */
   function openFullScreen() {
-    const shown = creature;
-    const { width, height } = plateSize(shown);
+    const shown = data.creatures.filter((entry) => entry.image);
     openPictureViewer({
-      title: localize(shown.title),
-      label: localize(shown.picture),
-      image: { src: shown.image.src, width, height },
-      points: shown.parts.map((part) => ({ at: part.at, title: localize(part.title) })),
-      selected: point,
-      info: (n) => {
-        const part = shown.parts[n - 1];
-        return [el('p', { class: 'pic-refs' }, richHtml(localize(part.refs))), el('div', { class: 'pic-text' }, richHtml(localize(part.text)))];
-      },
-      onSelect: (n) => {
-        if (shown === creature) showPoint(n);
-      },
+      pictures: shown.map((entry) => {
+        const { width, height } = plateSize(entry);
+        return {
+          title: localize(entry.title),
+          label: localize(entry.picture),
+          image: { src: entry.image.src, width, height },
+          points: entry.parts.map((part) => ({ at: part.at, title: localize(part.title) })),
+          selected: entry === creature ? point : 1,
+          info: (n) => {
+            const part = entry.parts[n - 1];
+            return [el('p', { class: 'pic-refs' }, richHtml(localize(part.refs))), el('div', { class: 'pic-text' }, richHtml(localize(part.text)))];
+          },
+          onSelect: (n) => {
+            if (entry === creature) showPoint(n);
+          },
+        };
+      }),
+      index: shown.indexOf(creature),
+      onPicture: (i) => choose(shown[i].id),
     });
   }
 

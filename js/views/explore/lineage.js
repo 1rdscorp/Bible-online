@@ -438,20 +438,32 @@ export function renderLineage({ data, places, basemap, partId, params = {}, onCh
     );
   }
 
+  /**
+   * The plate full screen (js/ui/picture-viewer.js), with the numbers placed
+   * on it; Previous / Next picture (↑ / ↓) go through the plates that have a
+   * picture, and the page follows.
+   */
   function openFullScreen() {
-    const shown = plate;
-    const { width, height } = plateSize(shown);
-    const placed = shown.parts.filter((part) => part.at);
+    const shown = data.plates.filter((entry) => entry.image);
     openPictureViewer({
-      title: localize(shown.title),
-      label: localize(shown.picture),
-      image: { src: shown.image.src, width, height },
-      points: placed.map((part) => ({ at: part.at, title: localize(part.title) })),
-      selected: Math.min(point, placed.length) || 1,
-      info: (n) => [el('p', { class: 'pic-refs' }, richHtml(localize(placed[n - 1].refs))), el('div', { class: 'pic-text' }, richHtml(localize(placed[n - 1].text)))],
-      onSelect: (n) => {
-        if (shown === plate) showPoint(shown.parts.indexOf(placed[n - 1]) + 1);
-      },
+      pictures: shown.map((entry) => {
+        const { width, height } = plateSize(entry);
+        const placed = entry.parts.filter((part) => part.at);
+        return {
+          title: localize(entry.title),
+          label: localize(entry.picture),
+          image: { src: entry.image.src, width, height },
+          points: placed.map((part) => ({ at: part.at, title: localize(part.title) })),
+          // The point chosen on the page, if it's one of those on the picture.
+          selected: entry === plate ? placed.indexOf(entry.parts[point - 1]) + 1 || 1 : 1,
+          info: (n) => [el('p', { class: 'pic-refs' }, richHtml(localize(placed[n - 1].refs))), el('div', { class: 'pic-text' }, richHtml(localize(placed[n - 1].text)))],
+          onSelect: (n) => {
+            if (entry === plate) showPoint(entry.parts.indexOf(placed[n - 1]) + 1);
+          },
+        };
+      }),
+      index: shown.indexOf(plate),
+      onPicture: (i) => choosePlate(shown[i].id),
     });
   }
 
