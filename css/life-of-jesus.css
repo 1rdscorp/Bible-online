@@ -1,0 +1,410 @@
+/*
+ * The Life of Jesus (#/explore/life-of-jesus; js/views/explore/life-of-jesus.js).
+ * The page shares the plates, columns, bands, picture slots and tables of
+ * the other interactive studies (css/explore.css, css/revelation.css,
+ * css/feasts.css, css/lineage.css). Here: the eight parts of His life, the
+ * map's controls, the table of events in order, the Twelve and the evidence
+ * outside the Bible.
+ */
+
+/* -------- the eight parts -------- */
+
+.lj-periods {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr));
+  gap: 0.85rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lj-period {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.15rem 0.7rem;
+  align-content: start;
+  width: 100%;
+  height: 100%;
+  padding: 0.9rem 1rem 1rem;
+  text-align: left;
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-border-strong);
+  border-radius: var(--radius-sm, 6px);
+  cursor: pointer;
+}
+
+.lj-period:hover {
+  border-color: var(--color-accent);
+}
+
+.lj-period[aria-pressed="true"] {
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent);
+}
+
+.lj-period-no {
+  grid-row: 1 / span 2;
+  min-width: 1.6em;
+  font: 600 1.5rem/1.1 var(--font-scripture);
+  color: var(--color-text-muted);
+}
+
+.lj-period-title {
+  font: 600 1.0625rem/1.25 var(--font-ui);
+  text-wrap: balance;
+}
+
+.lj-period-date,
+.lj-period-count {
+  font: 0.8125rem/1.4 var(--font-ui);
+  color: var(--color-text-muted);
+}
+
+.lj-period-text,
+.lj-period-count {
+  grid-column: 1 / -1;
+}
+
+.lj-period-text {
+  margin-top: 0.45rem;
+  font: 0.9375rem/1.55 var(--font-scripture);
+}
+
+.lj-period-count {
+  margin-top: 0.35rem;
+}
+
+/* -------- the map -------- */
+
+.lj-map-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.lj-chips {
+  margin: 0;
+}
+
+/* One road is shown at a time, so all eight take the first road's colour. */
+.lj-page .map-route {
+  stroke: var(--route-1);
+  stroke-dasharray: none;
+}
+
+.lj-here {
+  margin: 0.5rem 0 0;
+  font: 0.9375rem/1.6 var(--font-ui);
+}
+
+.lj-here b,
+.lj-on-map b {
+  font-weight: 600;
+}
+
+.lj-map-caveat {
+  display: block;
+  margin-top: 0.25rem;
+}
+
+/* The places a story happened at: one run of text, not spaced-out items. */
+.rv-meta.lj-on-map {
+  display: block;
+}
+
+.lj-gallery-note {
+  min-height: 1.5em;
+  margin: 0.75rem 0 0;
+  font-weight: 600;
+}
+
+.lj-page .rv-gallery {
+  margin-top: 1rem;
+}
+
+/* -------- everything in order -------- */
+
+/* On a narrow screen a table scrolls sideways in its own box; the page does not. */
+.lj-page .tscroll {
+  overflow-x: auto;
+  margin-top: 1rem;
+}
+
+.lj-order {
+  min-width: 54rem;
+  font-size: 0.875rem;
+}
+
+.lj-order thead th {
+  position: sticky;
+  top: 0;
+  white-space: nowrap;
+  background: var(--color-bg);
+}
+
+.lj-order tbody th {
+  width: 32%;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.lj-order td {
+  white-space: nowrap;
+}
+
+.lj-order td:nth-last-child(2) {
+  white-space: normal;
+}
+
+.lj-order .lj-order-part th {
+  padding-top: 1.4rem;
+  font: 700 0.8125rem/1.3 var(--font-ui);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  border-bottom: 2px solid var(--color-border-strong);
+}
+
+.lj-order-no {
+  display: inline-block;
+  min-width: 2.1em;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text-muted);
+}
+
+.lj-order-story {
+  font-weight: 600;
+}
+
+.lj-order-other {
+  display: block;
+  margin: 0.15rem 0 0 2.1em;
+}
+
+.lj-order-white .cite-ref + .cite-ref {
+  margin-left: 0.4em;
+}
+
+.lj-order-note {
+  margin-top: 0.75rem;
+}
+
+/* -------- the Twelve -------- */
+
+.lj-apostles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(11.5rem, 1fr));
+  gap: 0.6rem;
+  margin: 1.25rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lj-apostle {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0 0.6rem;
+  width: 100%;
+  height: 100%;
+  padding: 0.65rem 0.8rem;
+  text-align: left;
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm, 6px);
+  cursor: pointer;
+}
+
+.lj-apostle:hover {
+  border-color: var(--color-accent);
+}
+
+.lj-apostle[aria-pressed="true"] {
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent);
+  box-shadow: inset 0 0 0 1px var(--color-accent);
+}
+
+.lj-apostle-no {
+  grid-row: 1 / span 2;
+  font: 600 1.25rem/1.2 var(--font-scripture);
+  color: var(--color-text-muted);
+}
+
+.lj-apostle-name {
+  font: 600 1rem/1.25 var(--font-ui);
+}
+
+.lj-apostle-also {
+  font: 0.8125rem/1.35 var(--font-ui);
+  color: var(--color-text-muted);
+}
+
+.lj-apostle-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem 2rem;
+  padding: 1.25rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-text);
+  border-radius: var(--radius-sm, 6px);
+}
+
+.lj-apostle-figure {
+  max-width: 20rem;
+}
+
+.lj-apostle-figure .lj-portrait-slot {
+  aspect-ratio: 4 / 5;
+}
+
+.lj-apostle-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1.5px solid var(--color-text);
+}
+
+.lj-apostle-body > * {
+  margin: 0;
+}
+
+.lj-apostle-body > * + * {
+  margin-top: 0.6rem;
+}
+
+.lj-apostle-body .ln-card-name:focus {
+  outline: none;
+}
+
+.lj-apostle-head {
+  margin-top: 1rem;
+  font: 700 0.75rem/1 var(--font-ui);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.lj-apostle-facts {
+  max-width: 68ch;
+  padding-left: 1.2rem;
+  font: 1rem/1.6 var(--font-scripture);
+}
+
+.lj-apostle-facts li + li {
+  margin-top: 0.3rem;
+}
+
+.lj-apostle-part {
+  max-width: 68ch;
+  font: 1rem/1.6 var(--font-scripture);
+}
+
+.lj-apostle-part b {
+  font: 600 0.875rem/1 var(--font-ui);
+}
+
+.lj-apostle-white {
+  max-width: 68ch;
+  margin-top: 1rem;
+}
+
+.lj-apostle-white h4 {
+  margin: 0 0 0.4rem;
+}
+
+@media (min-width: 52rem) {
+  .lj-apostle-card {
+    grid-template-columns: minmax(12rem, 17rem) minmax(0, 1fr);
+    padding: 1.5rem;
+  }
+}
+
+.lj-lists {
+  min-width: 36rem;
+}
+
+.lj-lists tbody th {
+  width: 2.5rem;
+}
+
+/* The lists fall into three fours, each headed by the same name. */
+.lj-lists .lj-lists-four > * {
+  border-top: 2px solid var(--color-border-strong);
+}
+
+.lj-after {
+  margin-top: 1.5rem;
+}
+
+/* -------- outside the Bible -------- */
+
+.lj-evidence {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lj-evidence-item {
+  padding: 1rem 1.1rem 1.1rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-border-strong);
+  border-radius: var(--radius-sm, 6px);
+}
+
+.lj-evidence-item > * {
+  margin: 0;
+}
+
+.lj-evidence-item > * + * {
+  margin-top: 0.55rem;
+}
+
+.lj-evidence-item h4 {
+  font: 600 1.125rem/1.3 var(--font-ui);
+}
+
+.lj-evidence-when,
+.lj-evidence-link {
+  font: 0.8125rem/1.45 var(--font-ui);
+  color: var(--color-text-muted);
+}
+
+.lj-evidence-says,
+.lj-evidence-shows,
+.lj-evidence-caution {
+  font: 1rem/1.6 var(--font-scripture);
+}
+
+.lj-evidence-item b {
+  font: 600 0.875rem/1 var(--font-ui);
+}
+
+.lj-evidence-caution {
+  padding-left: 0.75rem;
+  border-left: 2px solid var(--color-border-strong);
+  color: var(--color-text-muted);
+}
+
+/* -------- the picture above the title, until it is supplied -------- */
+
+.lj-banner {
+  margin-bottom: 1.5rem;
+}
+
+.lj-banner .lj-banner-slot {
+  aspect-ratio: 1600 / 873;
+}
+
+.lj-banner .ln-slot-no:empty {
+  display: none;
+}

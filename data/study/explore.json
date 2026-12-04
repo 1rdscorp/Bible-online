@@ -108,6 +108,53 @@
     "1CH 2",
     "1CH 3"
    ]
+  },
+  {
+   "id": "life-of-jesus",
+   "file": "explore/life-of-jesus.json",
+   "icon": "map",
+   "basemap": "detail",
+   "title": {
+    "en": "The Life of Jesus",
+    "ru": "Жизнь Иисуса Христа"
+   },
+   "summary": {
+    "en": "From Bethlehem to the Mount of Olives: a map of every place the Gospels say He visited, forty-seven key stories in order with the Bible account and Ellen G. White’s comments, a harmony of the four Gospels, the Twelve Apostles, and what writers outside the Bible said about Him.",
+    "ru": "От Вифлеема до горы Елеонской: карта всех мест, где, по Евангелиям, Он побывал, сорок семь главных событий по порядку с библейским рассказом и комментариями Эллен Г. Уайт, согласование четырёх Евангелий, двенадцать апостолов и свидетельства авторов за пределами Библии."
+   },
+   "books": [
+    "MAT",
+    "MRK",
+    "LUK",
+    "JHN"
+   ],
+   "chapters": [
+    "MAT 2",
+    "MAT 4",
+    "MAT 5",
+    "MAT 10",
+    "MAT 17",
+    "MAT 28",
+    "MRK 1",
+    "MRK 3",
+    "MRK 4",
+    "MRK 5",
+    "MRK 16",
+    "LUK 2",
+    "LUK 4",
+    "LUK 6",
+    "LUK 15",
+    "LUK 24",
+    "JHN 2",
+    "JHN 3",
+    "JHN 4",
+    "JHN 6",
+    "JHN 11",
+    "JHN 19",
+    "JHN 20",
+    "JHN 21",
+    "ACT 1"
+   ]
   }
  ]
 }

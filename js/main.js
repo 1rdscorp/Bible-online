@@ -463,7 +463,8 @@ async function showExplorePage(route, isCurrent, rerender) {
   let places;
   let basemap;
   try {
-    [data, places, basemap] = await Promise.all([researchData.explorePage(entry.id), researchData.places(), researchData.basemapWide()]);
+    // A page about one country asks for the detailed basemap ("basemap": "detail" in its listing); the others get the wide one.
+    [data, places, basemap] = await Promise.all([researchData.explorePage(entry.id), researchData.places(), entry.basemap === 'detail' ? researchData.basemap() : researchData.basemapWide()]);
   } catch (error) {
     if (isCurrent()) showStudyLoadFailure(error, route);
     return;
