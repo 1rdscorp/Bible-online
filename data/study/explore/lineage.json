@@ -13,6 +13,16 @@
   "en": "From Adam to Jesus: every name in the two Gospel genealogies on one family tree, with the wives, brothers and passed-over kings the Old Testament supplies. Sixteen key ancestors have a plate of their own, with the Bible account, Ellen G. White’s comments and a picture. A map follows the family from Ur to Bethlehem.",
   "ru": "От Адама до Иисуса: все имена двух евангельских родословий на одном древе, с жёнами, братьями и пропущенными царями, которых называет Ветхий Завет. Шестнадцати главным предкам посвящены отдельные листы: библейский рассказ, комментарии Эллен Г. Уайт и рисунок. Карта прослеживает путь семьи от Ура до Вифлеема."
  },
+ "banner": {
+  "src": "img/lineage/banner.webp",
+  "srcRu": "img/lineage/banner-ru.webp",
+  "width": 1600,
+  "height": 873,
+  "alt": {
+   "en": "A library wall: a family tree on parchment, with Adam and Eve at its roots, open books about the ancestors on lit shelves, and a map with the journeys traced in light.",
+   "ru": "Стена библиотеки: родословное древо на пергаменте, у корней которого Адам и Ева, раскрытые книги о предках на освещённых полках и карта со светящимися путями."
+  }
+ },
  "list": [
   {
    "en": "The New Testament gives the ancestry of Jesus twice. Matthew (<a data-ref=\"MAT 1:1-17\">Matt 1:1–17</a>) comes down from Abraham through David and the kings of Judah to “Joseph the husband of Mary, of whom was born Jesus”. Luke (<a data-ref=\"LUK 3:23-38\">Luke 3:23–38</a>) goes up from Jesus through David’s son Nathan to Abraham, and on to “Adam, which was the son of God”.",

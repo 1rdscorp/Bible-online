@@ -151,6 +151,14 @@ test('sixteen plates, each complete', () => {
   assert.equal(plateOf(page, 'nothing').id, 'adam-eve');
 });
 
+test('the picture at the top exists in both languages, at the same size', () => {
+  const { banner } = page;
+  assert.ok(existsSync(new URL(banner.src, root)), banner.src);
+  assert.ok(existsSync(new URL(banner.srcRu, root)), banner.srcRu);
+  assert.notEqual(banner.src, banner.srcRu);
+  assert.ok(banner.width > 0 && banner.height > 0 && banner.alt.en.trim() && banner.alt.ru.trim());
+});
+
 test('a plate with a picture has the file and a place for every numbered point', () => {
   for (const plate of page.plates) {
     if (!plate.image) continue; // its slot shows the prompt instead

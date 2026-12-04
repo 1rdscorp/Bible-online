@@ -147,9 +147,20 @@ export function renderLineage({ data, places, basemap, partId, params = {}, onCh
 
   /* -------- the top -------- */
 
+  // The picture above the title. Its words are painted in, so the Russian interface shows a copy with
+  // the words repainted in Russian (banner.srcRu); a link opens the picture at full size.
+  const bannerSrc = data.banner && localize({ en: data.banner.src, ru: data.banner.srcRu ?? data.banner.src });
+  const banner =
+    data.banner &&
+    el(
+      'a',
+      { class: 'ln-banner', href: bannerSrc, target: '_blank', rel: 'noopener', 'aria-label': t('lineage.bannerOpen') },
+      el('img', { src: bannerSrc, alt: localize(data.banner.alt), width: data.banner.width, height: data.banner.height, decoding: 'async' }),
+    );
   const mast = el(
     'header',
     { class: 'statue-mast rv-mast' },
+    banner,
     el('p', { class: 'statue-eyebrow' }, localize(data.eyebrow)),
     el('h1', { class: 'view-title', id: 'view-title', tabindex: '-1' }, localize(data.title)),
     el('p', { class: 'statue-lede' }, localize(data.summary)),
