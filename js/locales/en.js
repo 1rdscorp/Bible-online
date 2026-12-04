@@ -600,7 +600,7 @@ export default {
     'lineage.openPlate': 'Open the plate: {title}',
     'lineage.onTree': 'On the tree:',
     'lineage.platesTitle': 'Sixteen ancestors',
-    'lineage.platesIntro': 'One plate for each turning point of the line: what the Bible says, how the person stands in the two lists, and what Ellen G. White wrote. The pictures are still to come; each plate has the prompt its picture is to be made from.',
+    'lineage.platesIntro': 'One plate for each turning point of the line: what the Bible says, how the person stands in the two lists, and what Ellen G. White wrote. Choose a number on a picture, or open the picture full screen.',
     'lineage.slot.label': 'Picture to come',
     'lineage.slot.prompt': 'Image prompt for this picture',
     'lineage.slot.copy': 'Copy the prompt',
