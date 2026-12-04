@@ -61,7 +61,7 @@ In the repository, go to **Settings → Pages → Build and deployment**. Set **
 | `#/john/intro` | Introduction to John: author, date, themes, outline, key verses, places, timeline events |
 | `#/timeline` | The Bible timeline (`?event=crucifixion` brings one event into view) |
 | `#/maps` | The maps; `#/maps/paul?place=a5feb15` opens one with a place selected |
-| `#/explore` | Interactive studies; `#/explore/daniel-statue?part=legs&reading=traditional` opens the statue of Daniel 2 at a part; `#/explore/revelation-animals?part=dragon` opens the animals of Revelation at a plate; `#/explore/feasts?part=atonement` opens the feasts of the Bible at a plate |
+| `#/explore` | Interactive studies; `#/explore/daniel-statue?part=legs&reading=traditional` opens the statue of Daniel 2 at a part; `#/explore/revelation-animals?part=dragon` opens the animals of Revelation at a plate; `#/explore/feasts?part=atonement` opens the feasts of the Bible at a plate; `#/explore/lineage?part=ruth&person=boaz` opens the lineage of Jesus at a plate and a name on the tree |
 | `#/topics` | Topics (`?q=prayer` fills the search box); `#/topics/faith` one topic (`?s=12` opens at its 13th statement, with its verses shown) |
 | `#/plans` | Reading plans; `#/plans/bible-year` one plan: start it, today's reading, progress, every day |
 | `#/commentary` | Adventist commentary: the books; `#/commentary/desire-of-ages` one book's contents (`?book=daniel` only its chapters on Daniel); `#/commentary/desire-of-ages/17` a chapter (`?v=3` scrolls to where verse 3 is discussed, in a verse-by-verse commentary); `?p=44` on a book or chapter opens at that printed page |
@@ -227,6 +227,14 @@ Word highlights work in KJV+ as elsewhere, and the words stay tappable.
     - **The pictures** (`img/feasts/`, WebP, 1600 wide with a 480-wide copy for the gallery) were supplied by the site's owner; numbers painted into them were removed so that only the page's own points show. To replace one, save the new file under the same name, set its `width` and `height` and each point's `at` (on a grid 640 wide) in `data/study/explore/feasts.json`, then run `node tools/build-study.mjs` and `node tools/build-offline.mjs`.
     - **In English and Russian.** The Russian text is an AI translation made for the site; its Bible quotations are in the words of the Synodal translation, and `tests/feasts.test.js` checks that every string has Russian with the same links as the English.
 
+  - The fourth is **the lineage of Jesus** (`#/explore/lineage`), linked from Matthew 1, Luke 3, Genesis 5 and 11, Ruth 4 and 1 Chronicles 1–3, and from the introductions to Matthew, Luke, Ruth and 1 Chronicles.
+    - **The family tree:** every name of Matthew 1 and Luke 3 from Adam to Jesus (and, at the far end of Luke's list, God), drawn from the page's data: the trunk from Adam to David, then Matthew's line through Solomon beside Luke's line through Nathan, meeting at Shealtiel and Zerubbabel and again at Joseph. The Old Testament supplies the wives, brothers and sisters, and the four kings Matthew passes over, which are drawn with a broken outline. A name is a button: its card gives who the person was, the spelling each Gospel uses, the number in each list, who comes before and after, and the references. "Show" dims whatever is not on Matthew's line or on Luke's. One name at a time takes the keyboard focus, and the arrow keys move between names. `tests/lineage.test.js` checks the names, in order, against the King James text of both lists and against the Synodal text of Matthew 1 (which also names Jehoiakim).
+    - **Sixteen plates,** built like the feasts page (`css/revelation.css`, `css/feasts.css`, and its own `css/lineage.css`): Adam and Eve, Seth and Enoch, Noah and Shem, Abraham, Isaac, Jacob, Judah and Tamar, Rahab, Ruth and Boaz, David, Solomon and Nathan, the kings, Jeconiah, Zerubbabel, Joseph and Mary, and Jesus Christ. Each has numbered points, the key verse in the translation being read, two Bible columns ("In the Bible", "In the lineage") and what Ellen G. White wrote, marked by how far her comment goes. *The Desire of Ages*, *Prophets and Kings* and *The Acts of the Apostles* open at the page cited; *Patriarchs and Prophets* is cited by chapter and opens the chapter; *Christ's Object Lessons* opens in EGW Writings.
+    - **The pictures** (`img/lineage/`, WebP, 1600 wide with a 480-wide copy for the gallery) were supplied by the site's owner, and each has four numbered points with the full-screen view, as on the feasts page. To replace one, save the new file under the same name, set its `width` and `height` and each point's `at` (on a grid 640 wide) in the plate's entry in `data/study/explore/lineage.json`, then run `node tools/build-study.mjs` and `node tools/build-offline.mjs`. A plate whose `image` is `null` shows a framed slot instead, with the scene described and the plate's `prompt` ready to copy; the prompts the pictures were made from are kept in the data.
+    - **The map** (the site's own map, `js/geo/map.js`): the seventeen places of the story, each with what happened there, and five journeys to choose from: Abraham from Ur to Canaan, Jacob to Haran and back and down to Egypt, Ruth from Moab to Bethlehem, the exile and the return, and Joseph and Mary between Nazareth, Bethlehem and Egypt.
+    - **Why two lists?** The lists side by side, the three explanations Christians have given for their differences (a brother's marriage, as Julius Africanus reported; Luke gives Mary's line; the throne and the family), and what to notice: the three fourteens, the kings passed over, the four women, the second Cainan. The outside links under "Also consulted" are the only ones on the page that leave the site.
+    - **In English and Russian.** The Russian text is an AI translation made for the site; names and Bible quotations follow the Synodal translation. The image prompts are in English only.
+
 - **Adventist commentary** (`#/commentary`), linked next to Interactive studies on the book list. It holds classic Seventh-day Adventist books that are now in the public domain:
   - Ellen G. White's **Conflict of the Ages**, which retells the Bible story chapter by chapter: *Patriarchs and Prophets* (1890; the 1913 edition), *Prophets and Kings* (1917), *The Desire of Ages* (1898) and *The Acts of the Apostles* (1911).
 
@@ -344,10 +352,10 @@ To add another interface language:
 index.html            App shell: header, settings panel, <main> where views render
 sw.js                 Service worker: the offline copy of the site (file list by tools/build-offline.mjs)
 manifest.webmanifest  The installed app's name, icons and look; icons/ holds the PNG icons
-img/                  Pictures a page shows: daniel-statue/ the statue of Daniel 2, revelation/ the picture plates of the animals of Revelation, feasts/ those of the feasts of the Bible
+img/                  Pictures a page shows: daniel-statue/ the statue of Daniel 2, revelation/ the picture plates of the animals of Revelation, feasts/ those of the feasts of the Bible, lineage/ those of the lineage of Jesus
 css/                  themes.css (colour tokens), base, layout, picker, reader, parallel, translate,
                       search, study, research (the Research panel), pages (study pages, maps),
-                      explore (the statue), revelation (the animals of Revelation), feasts (what the feasts page adds to it), commentary, audio (the player), formatting (a formatted
+                      explore (the statue), revelation (the animals of Revelation), feasts (what the feasts page adds to it), lineage (the family tree, its card and the picture slots), commentary, audio (the player), formatting (a formatted
                       text's headings, poetry, footnotes), plans (reading plans), topics
 js/
   main.js             Entry point: routes → views, translation choice, keyboard, last-read
@@ -379,7 +387,7 @@ js/
   views/              Book/chapter picker, reader (single + parallel), verse alignment,
                       search page, My Study, Translations page, book introductions, timeline,
                       maps, commentary, reading plans, topics, messages; templates/ holds the study-page building blocks;
-                      explore/ holds the interactive studies (the statue of Daniel 2, the animals of Revelation, the feasts of the Bible with its calendar arithmetic)
+                      explore/ holds the interactive studies (the statue of Daniel 2, the animals of Revelation, the feasts of the Bible with its calendar arithmetic, the lineage of Jesus with its family tree)
 data/                 translations.json + one JSON file per translation; research.json lists the
                       research data: xref/ (cross-references), strongs/ (dictionaries), geo/
                       (places, basemap), study/ (introductions, timeline, maps), commentary/, audio/.
@@ -418,4 +426,5 @@ tests/                node --test suites
 - [x] **Reading plans:** six plans balanced by reading time (including the Bible in chronological order), a plan page with progress and every day, "Mark as read · Next" under each chapter of the reading, today's reading on the home page, in backups and offline
 - [x] **Topics:** Torrey's New Topical Textbook (624 topics, 38,571 references) in English and Russian (titles and an AI translation of every statement), a searchable list, topic pages that quote the verses in your translation, and a Topics tab in the Research panel
 - [x] **The feasts of the Bible:** a third interactive study, with fifteen picture plates, Ellen G. White's comments and a feast calendar with a date finder, in English and Russian
+- [x] **The lineage of Jesus:** a fourth interactive study, with the family tree of both Gospel genealogies, sixteen picture plates with Ellen G. White's comments, a map with five journeys, and why the two lists differ, in English and Russian
 - [ ] Later: cloud sync

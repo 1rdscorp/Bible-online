@@ -1,0 +1,554 @@
+/*
+ * The Lineage of Jesus (#/explore/lineage; js/views/explore/lineage.js).
+ * The page shares the plates, columns and bands of "The Animals of
+ * Revelation" and "The Feasts of the Bible" (css/revelation.css,
+ * css/feasts.css, css/explore.css). Here: the family tree and its card, the
+ * picture slots, the journey buttons and the table of the two lists.
+ *
+ * Matthew's line and Luke's line take the first two route colours of the
+ * maps, so they change with the theme like every other colour.
+ */
+.ln-page {
+  --ln-m: var(--route-1);
+  --ln-k: var(--route-2);
+}
+
+/* -------- the controls above the tree -------- */
+
+.ln-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  margin: 1rem 0 0.75rem;
+}
+
+.ln-show-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.ln-show-label {
+  font: 600 0.8rem/1 var(--font-ui);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  margin-right: 0.25rem;
+}
+
+.ln-show {
+  font: 500 0.875rem/1.2 var(--font-ui);
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: 999px;
+  padding: 0.45rem 0.9rem;
+  min-height: 2.25rem;
+  cursor: pointer;
+}
+
+.ln-show:hover {
+  border-color: var(--color-accent);
+}
+
+.ln-show[aria-pressed="true"] {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-bg);
+}
+
+.ln-show[data-show="m"][aria-pressed="true"] {
+  background: var(--ln-m);
+  border-color: var(--ln-m);
+}
+
+.ln-show[data-show="k"][aria-pressed="true"] {
+  background: var(--ln-k);
+  border-color: var(--ln-k);
+}
+
+.ln-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font: 0.8rem/1.3 var(--font-ui);
+  color: var(--color-text-muted);
+}
+
+.ln-legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.ln-swatch {
+  width: 1.5rem;
+  height: 0.8rem;
+  border-radius: 4px;
+  border: 1.6px solid var(--color-text);
+  background: var(--color-surface);
+}
+
+.ln-swatch[data-key="m"] { border-color: var(--ln-m); }
+.ln-swatch[data-key="k"] { border-color: var(--ln-k); }
+.ln-swatch[data-key="omitted"] { border-style: dashed; border-color: var(--color-text-muted); }
+.ln-swatch[data-key="kin"] { border-width: 1px; border-color: var(--color-border-strong); }
+.ln-swatch[data-key="plate"] {
+  width: 0.5rem;
+  height: 0.5rem;
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-accent);
+}
+
+.ln-eras {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+  font: 0.875rem/1.5 var(--font-ui);
+}
+
+/* -------- the tree and the card beside it -------- */
+
+.ln-tree-wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0 2rem;
+  align-items: start;
+}
+
+.ln-tree {
+  min-width: 0;
+  max-width: 30rem;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.ln-tree-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.ln-era text {
+  font: 700 11px/1 var(--font-ui);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  fill: var(--color-text-muted);
+  /* A halo in the page's colour, so a line of the tree passes behind the heading. */
+  paint-order: stroke;
+  stroke: var(--color-bg);
+  stroke-width: 7px;
+  stroke-linejoin: round;
+}
+
+.ln-era line {
+  stroke: var(--color-border);
+  stroke-width: 1;
+}
+
+.ln-era:focus {
+  outline: none;
+}
+
+.ln-link {
+  fill: none;
+  stroke: var(--color-border-strong);
+  stroke-width: 1.4;
+  stroke-linejoin: round;
+}
+
+.ln-link[data-line="b"] { stroke: var(--color-text); stroke-width: 1.8; }
+.ln-link[data-line="m"] { stroke: var(--ln-m); stroke-width: 1.8; }
+.ln-link[data-line="k"] { stroke: var(--ln-k); stroke-width: 1.8; }
+.ln-link--legal { stroke-dasharray: 3 4; }
+.ln-link--marriage { stroke-width: 3; stroke: var(--color-border-strong); }
+
+.ln-node {
+  cursor: pointer;
+}
+
+.ln-node:focus {
+  outline: none;
+}
+
+.ln-node-box {
+  fill: var(--color-surface);
+  stroke: var(--color-text);
+  stroke-width: 1.5;
+}
+
+.ln-node text {
+  font: 600 12px/1 var(--font-ui);
+  fill: var(--color-text);
+  text-anchor: middle;
+  pointer-events: none;
+}
+
+.ln-node[data-line="m"] .ln-node-box { stroke: var(--ln-m); }
+.ln-node[data-line="k"] .ln-node-box { stroke: var(--ln-k); }
+
+.ln-node[data-line="x"] .ln-node-box {
+  stroke: var(--color-border-strong);
+  stroke-width: 1;
+}
+
+.ln-node[data-line="x"] text {
+  font-weight: 500;
+  font-size: 11px;
+  fill: var(--color-text-muted);
+}
+
+/* A king Matthew passes over, and the Cainan only some texts have: a broken outline. */
+.ln-node[data-kind="omitted"] .ln-node-box,
+.ln-node[data-doubt] .ln-node-box {
+  stroke-dasharray: 4 3;
+}
+
+.ln-node[data-kind="omitted"] .ln-node-box {
+  stroke: var(--color-text-muted);
+  stroke-width: 1.3;
+}
+
+/* The women Matthew names. */
+.ln-node[data-woman] .ln-node-box {
+  stroke: var(--ln-m);
+  stroke-width: 1.3;
+}
+
+.ln-node[data-woman] text {
+  fill: var(--color-text);
+}
+
+.ln-node[data-kind="christ"] .ln-node-box,
+.ln-node[data-kind="origin"] .ln-node-box {
+  fill: var(--color-accent-soft);
+  stroke: var(--color-accent);
+  stroke-width: 2;
+}
+
+.ln-node-plate {
+  fill: var(--color-accent);
+}
+
+.ln-node:hover .ln-node-box {
+  fill: var(--color-accent-soft);
+}
+
+.ln-node.is-selected .ln-node-box {
+  fill: var(--color-accent-soft);
+  stroke-width: 2.8;
+}
+
+.ln-node:focus-visible .ln-node-box {
+  stroke: var(--color-accent);
+  stroke-width: 3.2;
+}
+
+/* "Show Matthew's line" / "Luke's line": everything else steps back. */
+.ln-tree-svg[data-show="m"] .ln-node:not([data-m]),
+.ln-tree-svg[data-show="k"] .ln-node:not([data-k]),
+.ln-tree-svg[data-show="m"] .ln-link:not([data-line="m"]):not([data-line="b"]),
+.ln-tree-svg[data-show="k"] .ln-link:not([data-line="k"]):not([data-line="b"]) {
+  opacity: 0.22;
+}
+
+.ln-node,
+.ln-link {
+  transition: opacity 0.2s;
+}
+
+/* The card: under the tree it stays at the foot of the window while the tree scrolls behind it. */
+.ln-card-wrap {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  min-width: 0;
+  margin: 0 -1rem;
+}
+
+.ln-card {
+  max-height: 40vh;
+  overflow-y: auto;
+  padding: 0.9rem 1rem 1rem;
+  background: var(--color-surface);
+  border-top: 3px solid var(--color-text);
+  box-shadow: 0 -8px 24px rgb(0 0 0 / 0.14);
+  font: 0.9375rem/1.55 var(--font-ui);
+}
+
+.ln-card[data-line="m"] { border-top-color: var(--ln-m); }
+.ln-card[data-line="k"] { border-top-color: var(--ln-k); }
+.ln-card[data-line="x"] { border-top-color: var(--color-border-strong); }
+
+.ln-card > * {
+  margin: 0;
+}
+
+.ln-card > * + * {
+  margin-top: 0.5rem;
+}
+
+.ln-card-name {
+  font: 600 1.5rem/1.2 var(--font-scripture);
+  text-wrap: balance;
+}
+
+.ln-card-forms,
+.ln-card-years {
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+}
+
+.ln-card-note {
+  font: 1rem/1.6 var(--font-scripture);
+  max-width: 65ch;
+}
+
+.ln-card-note:empty {
+  display: none;
+}
+
+.ln-card-family b {
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.ln-card-refs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.9rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.875rem;
+}
+
+.ln-person-link {
+  display: inline;
+  padding: 0;
+}
+
+@media (min-width: 60rem) {
+  .ln-tree-wrap {
+    grid-template-columns: minmax(0, 30rem) minmax(17rem, 1fr);
+  }
+
+  .ln-tree {
+    margin: 0;
+  }
+
+  .ln-card-wrap {
+    top: calc(var(--header-height, 3.5rem) + 1rem);
+    bottom: auto;
+    margin: 0;
+  }
+
+  .ln-card {
+    max-height: calc(100vh - var(--header-height, 3.5rem) - 2rem);
+    border: 1px solid var(--color-border);
+    border-top: 3px solid var(--color-text);
+    border-radius: var(--radius-sm, 6px);
+    box-shadow: none;
+    padding: 1.1rem 1.25rem 1.25rem;
+  }
+}
+
+/* -------- a plate whose picture is still to come -------- */
+
+.ln-thumb-empty {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  font: 600 1.5rem/1 var(--font-scripture);
+  color: var(--color-text-muted);
+  background: repeating-linear-gradient(135deg, transparent 0 7px, var(--color-border) 7px 8px), var(--color-surface);
+}
+
+.ln-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  aspect-ratio: 16 / 10;
+  padding: 1.5rem;
+  text-align: center;
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-sm, 6px);
+  background: repeating-linear-gradient(135deg, transparent 0 11px, var(--color-border) 11px 12px), var(--color-surface);
+}
+
+.ln-slot p {
+  margin: 0;
+}
+
+.ln-slot-no {
+  font: 600 2.5rem/1 var(--font-scripture);
+  color: var(--color-text-muted);
+}
+
+.ln-slot-label {
+  font: 700 0.75rem/1 var(--font-ui);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.ln-slot-scene {
+  max-width: 34rem;
+  padding: 0.35rem 0.6rem;
+  font: italic 1rem/1.5 var(--font-scripture);
+  background: var(--color-surface);
+  border-radius: 4px;
+}
+
+.ln-prompt {
+  margin-top: 0.75rem;
+  font: 0.875rem/1.55 var(--font-ui);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm, 6px);
+  background: var(--color-surface);
+}
+
+.ln-prompt summary {
+  padding: 0.6rem 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ln-prompt-text {
+  margin: 0;
+  padding: 0 0.8rem 0.6rem;
+  color: var(--color-text);
+  user-select: all;
+}
+
+.ln-prompt-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0 0.8rem 0.8rem;
+}
+
+.ln-prompt-status {
+  color: var(--color-text-muted);
+}
+
+.ln-on-tree b {
+  font-weight: 600;
+}
+
+/* -------- the map -------- */
+
+.ln-journeys {
+  margin-bottom: 0.75rem;
+}
+
+.ln-page .map-route--5 {
+  stroke: var(--route-1);
+  stroke-dasharray: 1 5;
+}
+
+/* -------- why two lists -------- */
+
+/* On a narrow screen the table scrolls sideways in its own box; the page does not. */
+.ln-page .tscroll {
+  overflow-x: auto;
+  margin-top: 1rem;
+}
+
+.ln-table {
+  width: 100%;
+  min-width: 34rem;
+  border-collapse: collapse;
+  font: 0.9375rem/1.5 var(--font-ui);
+}
+
+.ln-table th,
+.ln-table td {
+  padding: 0.55rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.ln-table thead th {
+  font-weight: 700;
+  border-bottom: 2px solid var(--color-border-strong);
+}
+
+.ln-table thead th:nth-child(2) { color: var(--ln-m); }
+.ln-table thead th:nth-child(3) { color: var(--ln-k); }
+
+.ln-table tbody th {
+  width: 9rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.ln-subhead {
+  margin: 2rem 0 0.75rem;
+  font: 600 1.25rem/1.3 var(--font-scripture);
+  text-wrap: balance;
+}
+
+.ln-explain {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  gap: 1rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.ln-explain li {
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-border-strong);
+  border-radius: var(--radius-sm, 6px);
+  background: var(--color-surface);
+}
+
+.ln-explain h4 {
+  margin: 0 0 0.4rem;
+  font: 600 1.0625rem/1.3 var(--font-ui);
+}
+
+.ln-explain p {
+  margin: 0;
+  font: 1rem/1.6 var(--font-scripture);
+}
+
+.ln-notice {
+  max-width: 70ch;
+  margin: 0;
+  padding-left: 1.2rem;
+  font: 1rem/1.65 var(--font-scripture);
+}
+
+.ln-notice li + li {
+  margin-top: 0.6rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ln-node,
+  .ln-link {
+    transition: none;
+  }
+}
+
+/* The names on a plate that open their place on the tree: one run of text, not spaced-out items. */
+.rv-meta.ln-on-tree {
+  display: block;
+}

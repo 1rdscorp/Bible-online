@@ -1,0 +1,5447 @@
+{
+ "formatVersion": 1,
+ "id": "lineage",
+ "eyebrow": {
+  "en": "Matthew 1 · Luke 3",
+  "ru": "Матфея 1 · Луки 3"
+ },
+ "title": {
+  "en": "The Lineage of Jesus",
+  "ru": "Родословие Иисуса Христа"
+ },
+ "summary": {
+  "en": "From Adam to Jesus: every name in the two Gospel genealogies on one family tree, with the wives, brothers and passed-over kings the Old Testament supplies. Sixteen key ancestors have a plate of their own, with the Bible account, Ellen G. White’s comments and a picture. A map follows the family from Ur to Bethlehem.",
+  "ru": "От Адама до Иисуса: все имена двух евангельских родословий на одном древе, с жёнами, братьями и пропущенными царями, которых называет Ветхий Завет. Шестнадцати главным предкам посвящены отдельные листы: библейский рассказ, комментарии Эллен Г. Уайт и рисунок. Карта прослеживает путь семьи от Ура до Вифлеема."
+ },
+ "list": [
+  {
+   "en": "The New Testament gives the ancestry of Jesus twice. Matthew (<a data-ref=\"MAT 1:1-17\">Matt 1:1–17</a>) comes down from Abraham through David and the kings of Judah to “Joseph the husband of Mary, of whom was born Jesus”. Luke (<a data-ref=\"LUK 3:23-38\">Luke 3:23–38</a>) goes up from Jesus through David’s son Nathan to Abraham, and on to “Adam, which was the son of God”.",
+   "ru": "Новый Завет дважды приводит родословие Иисуса. Матфей (<a data-ref=\"MAT 1:1-17\">Мф. 1:1–17</a>) спускается от Авраама через Давида и царей Иудеи до слов: «Иаков родил Иосифа, мужа Марии, от Которой родился Иисус». Лука (<a data-ref=\"LUK 3:23-38\">Лк. 3:23–38</a>) восходит от Иисуса через Нафана, сына Давида, к Аврааму и далее — к Адаму и Богу."
+  },
+  {
+   "en": "The Old Testament supplies most of the rest: <a data-ref=\"GEN 5:1-32\">Gen 5:1–32</a> and <a data-ref=\"GEN 11:10-26\">Gen 11:10–26</a> (Adam to Abraham), <a data-ref=\"RUT 4:18-22\">Ruth 4:18–22</a> (Perez to David) and <a data-ref=\"1CH 1:1-4\">1 Chr 1:1–4</a>, <a data-ref=\"1CH 2:1-15\">1 Chr 2:1–15</a>, <a data-ref=\"1CH 3:1-19\">1 Chr 3:1–19</a> (the whole line to Zerubbabel). The tree uses the Old Testament spelling of each name and shows the Gospels’ spelling on the person’s card.",
+   "ru": "Остальное большей частью даёт Ветхий Завет: <a data-ref=\"GEN 5:1-32\">Быт. 5:1–32</a> и <a data-ref=\"GEN 11:10-26\">Быт. 11:10–26</a> (от Адама до Авраама), <a data-ref=\"RUT 4:18-22\">Руфь 4:18–22</a> (от Фареса до Давида) и <a data-ref=\"1CH 1:1-4\">1 Пар. 1:1–4</a>, <a data-ref=\"1CH 2:1-15\">1 Пар. 2:1–15</a>, <a data-ref=\"1CH 3:1-19\">1 Пар. 3:1–19</a> (вся линия до Зоровавеля). Имена даны по Синодальному переводу."
+  }
+ ],
+ "about": [
+  {
+   "en": "Ellen G. White does not comment on the two lists as lists, or on why they differ. What she gives is the story of most of the ancestors, Adam’s place at the head of Luke’s list, Mary’s descent from David, and the weight of this heredity on Christ.",
+   "ru": "Эллен Г. Уайт не комментирует два родословия как списки и не объясняет, почему они различаются. Она рассказывает историю большинства предков, говорит о месте Адама во главе списка Луки, о происхождении Марии от Давида и о том, что эта наследственность значила для Христа."
+  },
+  {
+   "en": "Her words are given in summary with the book and page: DA, The Desire of Ages; PK, Prophets and Kings; AA, The Acts of the Apostles; COL, Christ’s Object Lessons. Patriarchs and Prophets (PP) is cited by chapter, because this site’s copy has no page numbers. Each citation opens the place cited.",
+   "ru": "Её слова приведены в изложении с указанием книги и страницы английского издания: DA — «Желание веков»; PK — «Пророки и цари»; AA — «Деяния апостолов»; COL — «Наглядные уроки Христа». «Патриархи и пророки» (PP) цитируются по главам, потому что в тексте на этом сайте нет номеров страниц. Каждая ссылка открывает указанное место."
+  }
+ ],
+ "levels": {
+  "detail": {
+   "en": "Ellen White: at length",
+   "ru": "Эллен Уайт: подробно"
+  },
+  "brief": {
+   "en": "Ellen White: in passing",
+   "ru": "Эллен Уайт: кратко"
+  },
+  "none": {
+   "en": "Ellen White: no comment found",
+   "ru": "Эллен Уайт: комментария не найдено"
+  }
+ },
+ "columnTitles": [
+  {
+   "en": "In the Bible",
+   "ru": "В Библии"
+  },
+  {
+   "en": "In the lineage",
+   "ru": "В родословии"
+  }
+ ],
+ "promptStyle": "Style: realistic, historically grounded painting with natural light, accurate ancient Near Eastern dress and setting, warm earth tones, fine detail. Wide landscape format, 16:10 (for example 1600 × 1000 pixels), main subjects away from the edges. No text, letters, numbers, labels, borders, halos or watermarks.",
+ "footer": [
+  {
+   "en": "The Lineage of Jesus. Scripture quotations from the King James Version. The tree follows the King James text of Matthew 1 and Luke 3; where other manuscripts or translations differ, the person’s card says so.",
+   "ru": "Родословие Иисуса Христа. Библейские цитаты приведены по Синодальному переводу. Древо следует тексту Матфея 1 и Луки 3; где рукописи или переводы расходятся, это отмечено в карточке человека."
+  }
+ ],
+ "eras": [
+  {
+   "id": "before-flood",
+   "row": 0,
+   "title": {
+    "en": "From Adam to Noah",
+    "ru": "От Адама до Ноя"
+   },
+   "refs": {
+    "en": "<a data-ref=\"GEN 5:1-32\">Gen 5:1–32</a> · <a data-ref=\"LUK 3:36-38\">Luke 3:36–38</a>",
+    "ru": "<a data-ref=\"GEN 5:1-32\">Быт. 5:1–32</a> · <a data-ref=\"LUK 3:36-38\">Лк. 3:36–38</a>"
+   }
+  },
+  {
+   "id": "after-flood",
+   "row": 11,
+   "title": {
+    "en": "From Shem to Terah",
+    "ru": "От Сима до Фарры"
+   },
+   "refs": {
+    "en": "<a data-ref=\"GEN 11:10-26\">Gen 11:10–26</a> · <a data-ref=\"LUK 3:34-36\">Luke 3:34–36</a>",
+    "ru": "<a data-ref=\"GEN 11:10-26\">Быт. 11:10–26</a> · <a data-ref=\"LUK 3:34-36\">Лк. 3:34–36</a>"
+   }
+  },
+  {
+   "id": "patriarchs",
+   "row": 21,
+   "title": {
+    "en": "From Abraham to David: fourteen generations",
+    "ru": "От Авраама до Давида: четырнадцать родов"
+   },
+   "refs": {
+    "en": "<a data-ref=\"MAT 1:2-6\">Matt 1:2–6</a> · <a data-ref=\"LUK 3:31-34\">Luke 3:31–34</a> · <a data-ref=\"RUT 4:18-22\">Ruth 4:18–22</a>",
+    "ru": "<a data-ref=\"MAT 1:2-6\">Мф. 1:2–6</a> · <a data-ref=\"LUK 3:31-34\">Лк. 3:31–34</a> · <a data-ref=\"RUT 4:18-22\">Руфь 4:18–22</a>"
+   }
+  },
+  {
+   "id": "kings",
+   "row": 35,
+   "title": {
+    "en": "From David to the exile: two lines",
+    "ru": "От Давида до плена: две линии"
+   },
+   "refs": {
+    "en": "<a data-ref=\"MAT 1:6-11\">Matt 1:6–11</a> · <a data-ref=\"LUK 3:27-31\">Luke 3:27–31</a> · <a data-ref=\"1CH 3:10-16\">1 Chr 3:10–16</a>",
+    "ru": "<a data-ref=\"MAT 1:6-11\">Мф. 1:6–11</a> · <a data-ref=\"LUK 3:27-31\">Лк. 3:27–31</a> · <a data-ref=\"1CH 3:10-16\">1 Пар. 3:10–16</a>"
+   }
+  },
+  {
+   "id": "after-exile",
+   "row": 55,
+   "title": {
+    "en": "From the exile to Christ",
+    "ru": "От плена до Христа"
+   },
+   "refs": {
+    "en": "<a data-ref=\"MAT 1:12-16\">Matt 1:12–16</a> · <a data-ref=\"LUK 3:23-27\">Luke 3:23–27</a>",
+    "ru": "<a data-ref=\"MAT 1:12-16\">Мф. 1:12–16</a> · <a data-ref=\"LUK 3:23-27\">Лк. 3:23–27</a>"
+   }
+  }
+ ],
+ "people": [
+  {
+   "id": "god",
+   "name": {
+    "en": "God",
+    "ru": "Бог"
+   },
+   "row": 0,
+   "col": "t",
+   "line": "k",
+   "refs": [
+    "LUK 3:38",
+    "GEN 1:27",
+    "GEN 2:7"
+   ],
+   "note": {
+    "en": "Luke’s list ends here: “Adam, which was the son of God.” Adam had no human father; God made him.",
+    "ru": "Здесь заканчивается родословие у Луки: «Адамов, Божий». У Адама не было земного отца: его сотворил Бог."
+   },
+   "kind": "origin"
+  },
+  {
+   "id": "adam",
+   "name": {
+    "en": "Adam",
+    "ru": "Адам"
+   },
+   "row": 1,
+   "col": "t",
+   "line": "k",
+   "from": [
+    "god"
+   ],
+   "refs": [
+    "GEN 5:1-5",
+    "1CH 1:1"
+   ],
+   "note": {
+    "en": "The first man. After the fall God promised that the Seed of the woman would bruise the serpent’s head.",
+    "ru": "Первый человек. После грехопадения Бог обещал, что Семя жены поразит змея в голову."
+   },
+   "years": 930,
+   "plate": "adam-eve"
+  },
+  {
+   "id": "seth",
+   "name": {
+    "en": "Seth",
+    "ru": "Сиф"
+   },
+   "row": 2,
+   "col": "t",
+   "line": "k",
+   "from": [
+    "adam"
+   ],
+   "refs": [
+    "GEN 4:25",
+    "GEN 5:6-8"
+   ],
+   "note": {
+    "en": "Born after Abel’s death; his name means “appointed”.",
+    "ru": "Родился после смерти Авеля; его имя значит «положенный, назначенный»."
+   },
+   "years": 912,
+   "plate": "seth-enoch"
+  },
+  {
+   "id": "enosh",
+   "name": {
+    "en": "Enosh",
+    "ru": "Енос"
+   },
+   "row": 3,
+   "col": "t",
+   "line": "k",
+   "from": [
+    "seth"
+   ],
+   "refs": [
+    "GEN 4:26",
+    "GEN 5:9-11"
+   ],
+   "note": {
+    "en": "In his days “began men to call upon the name of the LORD”.",
+    "ru": "При нём «начали призывать имя Господа»."
+   },
+   "years": 905,
+   "luk": "Enos"
+  },
+  {
+   "id": "kenan",
+   "name": {
+    "en": "Kenan",
+    "ru": "Каинан"
+   },
+   "row": 4,
+   "col": "t",
+   "line": "k",
+   "from": [
+    "enosh"
+   ],
+   "refs": [
+    "GEN 5:12-14"
+   ],
+   "years": 910,
+   "luk": "Cainan"
+  },
+  {
+   "id": "mahalalel",
+   "name": {
+    "en": "Mahalalel",
+    "ru": "Малелеил"
+   },
+   "row": 5,
+   "col": "t",
+   "line": "k",
+   "from": [
+    "kenan"
+   ],
+   "refs": [
+    "GEN 5:15-17"
+   ],
+   "years": 895,
+   "luk": "Maleleel"
+  },
+  {
+   "id": "jared",
+   "name": {
+    "en": "Jared",
+    "ru": "Иаред"
+   },
+   "row": 6,
+   "col": "t",
+   "line": "k",
+   "from": [
+    "mahalalel"
+   ],
+   "refs": [
+    "GEN 5:18-20"
+   ],
+   "years": 962
+  },
+  {
+   "id": "enoch",
+   "name": {
+    "en": "Enoch",
+    "ru": "Енох"
+   },
+   "row": 7,
+   "col": "t",
+   "line": "k",
+   "from": [
+    "jared"
+   ],
+   "refs": [
+    "GEN 5:21-24",
+    "HEB 11:5",
+    "JUD 1:14"
+   ],
+   "note": {
+    "en": "“Enoch walked with God: and he was not; for God took him.” He did not see death.",
+    "ru": "«И ходил Енох пред Богом; и не стало его, потому что Бог взял его». Он не увидел смерти."
+   },
+   "years": 365,
+   "plate": "seth-enoch"
+  },
+  {
+   "id": "methuselah",
+   "name": {
+    "en": "Methuselah",
+    "ru": "Мафусал"
+   },
+   "row": 8,
+   "col": "t",
+   "line": "k",
+   "from": [
+    "enoch"
+   ],
+   "refs": [
+    "GEN 5:25-27"
+   ],
+   "note": {
+    "en": "The longest life recorded in the Bible.",
+    "ru": "Самая долгая жизнь, названная в Библии."
+   },
+   "years": 969,
+   "plate": "seth-enoch",
+   "luk": "Mathusala"
+  },
+  {
+   "id": "lamech",
+   "name": {
+    "en": "Lamech",
+    "ru": "Ламех"
+   },
+   "row": 9,
+   "col": "t",
+   "line": "k",
+   "from": [
+    "methuselah"
+   ],
+   "refs": [
+    "GEN 5:28-31"
+   ],
+   "note": {
+    "en": "Named his son Noah, hoping for comfort from the curse on the ground.",
+    "ru": "Назвал сына Ноем, надеясь на утешение от проклятия земли."
+   },
+   "years": 777
+  },
+  {
+   "id": "noah",
+   "name": {
+    "en": "Noah",
+    "ru": "Ной"
+   },
+   "row": 10,
+   "col": "t",
+   "line": "k",
+   "from": [
+    "lamech"
+   ],
+   "refs": [
+    "GEN 5:32",
+    "GEN 6:8-9",
+    "GEN 9:28-29"
+   ],
+   "note": {
+    "en": "“Noah found grace in the eyes of the LORD.” He built the ark; through his family the race began again.",
+    "ru": "«Ной же обрёл благодать пред очами Господа». Он построил ковчег; от его семьи человечество началось заново."
+   },
+   "years": 950,
+   "plate": "noah",
+   "luk": "Noe"
+  },
+  {
+   "id": "shem",
+   "name": {
+    "en": "Shem",
+    "ru": "Сим"
+   },
+   "row": 11,
+   "col": "t",
+   "line": "k",
+   "from": [
+    "noah"
+   ],
+   "refs": [
+    "GEN 9:26",
+    "GEN 11:10-11"
+   ],
+   "note": {
+    "en": "Noah blessed “the LORD God of Shem”. The chosen line runs through him.",
+    "ru": "Ной сказал: «Благословен Господь Бог Симов». Через Сима идёт избранная линия."
+   },
+   "plate": "noah",
+   "luk": "Sem"
+  },
+  {
+   "id": "arphaxad",
+   "name": {
+    "en": "Arphaxad",
+    "ru": "Арфаксад"
+   },
+   "row": 12,
+   "col": "t",
+   "line": "k",
+   "from": [
+    "shem"
+   ],
+   "refs": [
+    "GEN 11:12-13"
+   ],
+   "note": {
+    "en": "Born two years after the flood.",
+    "ru": "Родился через два года после потопа."
+   }
+  },
+  {
+   "id": "cainan",
+   "name": {
+    "en": "Cainan",
+    "ru": "Каинан"
+   },
+   "row": 13,
+   "col": "t",
+   "line": "k",
+   "from": [
+    "arphaxad"
+   ],
+   "refs": [
+    "LUK 3:36"
+   ],
+   "note": {
+    "en": "Named by Luke between Arphaxad and Shelah. The Hebrew text of Genesis 11 and 1 Chronicles 1 does not have him; the ancient Greek translation of Genesis 11:12–13 does.",
+    "ru": "Назван у Луки между Арфаксадом и Салой. В еврейском тексте Бытия 11 и 1 Паралипоменон 1 его нет; он есть в древнем греческом переводе Быт. 11:12–13."
+   },
+   "doubt": true
+  },
+  {
+   "id": "shelah",
+   "name": {
+    "en": "Shelah",
+    "ru": "Сала"
+   },
+   "row": 14,
+   "col": "t",
+   "line": "k",
+   "from": [
+    "cainan"
+   ],
+   "refs": [
+    "GEN 11:14-15"
+   ],
+   "luk": "Sala"
+  },
+  {
+   "id": "eber",
+   "name": {
+    "en": "Eber",
+    "ru": "Евер"
+   },
+   "row": 15,
+   "col": "t",
+   "line": "k",
+   "from": [
+    "shelah"
+   ],
+   "refs": [
+    "GEN 11:16-17",
+    "GEN 10:21"
+   ],
+   "note": {
+    "en": "The name “Hebrew” is commonly linked with him.",
+    "ru": "С его именем обычно связывают слово «еврей»."
+   },
+   "luk": "Heber"
+  },
+  {
+   "id": "peleg",
+   "name": {
+    "en": "Peleg",
+    "ru": "Фалек"
+   },
+   "row": 16,
+   "col": "t",
+   "line": "k",
+   "from": [
+    "eber"
+   ],
+   "refs": [
+    "GEN 10:25",
+    "GEN 11:18-19"
+   ],
+   "note": {
+    "en": "“In his days was the earth divided.”",
+    "ru": "«Во дни его земля разделена»."
+   },
+   "luk": "Phalec"
+  },
+  {
+   "id": "reu",
+   "name": {
+    "en": "Reu",
+    "ru": "Рагав"
+   },
+   "row": 17,
+   "col": "t",
+   "line": "k",
+   "from": [
+    "peleg"
+   ],
+   "refs": [
+    "GEN 11:20-21"
+   ],
+   "luk": "Ragau"
+  },
+  {
+   "id": "serug",
+   "name": {
+    "en": "Serug",
+    "ru": "Серух"
+   },
+   "row": 18,
+   "col": "t",
+   "line": "k",
+   "from": [
+    "reu"
+   ],
+   "refs": [
+    "GEN 11:22-23"
+   ],
+   "luk": "Saruch"
+  },
+  {
+   "id": "nahor",
+   "name": {
+    "en": "Nahor",
+    "ru": "Нахор"
+   },
+   "row": 19,
+   "col": "t",
+   "line": "k",
+   "from": [
+    "serug"
+   ],
+   "refs": [
+    "GEN 11:24-25"
+   ],
+   "luk": "Nachor"
+  },
+  {
+   "id": "terah",
+   "name": {
+    "en": "Terah",
+    "ru": "Фарра"
+   },
+   "row": 20,
+   "col": "t",
+   "line": "k",
+   "from": [
+    "nahor"
+   ],
+   "refs": [
+    "GEN 11:26-32",
+    "JOS 24:2"
+   ],
+   "note": {
+    "en": "Left Ur for Canaan with Abram and Lot, but settled and died in Haran. He “served other gods”.",
+    "ru": "Вышел из Ура в Ханаан с Аврамом и Лотом, но остался и умер в Харране. О его семье сказано: «служили иным богам»."
+   },
+   "years": 205,
+   "luk": "Thara"
+  },
+  {
+   "id": "abraham",
+   "name": {
+    "en": "Abraham",
+    "ru": "Авраам"
+   },
+   "row": 21,
+   "col": "t",
+   "line": "b",
+   "from": [
+    "terah"
+   ],
+   "refs": [
+    "GEN 12:1-3",
+    "GEN 17:5",
+    "GEN 25:7-8",
+    "GAL 3:16"
+   ],
+   "note": {
+    "en": "Matthew’s list begins with him. God promised: “In thee shall all families of the earth be blessed.”",
+    "ru": "С него начинается родословие у Матфея. Бог обещал: «Благословятся в тебе все племена земные»."
+   },
+   "years": 175,
+   "plate": "abraham",
+   "matN": 1
+  },
+  {
+   "id": "isaac",
+   "name": {
+    "en": "Isaac",
+    "ru": "Исаак"
+   },
+   "row": 22,
+   "col": "t",
+   "line": "b",
+   "from": [
+    "abraham"
+   ],
+   "refs": [
+    "GEN 21:1-3",
+    "GEN 26:3-4",
+    "GEN 35:28"
+   ],
+   "note": {
+    "en": "The son of promise, born to Sarah in her old age.",
+    "ru": "Сын обетования, рождённый Саррой в старости."
+   },
+   "years": 180,
+   "plate": "isaac",
+   "matN": 2
+  },
+  {
+   "id": "jacob",
+   "name": {
+    "en": "Jacob",
+    "ru": "Иаков"
+   },
+   "row": 23,
+   "col": "t",
+   "line": "b",
+   "from": [
+    "isaac"
+   ],
+   "refs": [
+    "GEN 25:26",
+    "GEN 28:13-14",
+    "GEN 32:28",
+    "GEN 47:28"
+   ],
+   "note": {
+    "en": "Renamed Israel; father of the twelve tribes.",
+    "ru": "Получил имя Израиль; отец двенадцати колен."
+   },
+   "years": 147,
+   "plate": "jacob",
+   "matN": 3
+  },
+  {
+   "id": "judah",
+   "name": {
+    "en": "Judah",
+    "ru": "Иуда"
+   },
+   "row": 24,
+   "col": "t",
+   "line": "b",
+   "from": [
+    "jacob"
+   ],
+   "refs": [
+    "GEN 29:35",
+    "GEN 49:8-10",
+    "HEB 7:14"
+   ],
+   "note": {
+    "en": "Fourth son of Leah. Jacob foretold that the sceptre would not depart from Judah “until Shiloh come”.",
+    "ru": "Четвёртый сын Лии. Иаков предсказал, что скипетр не отойдёт от Иуды, «доколе не приидет Примиритель»."
+   },
+   "plate": "judah-tamar",
+   "matN": 4,
+   "mat": "Judas",
+   "luk": "Juda"
+  },
+  {
+   "id": "perez",
+   "name": {
+    "en": "Perez",
+    "ru": "Фарес"
+   },
+   "row": 25,
+   "col": "t",
+   "line": "b",
+   "from": [
+    "judah"
+   ],
+   "refs": [
+    "GEN 38:29",
+    "RUT 4:12",
+    "RUT 4:18"
+   ],
+   "note": {
+    "en": "Twin son of Judah and Tamar.",
+    "ru": "Один из близнецов Иуды и Фамари."
+   },
+   "plate": "judah-tamar",
+   "matN": 5,
+   "mat": "Phares",
+   "luk": "Phares"
+  },
+  {
+   "id": "hezron",
+   "name": {
+    "en": "Hezron",
+    "ru": "Есром"
+   },
+   "row": 26,
+   "col": "t",
+   "line": "b",
+   "from": [
+    "perez"
+   ],
+   "refs": [
+    "GEN 46:12",
+    "RUT 4:18",
+    "1CH 2:5"
+   ],
+   "note": {
+    "en": "Went down to Egypt with Jacob’s household.",
+    "ru": "Пришёл в Египет с домом Иакова."
+   },
+   "matN": 6,
+   "mat": "Esrom",
+   "luk": "Esrom"
+  },
+  {
+   "id": "ram",
+   "name": {
+    "en": "Ram",
+    "ru": "Арам"
+   },
+   "row": 27,
+   "col": "t",
+   "line": "b",
+   "from": [
+    "hezron"
+   ],
+   "refs": [
+    "RUT 4:19",
+    "1CH 2:9"
+   ],
+   "note": {
+    "en": "“Aram” in the King James text of both Gospels.",
+    "ru": "В Руфь 4:19 и в обоих Евангелиях — Арам."
+   },
+   "matN": 7,
+   "mat": "Aram",
+   "luk": "Aram"
+  },
+  {
+   "id": "amminadab",
+   "name": {
+    "en": "Amminadab",
+    "ru": "Аминадав"
+   },
+   "row": 28,
+   "col": "t",
+   "line": "b",
+   "from": [
+    "ram"
+   ],
+   "refs": [
+    "RUT 4:19",
+    "EXO 6:23",
+    "1CH 2:10"
+   ],
+   "note": {
+    "en": "Father-in-law of Aaron the high priest.",
+    "ru": "Тесть первосвященника Аарона."
+   },
+   "matN": 8,
+   "mat": "Aminadab",
+   "luk": "Aminadab"
+  },
+  {
+   "id": "nahshon",
+   "name": {
+    "en": "Nahshon",
+    "ru": "Наассон"
+   },
+   "row": 29,
+   "col": "t",
+   "line": "b",
+   "from": [
+    "amminadab"
+   ],
+   "refs": [
+    "NUM 1:7",
+    "NUM 2:3",
+    "1CH 2:10"
+   ],
+   "note": {
+    "en": "Prince of the tribe of Judah in the wilderness.",
+    "ru": "Начальник колена Иуды в пустыне."
+   },
+   "matN": 9,
+   "mat": "Naasson",
+   "luk": "Naasson"
+  },
+  {
+   "id": "salmon",
+   "name": {
+    "en": "Salmon",
+    "ru": "Салмон"
+   },
+   "row": 30,
+   "col": "t",
+   "line": "b",
+   "from": [
+    "nahshon"
+   ],
+   "refs": [
+    "RUT 4:20-21",
+    "1CH 2:11",
+    "MAT 1:5"
+   ],
+   "note": {
+    "en": "Matthew says he fathered Boaz by Rahab. The Old Testament does not name his wife.",
+    "ru": "По Матфею, родил Вооза от Рахавы. Ветхий Завет не называет его жены."
+   },
+   "plate": "rahab",
+   "matN": 10
+  },
+  {
+   "id": "boaz",
+   "name": {
+    "en": "Boaz",
+    "ru": "Вооз"
+   },
+   "row": 31,
+   "col": "t",
+   "line": "b",
+   "from": [
+    "salmon"
+   ],
+   "refs": [
+    "RUT 2:1",
+    "RUT 4:9-13"
+   ],
+   "note": {
+    "en": "A landowner of Bethlehem; kinsman redeemer of Ruth.",
+    "ru": "Землевладелец из Вифлеема; родственник, выкупивший Руфь."
+   },
+   "plate": "ruth",
+   "matN": 11,
+   "mat": "Booz",
+   "luk": "Booz"
+  },
+  {
+   "id": "obed",
+   "name": {
+    "en": "Obed",
+    "ru": "Овид"
+   },
+   "row": 32,
+   "col": "t",
+   "line": "b",
+   "from": [
+    "boaz"
+   ],
+   "refs": [
+    "RUT 4:17",
+    "RUT 4:21-22"
+   ],
+   "note": {
+    "en": "“He is the father of Jesse, the father of David.”",
+    "ru": "«Он отец Иессея, отца Давидова»."
+   },
+   "plate": "ruth",
+   "matN": 12
+  },
+  {
+   "id": "jesse",
+   "name": {
+    "en": "Jesse",
+    "ru": "Иессей"
+   },
+   "row": 33,
+   "col": "t",
+   "line": "b",
+   "from": [
+    "obed"
+   ],
+   "refs": [
+    "1SA 16:1",
+    "1SA 17:12",
+    "ISA 11:1"
+   ],
+   "note": {
+    "en": "The Bethlehemite. Isaiah foretold “a rod out of the stem of Jesse”.",
+    "ru": "Вифлеемлянин. Исаия предсказал «отрасль от корня Иессеева»."
+   },
+   "plate": "david",
+   "matN": 13
+  },
+  {
+   "id": "david",
+   "name": {
+    "en": "David",
+    "ru": "Давид"
+   },
+   "row": 34,
+   "col": "t",
+   "line": "b",
+   "from": [
+    "jesse"
+   ],
+   "refs": [
+    "1SA 16:13",
+    "2SA 5:4-5",
+    "2SA 7:12-16",
+    "1CH 3:1-9"
+   ],
+   "note": {
+    "en": "Shepherd, then king: seven and a half years in Hebron, thirty-three in Jerusalem. God promised him a throne for ever. Here the two lists part: Matthew follows Solomon, Luke follows Nathan.",
+    "ru": "Пастух, затем царь: семь с половиной лет в Хевроне и тридцать три года в Иерусалиме. Бог обещал ему престол навеки. Здесь родословия расходятся: Матфей идёт через Соломона, Лука — через Нафана."
+   },
+   "years": 70,
+   "plate": "david",
+   "matN": 14
+  },
+  {
+   "id": "eve",
+   "name": {
+    "en": "Eve",
+    "ru": "Ева"
+   },
+   "row": 1,
+   "col": "r",
+   "line": "",
+   "refs": [
+    "GEN 3:20",
+    "GEN 4:1",
+    "GEN 4:25"
+   ],
+   "note": {
+    "en": "“The mother of all living.”",
+    "ru": "Она «стала матерью всех живущих»."
+   },
+   "kind": "spouse",
+   "spouseOf": "adam",
+   "plate": "adam-eve"
+  },
+  {
+   "id": "cain-abel",
+   "name": {
+    "en": "Cain · Abel",
+    "ru": "Каин · Авель"
+   },
+   "row": 2,
+   "col": "l",
+   "line": "",
+   "from": [
+    "adam"
+   ],
+   "refs": [
+    "GEN 4:1-8",
+    "GEN 4:25"
+   ],
+   "note": {
+    "en": "Adam’s first sons. Cain killed Abel; Seth was given “instead of Abel”.",
+    "ru": "Первые сыновья Адама. Каин убил Авеля; Сиф был дан «вместо Авеля»."
+   },
+   "kind": "kin"
+  },
+  {
+   "id": "ham-japheth",
+   "name": {
+    "en": "Ham · Japheth",
+    "ru": "Хам · Иафет"
+   },
+   "row": 11,
+   "col": "l",
+   "line": "",
+   "from": [
+    "noah"
+   ],
+   "refs": [
+    "GEN 9:18-19",
+    "GEN 10:1"
+   ],
+   "note": {
+    "en": "Shem’s brothers. From the three sons of Noah “was the whole earth overspread”.",
+    "ru": "Братья Сима. От трёх сыновей Ноя «населилась вся земля»."
+   },
+   "kind": "kin"
+  },
+  {
+   "id": "nahor-haran",
+   "name": {
+    "en": "Nahor · Haran",
+    "ru": "Нахор · Аран"
+   },
+   "row": 21,
+   "col": "l",
+   "line": "",
+   "from": [
+    "terah"
+   ],
+   "refs": [
+    "GEN 11:26-29",
+    "GEN 19:36-38",
+    "GEN 22:20-23"
+   ],
+   "note": {
+    "en": "Abram’s brothers. Haran was the father of Lot, from whom came Moab and Ammon; Nahor was the grandfather of Rebekah.",
+    "ru": "Братья Аврама. Аран — отец Лота, от которого произошли Моав и Аммон; Нахор — дед Ревекки."
+   },
+   "kind": "kin"
+  },
+  {
+   "id": "sarah",
+   "name": {
+    "en": "Sarah",
+    "ru": "Сарра"
+   },
+   "row": 21,
+   "col": "r",
+   "line": "",
+   "refs": [
+    "GEN 17:15-19",
+    "GEN 21:1-3",
+    "HEB 11:11"
+   ],
+   "note": {
+    "en": "Mother of Isaac at ninety. “Through faith also Sara herself received strength to conceive seed.”",
+    "ru": "Мать Исаака в девяносто лет. «Верою и сама Сарра… получила силу к принятию семени»."
+   },
+   "kind": "spouse",
+   "spouseOf": "abraham",
+   "plate": "abraham"
+  },
+  {
+   "id": "ishmael",
+   "name": {
+    "en": "Ishmael",
+    "ru": "Измаил"
+   },
+   "row": 22,
+   "col": "l",
+   "line": "",
+   "from": [
+    "abraham"
+   ],
+   "refs": [
+    "GEN 16:15",
+    "GEN 17:20-21"
+   ],
+   "note": {
+    "en": "Abraham’s son by Hagar. God blessed him, but the covenant was with Isaac.",
+    "ru": "Сын Авраама от Агари. Бог благословил его, но завет был заключён с Исааком."
+   },
+   "kind": "kin"
+  },
+  {
+   "id": "rebekah",
+   "name": {
+    "en": "Rebekah",
+    "ru": "Ревекка"
+   },
+   "row": 22,
+   "col": "r",
+   "line": "",
+   "refs": [
+    "GEN 24:15",
+    "GEN 24:67",
+    "GEN 25:21-26"
+   ],
+   "note": {
+    "en": "Granddaughter of Abraham’s brother Nahor; mother of the twins Esau and Jacob.",
+    "ru": "Внучка Нахора, брата Авраама; мать близнецов Исава и Иакова."
+   },
+   "kind": "spouse",
+   "spouseOf": "isaac",
+   "plate": "isaac"
+  },
+  {
+   "id": "esau",
+   "name": {
+    "en": "Esau",
+    "ru": "Исав"
+   },
+   "row": 23,
+   "col": "l",
+   "line": "",
+   "from": [
+    "isaac"
+   ],
+   "refs": [
+    "GEN 25:25",
+    "GEN 25:29-34",
+    "GEN 36:1"
+   ],
+   "note": {
+    "en": "Jacob’s elder twin. He sold his birthright for a meal; father of Edom.",
+    "ru": "Старший близнец Иакова. Продал первородство за похлёбку; отец Едома."
+   },
+   "kind": "kin"
+  },
+  {
+   "id": "leah",
+   "name": {
+    "en": "Leah",
+    "ru": "Лия"
+   },
+   "row": 23,
+   "col": "r",
+   "line": "",
+   "refs": [
+    "GEN 29:31-35",
+    "GEN 35:23-26"
+   ],
+   "note": {
+    "en": "Jacob’s first wife and the mother of Judah. Jacob’s other sons were born to Rachel, Bilhah and Zilpah.",
+    "ru": "Первая жена Иакова и мать Иуды. Другие сыновья Иакова родились от Рахили, Валлы и Зелфы."
+   },
+   "kind": "spouse",
+   "spouseOf": "jacob",
+   "plate": "jacob"
+  },
+  {
+   "id": "brothers",
+   "name": {
+    "en": "Eleven brothers",
+    "ru": "11 братьев"
+   },
+   "row": 24,
+   "col": "l",
+   "line": "",
+   "from": [
+    "jacob"
+   ],
+   "refs": [
+    "GEN 35:23-26",
+    "GEN 30:21",
+    "MAT 1:2"
+   ],
+   "note": {
+    "en": "Reuben, Simeon, Levi, Issachar and Zebulun (sons of Leah); Joseph and Benjamin (Rachel); Dan and Naphtali (Bilhah); Gad and Asher (Zilpah). Their sister was Dinah. Matthew: “Judas and his brethren”.",
+    "ru": "Рувим, Симеон, Левий, Иссахар и Завулон (сыновья Лии); Иосиф и Вениамин (Рахили); Дан и Неффалим (Валлы); Гад и Асир (Зелфы). Их сестра — Дина. У Матфея: «Иуду и братьев его»."
+   },
+   "kind": "kin"
+  },
+  {
+   "id": "tamar",
+   "name": {
+    "en": "Tamar",
+    "ru": "Фамарь"
+   },
+   "row": 24,
+   "col": "r",
+   "line": "",
+   "refs": [
+    "GEN 38:6-11",
+    "GEN 38:24-30",
+    "MAT 1:3"
+   ],
+   "note": {
+    "en": "Judah’s daughter-in-law, twice widowed. The first of four women Matthew names.",
+    "ru": "Невестка Иуды, дважды овдовевшая. Первая из четырёх женщин, названных Матфеем."
+   },
+   "kind": "spouse",
+   "spouseOf": "judah",
+   "plate": "judah-tamar",
+   "woman": true
+  },
+  {
+   "id": "zerah",
+   "name": {
+    "en": "Zerah",
+    "ru": "Зара"
+   },
+   "row": 25,
+   "col": "l",
+   "line": "",
+   "from": [
+    "judah"
+   ],
+   "refs": [
+    "GEN 38:27-30",
+    "GEN 38:3-5",
+    "MAT 1:3"
+   ],
+   "note": {
+    "en": "Twin brother of Perez; the scarlet thread was tied on his hand. Judah’s older sons were Er, Onan and Shelah.",
+    "ru": "Брат-близнец Фареса; ему на руку навязали красную нить. Старшие сыновья Иуды — Ир, Онан и Шела."
+   },
+   "kind": "kin"
+  },
+  {
+   "id": "elisheba",
+   "name": {
+    "en": "Elisheba",
+    "ru": "Елисавета"
+   },
+   "row": 29,
+   "col": "l",
+   "line": "",
+   "from": [
+    "amminadab"
+   ],
+   "refs": [
+    "EXO 6:23"
+   ],
+   "note": {
+    "en": "Nahshon’s sister, the wife of Aaron: the royal tribe and the priestly family were related by marriage.",
+    "ru": "Сестра Наассона, жена Аарона: царское колено и семья священников были в родстве."
+   },
+   "kind": "kin"
+  },
+  {
+   "id": "rahab",
+   "name": {
+    "en": "Rahab",
+    "ru": "Раав (Рахава)"
+   },
+   "row": 30,
+   "col": "r",
+   "line": "",
+   "refs": [
+    "JOS 2:1",
+    "JOS 6:25",
+    "MAT 1:5",
+    "HEB 11:31"
+   ],
+   "note": {
+    "en": "The woman of Jericho who hid the spies. The second woman Matthew names.",
+    "ru": "Женщина из Иерихона, укрывшая соглядатаев. Вторая женщина, названная Матфеем."
+   },
+   "kind": "spouse",
+   "spouseOf": "salmon",
+   "plate": "rahab",
+   "woman": true
+  },
+  {
+   "id": "ruth",
+   "name": {
+    "en": "Ruth",
+    "ru": "Руфь"
+   },
+   "row": 31,
+   "col": "r",
+   "line": "",
+   "refs": [
+    "RUT 1:16",
+    "RUT 4:13",
+    "MAT 1:5"
+   ],
+   "note": {
+    "en": "A Moabitess who chose the God of Israel. The third woman Matthew names.",
+    "ru": "Моавитянка, избравшая Бога Израилева. Третья женщина, названная Матфеем."
+   },
+   "kind": "spouse",
+   "spouseOf": "boaz",
+   "plate": "ruth",
+   "woman": true
+  },
+  {
+   "id": "jesse-sons",
+   "name": {
+    "en": "Seven brothers",
+    "ru": "Семь братьев"
+   },
+   "row": 34,
+   "col": "l",
+   "line": "",
+   "from": [
+    "jesse"
+   ],
+   "refs": [
+    "1SA 16:6-11",
+    "1SA 17:12",
+    "1CH 2:13-16"
+   ],
+   "note": {
+    "en": "Eliab, Abinadab, Shimea, Nethaneel, Raddai and Ozem are named; 1 Samuel counts eight sons in all. Their sisters were Zeruiah and Abigail.",
+    "ru": "По именам названы Елиав, Аминадав, Самма, Нафанаил, Раддай и Оцем; 1 Царств насчитывает всего восемь сыновей. Их сёстры — Саруия и Авигея."
+   },
+   "kind": "kin"
+  },
+  {
+   "id": "bathsheba",
+   "name": {
+    "en": "Bathsheba",
+    "ru": "Вирсавия"
+   },
+   "row": 34,
+   "col": "r",
+   "line": "",
+   "refs": [
+    "2SA 11:3",
+    "2SA 12:24",
+    "1CH 3:5",
+    "MAT 1:6"
+   ],
+   "note": {
+    "en": "Matthew calls her “her that had been the wife of Urias”. Mother of both Solomon and Nathan.",
+    "ru": "Матфей говорит о ней только: «от бывшей за Уриею». Мать и Соломона, и Нафана."
+   },
+   "kind": "spouse",
+   "spouseOf": "david",
+   "plate": "solomon",
+   "woman": true
+  },
+  {
+   "id": "solomon",
+   "name": {
+    "en": "Solomon",
+    "ru": "Соломон"
+   },
+   "row": 35.0,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "david"
+   ],
+   "refs": [
+    "2SA 12:24-25",
+    "1KI 1:39",
+    "1KI 11:42-43"
+   ],
+   "note": {
+    "en": "Son of David and Bathsheba; he built the temple and reigned forty years.",
+    "ru": "Сын Давида и Вирсавии; построил храм и царствовал сорок лет."
+   },
+   "plate": "solomon",
+   "matN": 15
+  },
+  {
+   "id": "rehoboam",
+   "name": {
+    "en": "Rehoboam",
+    "ru": "Ровоам"
+   },
+   "row": 36.118,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "solomon"
+   ],
+   "refs": [
+    "1KI 12:16-19",
+    "1KI 14:21"
+   ],
+   "note": {
+    "en": "Son of Solomon and Naamah the Ammonitess. Under him ten tribes broke away.",
+    "ru": "Сын Соломона и Наамы Аммонитянки. При нём отделились десять колен."
+   },
+   "plate": "kings",
+   "matN": 16,
+   "mat": "Roboam"
+  },
+  {
+   "id": "abijah",
+   "name": {
+    "en": "Abijah",
+    "ru": "Авия"
+   },
+   "row": 37.235,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "rehoboam"
+   ],
+   "refs": [
+    "1KI 15:1-3",
+    "2CH 13:1-2"
+   ],
+   "note": {
+    "en": "Called Abijam in Kings; he reigned three years.",
+    "ru": "Царствовал три года."
+   },
+   "matN": 17,
+   "mat": "Abia"
+  },
+  {
+   "id": "asa",
+   "name": {
+    "en": "Asa",
+    "ru": "Аса"
+   },
+   "row": 38.353,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "abijah"
+   ],
+   "refs": [
+    "1KI 15:9-14",
+    "2CH 14:2-5"
+   ],
+   "note": {
+    "en": "He removed the idols and reigned forty-one years.",
+    "ru": "Удалил идолов и царствовал сорок один год."
+   },
+   "matN": 18
+  },
+  {
+   "id": "jehoshaphat",
+   "name": {
+    "en": "Jehoshaphat",
+    "ru": "Иосафат"
+   },
+   "row": 39.471,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "asa"
+   ],
+   "refs": [
+    "1KI 22:41-43",
+    "2CH 17:3-6"
+   ],
+   "note": {
+    "en": "He sought the LORD and sent teachers of the law through Judah.",
+    "ru": "Взыскал Господа и послал учителей закона по Иудее."
+   },
+   "matN": 19,
+   "mat": "Josaphat"
+  },
+  {
+   "id": "joram",
+   "name": {
+    "en": "Joram",
+    "ru": "Иорам"
+   },
+   "row": 40.588,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "jehoshaphat"
+   ],
+   "refs": [
+    "2KI 8:16-19",
+    "2CH 21:5-7"
+   ],
+   "note": {
+    "en": "He married Athaliah, daughter of Ahab. “Yet the LORD would not destroy Judah for David his servant’s sake.”",
+    "ru": "Женился на Гофолии, дочери Ахава. «Однакож не хотел Господь погубить Иуду, ради Давида, раба Своего»."
+   },
+   "plate": "kings",
+   "matN": 20
+  },
+  {
+   "id": "ahaziah",
+   "name": {
+    "en": "Ahaziah",
+    "ru": "Охозия"
+   },
+   "row": 41.706,
+   "col": "m",
+   "line": "",
+   "from": [
+    "joram"
+   ],
+   "refs": [
+    "2KI 8:25-27",
+    "2KI 9:27",
+    "1CH 3:11"
+   ],
+   "note": {
+    "en": "Son of Joram and Athaliah; he reigned one year. Matthew passes over him.",
+    "ru": "Сын Иорама и Гофолии; царствовал один год. Матфей его пропускает."
+   },
+   "kind": "omitted"
+  },
+  {
+   "id": "joash",
+   "name": {
+    "en": "Joash",
+    "ru": "Иоас"
+   },
+   "row": 42.824,
+   "col": "m",
+   "line": "",
+   "from": [
+    "ahaziah"
+   ],
+   "refs": [
+    "2KI 11:1-3",
+    "2KI 12:1-2",
+    "1CH 3:11"
+   ],
+   "note": {
+    "en": "The one prince saved when Athaliah destroyed the royal family; hidden six years in the temple. Matthew passes over him.",
+    "ru": "Единственный царевич, спасённый, когда Гофолия истребила царский род; шесть лет его скрывали в храме. Матфей его пропускает."
+   },
+   "kind": "omitted",
+   "plate": "kings"
+  },
+  {
+   "id": "amaziah",
+   "name": {
+    "en": "Amaziah",
+    "ru": "Амасия"
+   },
+   "row": 43.941,
+   "col": "m",
+   "line": "",
+   "from": [
+    "joash"
+   ],
+   "refs": [
+    "2KI 14:1-4",
+    "1CH 3:12"
+   ],
+   "note": {
+    "en": "Matthew passes over him.",
+    "ru": "Матфей его пропускает."
+   },
+   "kind": "omitted"
+  },
+  {
+   "id": "uzziah",
+   "name": {
+    "en": "Uzziah",
+    "ru": "Озия"
+   },
+   "row": 45.059,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "amaziah"
+   ],
+   "refs": [
+    "2KI 15:1-7",
+    "2CH 26:1-5",
+    "ISA 6:1"
+   ],
+   "note": {
+    "en": "Also called Azariah; “Ozias” in Matthew. He reigned fifty-two years.",
+    "ru": "Он же Азария. Царствовал пятьдесят два года."
+   },
+   "matN": 21,
+   "mat": "Ozias"
+  },
+  {
+   "id": "jotham",
+   "name": {
+    "en": "Jotham",
+    "ru": "Иоафам"
+   },
+   "row": 46.176,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "uzziah"
+   ],
+   "refs": [
+    "2KI 15:32-35"
+   ],
+   "matN": 22,
+   "mat": "Joatham"
+  },
+  {
+   "id": "ahaz",
+   "name": {
+    "en": "Ahaz",
+    "ru": "Ахаз"
+   },
+   "row": 47.294,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "jotham"
+   ],
+   "refs": [
+    "2KI 16:1-4",
+    "ISA 7:10-14"
+   ],
+   "note": {
+    "en": "An idolater; to him Isaiah gave the sign of Immanuel.",
+    "ru": "Идолопоклонник; ему Исаия дал знамение о Еммануиле."
+   },
+   "matN": 23,
+   "mat": "Achaz"
+  },
+  {
+   "id": "hezekiah",
+   "name": {
+    "en": "Hezekiah",
+    "ru": "Езекия"
+   },
+   "row": 48.412,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "ahaz"
+   ],
+   "refs": [
+    "2KI 18:1-7",
+    "2KI 20:1-6"
+   ],
+   "note": {
+    "en": "“He trusted in the LORD God of Israel.” Fifteen years were added to his life.",
+    "ru": "«На Господа, Бога Израилева, уповал он». К его жизни было прибавлено пятнадцать лет."
+   },
+   "plate": "kings",
+   "matN": 24,
+   "mat": "Ezekias"
+  },
+  {
+   "id": "manasseh",
+   "name": {
+    "en": "Manasseh",
+    "ru": "Манассия"
+   },
+   "row": 49.529,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "hezekiah"
+   ],
+   "refs": [
+    "2KI 21:1-9",
+    "2CH 33:10-13"
+   ],
+   "note": {
+    "en": "The longest reign and the worst idolatry; in captivity he humbled himself and God restored him.",
+    "ru": "Самое долгое царствование и худшее идолопоклонство; в плену он смирился, и Бог возвратил его."
+   },
+   "plate": "kings",
+   "matN": 25,
+   "mat": "Manasses"
+  },
+  {
+   "id": "amon",
+   "name": {
+    "en": "Amon",
+    "ru": "Амон"
+   },
+   "row": 50.647,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "manasseh"
+   ],
+   "refs": [
+    "2KI 21:19-24"
+   ],
+   "matN": 26
+  },
+  {
+   "id": "josiah",
+   "name": {
+    "en": "Josiah",
+    "ru": "Иосия"
+   },
+   "row": 51.765,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "amon"
+   ],
+   "refs": [
+    "2KI 22:1-2",
+    "2KI 22:8-11",
+    "2KI 23:25"
+   ],
+   "note": {
+    "en": "King at eight. In his reign the book of the law was found.",
+    "ru": "Стал царём в восемь лет. При нём была найдена книга закона."
+   },
+   "plate": "kings",
+   "matN": 27,
+   "mat": "Josias"
+  },
+  {
+   "id": "jehoiakim",
+   "name": {
+    "en": "Jehoiakim",
+    "ru": "Иоаким"
+   },
+   "row": 52.882,
+   "col": "m",
+   "line": "",
+   "from": [
+    "josiah"
+   ],
+   "refs": [
+    "2KI 23:34-37",
+    "JER 36:22-23",
+    "1CH 3:15-16"
+   ],
+   "note": {
+    "en": "Son of Josiah and father of Jeconiah; he burned Jeremiah’s scroll. The King James text of Matthew 1:11 passes over him; the Russian Synodal text, following other manuscripts, names him.",
+    "ru": "Сын Иосии и отец Иехонии; сжёг свиток Иеремии. В Синодальном тексте Мф. 1:11 он назван («Иосия родил Иоакима»); в древнейших рукописях и в Библии короля Иакова его здесь нет."
+   },
+   "kind": "omitted",
+   "kicker": {
+    "en": "In the Old Testament; not in the King James text of Matthew",
+    "ru": "В Синодальном тексте Матфея назван; в древнейших рукописях его нет"
+   }
+  },
+  {
+   "id": "jeconiah",
+   "name": {
+    "en": "Jeconiah",
+    "ru": "Иехония"
+   },
+   "row": 54.0,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "jehoiakim"
+   ],
+   "refs": [
+    "2KI 24:8-15",
+    "2KI 25:27-30",
+    "JER 22:24-30",
+    "1CH 3:16-17"
+   ],
+   "note": {
+    "en": "Also Jehoiachin and Coniah. King for three months, then taken to Babylon in 597 BC. Matthew: “Jechonias and his brethren, about the time they were carried away to Babylon.”",
+    "ru": "Он же Иоахин. Царствовал три месяца и в 597 г. до н. э. был уведён в Вавилон. У Матфея: «Иехонию и братьев его, перед переселением в Вавилон»."
+   },
+   "plate": "jeconiah",
+   "matN": 28,
+   "mat": "Jechonias"
+  },
+  {
+   "id": "luke-35",
+   "name": {
+    "en": "Nathan",
+    "ru": "Нафан"
+   },
+   "row": 35,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "david"
+   ],
+   "refs": [
+    "2SA 5:14",
+    "1CH 3:5",
+    "LUK 3:31",
+    "ZEC 12:12"
+   ],
+   "note": {
+    "en": "Son of David and Bathsheba, Solomon’s full brother. Luke traces the line through him. Zechariah names “the family of the house of Nathan” beside the house of David.",
+    "ru": "Сын Давида и Вирсавии, родной брат Соломона. Лука ведёт линию через него. Захария называет «племя дома Нафанова» рядом с домом Давида."
+   },
+   "plate": "solomon"
+  },
+  {
+   "id": "luke-36",
+   "name": {
+    "en": "Mattatha",
+    "ru": "Маттафай"
+   },
+   "row": 36,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-35"
+   ],
+   "refs": [
+    "LUK 3:27-31"
+   ]
+  },
+  {
+   "id": "luke-37",
+   "name": {
+    "en": "Menan",
+    "ru": "Маинан"
+   },
+   "row": 37,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-36"
+   ],
+   "refs": [
+    "LUK 3:27-31"
+   ]
+  },
+  {
+   "id": "luke-38",
+   "name": {
+    "en": "Melea",
+    "ru": "Мелеай"
+   },
+   "row": 38,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-37"
+   ],
+   "refs": [
+    "LUK 3:27-31"
+   ]
+  },
+  {
+   "id": "luke-39",
+   "name": {
+    "en": "Eliakim",
+    "ru": "Елиаким"
+   },
+   "row": 39,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-38"
+   ],
+   "refs": [
+    "LUK 3:27-31"
+   ]
+  },
+  {
+   "id": "luke-40",
+   "name": {
+    "en": "Jonan",
+    "ru": "Ионан"
+   },
+   "row": 40,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-39"
+   ],
+   "refs": [
+    "LUK 3:27-31"
+   ]
+  },
+  {
+   "id": "luke-41",
+   "name": {
+    "en": "Joseph",
+    "ru": "Иосиф"
+   },
+   "row": 41,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-40"
+   ],
+   "refs": [
+    "LUK 3:27-31"
+   ]
+  },
+  {
+   "id": "luke-42",
+   "name": {
+    "en": "Juda",
+    "ru": "Иуда"
+   },
+   "row": 42,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-41"
+   ],
+   "refs": [
+    "LUK 3:27-31"
+   ]
+  },
+  {
+   "id": "luke-43",
+   "name": {
+    "en": "Simeon",
+    "ru": "Симеон"
+   },
+   "row": 43,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-42"
+   ],
+   "refs": [
+    "LUK 3:27-31"
+   ]
+  },
+  {
+   "id": "luke-44",
+   "name": {
+    "en": "Levi",
+    "ru": "Левий"
+   },
+   "row": 44,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-43"
+   ],
+   "refs": [
+    "LUK 3:27-31"
+   ]
+  },
+  {
+   "id": "luke-45",
+   "name": {
+    "en": "Matthat",
+    "ru": "Матфат"
+   },
+   "row": 45,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-44"
+   ],
+   "refs": [
+    "LUK 3:27-31"
+   ]
+  },
+  {
+   "id": "luke-46",
+   "name": {
+    "en": "Jorim",
+    "ru": "Иорим"
+   },
+   "row": 46,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-45"
+   ],
+   "refs": [
+    "LUK 3:27-31"
+   ]
+  },
+  {
+   "id": "luke-47",
+   "name": {
+    "en": "Eliezer",
+    "ru": "Елиезер"
+   },
+   "row": 47,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-46"
+   ],
+   "refs": [
+    "LUK 3:27-31"
+   ]
+  },
+  {
+   "id": "luke-48",
+   "name": {
+    "en": "Jose",
+    "ru": "Иосия"
+   },
+   "row": 48,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-47"
+   ],
+   "refs": [
+    "LUK 3:27-31"
+   ]
+  },
+  {
+   "id": "luke-49",
+   "name": {
+    "en": "Er",
+    "ru": "Ир"
+   },
+   "row": 49,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-48"
+   ],
+   "refs": [
+    "LUK 3:27-31"
+   ]
+  },
+  {
+   "id": "luke-50",
+   "name": {
+    "en": "Elmodam",
+    "ru": "Елмодам"
+   },
+   "row": 50,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-49"
+   ],
+   "refs": [
+    "LUK 3:27-31"
+   ]
+  },
+  {
+   "id": "luke-51",
+   "name": {
+    "en": "Cosam",
+    "ru": "Косам"
+   },
+   "row": 51,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-50"
+   ],
+   "refs": [
+    "LUK 3:27-31"
+   ]
+  },
+  {
+   "id": "luke-52",
+   "name": {
+    "en": "Addi",
+    "ru": "Аддий"
+   },
+   "row": 52,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-51"
+   ],
+   "refs": [
+    "LUK 3:27-31"
+   ]
+  },
+  {
+   "id": "luke-53",
+   "name": {
+    "en": "Melchi",
+    "ru": "Мелхий"
+   },
+   "row": 53,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-52"
+   ],
+   "refs": [
+    "LUK 3:27-31"
+   ]
+  },
+  {
+   "id": "luke-54",
+   "name": {
+    "en": "Neri",
+    "ru": "Нирий"
+   },
+   "row": 54,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-53"
+   ],
+   "refs": [
+    "LUK 3:27",
+    "1CH 3:17",
+    "MAT 1:12"
+   ],
+   "note": {
+    "en": "Father of Shealtiel in Luke; Matthew and 1 Chronicles name Jeconiah.",
+    "ru": "Отец Салафииля у Луки; Матфей и 1 Паралипоменон называют Иехонию."
+   }
+  },
+  {
+   "id": "shealtiel",
+   "name": {
+    "en": "Shealtiel",
+    "ru": "Салафииль"
+   },
+   "row": 55,
+   "col": "t",
+   "line": "b",
+   "from": [
+    "jeconiah",
+    "luke-54"
+   ],
+   "refs": [
+    "1CH 3:17",
+    "MAT 1:12",
+    "LUK 3:27",
+    "EZR 3:2"
+   ],
+   "note": {
+    "en": "“Salathiel” in the Gospels. Son of Jeconiah in Matthew and 1 Chronicles, son of Neri in Luke: he may have been heir of one and natural son of the other.",
+    "ru": "Сын Иехонии у Матфея и в 1 Паралипоменон, сын Нирия у Луки: он мог быть наследником одного и родным сыном другого."
+   },
+   "plate": "zerubbabel",
+   "matN": 29,
+   "mat": "Salathiel",
+   "luk": "Salathiel"
+  },
+  {
+   "id": "zerubbabel",
+   "name": {
+    "en": "Zerubbabel",
+    "ru": "Зоровавель"
+   },
+   "row": 56,
+   "col": "t",
+   "line": "b",
+   "from": [
+    "shealtiel"
+   ],
+   "refs": [
+    "EZR 2:1-2",
+    "EZR 3:2",
+    "HAG 1:1",
+    "HAG 2:23",
+    "1CH 3:19"
+   ],
+   "note": {
+    "en": "Governor of Judah who led the first return from Babylon and rebuilt the temple. Usually “son of Shealtiel”; the Hebrew of 1 Chronicles 3:19 calls him son of Pedaiah, Shealtiel’s brother.",
+    "ru": "Правитель Иудеи, возглавивший первое возвращение из Вавилона и восстановивший храм. Обычно «сын Салафиилев»; в 1 Пар. 3:19 он назван сыном Федаии, брата Салафииля."
+   },
+   "plate": "zerubbabel",
+   "matN": 30,
+   "mat": "Zorobabel",
+   "luk": "Zorobabel"
+  },
+  {
+   "id": "mat-abiud",
+   "name": {
+    "en": "Abiud",
+    "ru": "Авиуд"
+   },
+   "row": 57.0,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "zerubbabel"
+   ],
+   "refs": [
+    "MAT 1:13",
+    "1CH 3:19-20"
+   ],
+   "note": {
+    "en": "Not among the children of Zerubbabel named in 1 Chronicles 3:19–20. Nothing more is known of the nine names from here to Jacob.",
+    "ru": "Его нет среди детей Зоровавеля, названных в 1 Пар. 3:19–20. О девяти именах отсюда до Иакова больше ничего не известно."
+   },
+   "matN": 31
+  },
+  {
+   "id": "mat-eliakim",
+   "name": {
+    "en": "Eliakim",
+    "ru": "Елиаким"
+   },
+   "row": 59.125,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "mat-abiud"
+   ],
+   "refs": [
+    "MAT 1:13-15"
+   ],
+   "matN": 32
+  },
+  {
+   "id": "mat-azor",
+   "name": {
+    "en": "Azor",
+    "ru": "Азор"
+   },
+   "row": 61.25,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "mat-eliakim"
+   ],
+   "refs": [
+    "MAT 1:13-15"
+   ],
+   "matN": 33
+  },
+  {
+   "id": "mat-zadok",
+   "name": {
+    "en": "Zadok",
+    "ru": "Садок"
+   },
+   "row": 63.375,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "mat-azor"
+   ],
+   "refs": [
+    "MAT 1:13-15"
+   ],
+   "matN": 34,
+   "mat": "Sadoc"
+  },
+  {
+   "id": "mat-achim",
+   "name": {
+    "en": "Achim",
+    "ru": "Ахим"
+   },
+   "row": 65.5,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "mat-zadok"
+   ],
+   "refs": [
+    "MAT 1:13-15"
+   ],
+   "matN": 35
+  },
+  {
+   "id": "mat-eliud",
+   "name": {
+    "en": "Eliud",
+    "ru": "Елиуд"
+   },
+   "row": 67.625,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "mat-achim"
+   ],
+   "refs": [
+    "MAT 1:13-15"
+   ],
+   "matN": 36
+  },
+  {
+   "id": "mat-eleazar",
+   "name": {
+    "en": "Eleazar",
+    "ru": "Елеазар"
+   },
+   "row": 69.75,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "mat-eliud"
+   ],
+   "refs": [
+    "MAT 1:13-15"
+   ],
+   "matN": 37
+  },
+  {
+   "id": "mat-matthan",
+   "name": {
+    "en": "Matthan",
+    "ru": "Матфан"
+   },
+   "row": 71.875,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "mat-eleazar"
+   ],
+   "refs": [
+    "MAT 1:13-15"
+   ],
+   "matN": 38
+  },
+  {
+   "id": "mat-jacob",
+   "name": {
+    "en": "Jacob",
+    "ru": "Иаков"
+   },
+   "row": 74.0,
+   "col": "m",
+   "line": "m",
+   "from": [
+    "mat-matthan"
+   ],
+   "refs": [
+    "MAT 1:15-16"
+   ],
+   "note": {
+    "en": "“Jacob begat Joseph the husband of Mary.” Luke names Heli instead.",
+    "ru": "«Иаков родил Иосифа, мужа Марии». Лука называет Илия."
+   },
+   "matN": 39
+  },
+  {
+   "id": "luke-57",
+   "name": {
+    "en": "Rhesa",
+    "ru": "Рисай"
+   },
+   "row": 57,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "zerubbabel"
+   ],
+   "refs": [
+    "LUK 3:27",
+    "1CH 3:19-20"
+   ],
+   "note": {
+    "en": "Not among the children of Zerubbabel named in 1 Chronicles 3:19–20. Nothing more is known of the eighteen names from here to Heli.",
+    "ru": "Его нет среди детей Зоровавеля, названных в 1 Пар. 3:19–20. О восемнадцати именах отсюда до Илия больше ничего не известно."
+   }
+  },
+  {
+   "id": "luke-58",
+   "name": {
+    "en": "Joanna",
+    "ru": "Иоаннан"
+   },
+   "row": 58,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-57"
+   ],
+   "refs": [
+    "LUK 3:23-27"
+   ]
+  },
+  {
+   "id": "luke-59",
+   "name": {
+    "en": "Juda",
+    "ru": "Иуда"
+   },
+   "row": 59,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-58"
+   ],
+   "refs": [
+    "LUK 3:23-27"
+   ]
+  },
+  {
+   "id": "luke-60",
+   "name": {
+    "en": "Joseph",
+    "ru": "Иосиф"
+   },
+   "row": 60,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-59"
+   ],
+   "refs": [
+    "LUK 3:23-27"
+   ]
+  },
+  {
+   "id": "luke-61",
+   "name": {
+    "en": "Semei",
+    "ru": "Семей"
+   },
+   "row": 61,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-60"
+   ],
+   "refs": [
+    "LUK 3:23-27"
+   ]
+  },
+  {
+   "id": "luke-62",
+   "name": {
+    "en": "Mattathias",
+    "ru": "Маттафия"
+   },
+   "row": 62,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-61"
+   ],
+   "refs": [
+    "LUK 3:23-27"
+   ]
+  },
+  {
+   "id": "luke-63",
+   "name": {
+    "en": "Maath",
+    "ru": "Мааф"
+   },
+   "row": 63,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-62"
+   ],
+   "refs": [
+    "LUK 3:23-27"
+   ]
+  },
+  {
+   "id": "luke-64",
+   "name": {
+    "en": "Nagge",
+    "ru": "Наггей"
+   },
+   "row": 64,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-63"
+   ],
+   "refs": [
+    "LUK 3:23-27"
+   ]
+  },
+  {
+   "id": "luke-65",
+   "name": {
+    "en": "Esli",
+    "ru": "Еслим"
+   },
+   "row": 65,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-64"
+   ],
+   "refs": [
+    "LUK 3:23-27"
+   ]
+  },
+  {
+   "id": "luke-66",
+   "name": {
+    "en": "Naum",
+    "ru": "Наум"
+   },
+   "row": 66,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-65"
+   ],
+   "refs": [
+    "LUK 3:23-27"
+   ]
+  },
+  {
+   "id": "luke-67",
+   "name": {
+    "en": "Amos",
+    "ru": "Амос"
+   },
+   "row": 67,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-66"
+   ],
+   "refs": [
+    "LUK 3:23-27"
+   ]
+  },
+  {
+   "id": "luke-68",
+   "name": {
+    "en": "Mattathias",
+    "ru": "Маттафия"
+   },
+   "row": 68,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-67"
+   ],
+   "refs": [
+    "LUK 3:23-27"
+   ]
+  },
+  {
+   "id": "luke-69",
+   "name": {
+    "en": "Joseph",
+    "ru": "Иосиф"
+   },
+   "row": 69,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-68"
+   ],
+   "refs": [
+    "LUK 3:23-27"
+   ]
+  },
+  {
+   "id": "luke-70",
+   "name": {
+    "en": "Janna",
+    "ru": "Ианнай"
+   },
+   "row": 70,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-69"
+   ],
+   "refs": [
+    "LUK 3:23-27"
+   ]
+  },
+  {
+   "id": "luke-71",
+   "name": {
+    "en": "Melchi",
+    "ru": "Мелхий"
+   },
+   "row": 71,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-70"
+   ],
+   "refs": [
+    "LUK 3:23-27"
+   ]
+  },
+  {
+   "id": "luke-72",
+   "name": {
+    "en": "Levi",
+    "ru": "Левий"
+   },
+   "row": 72,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-71"
+   ],
+   "refs": [
+    "LUK 3:23-27"
+   ]
+  },
+  {
+   "id": "luke-73",
+   "name": {
+    "en": "Matthat",
+    "ru": "Матфат"
+   },
+   "row": 73,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-72"
+   ],
+   "refs": [
+    "LUK 3:23-27"
+   ]
+  },
+  {
+   "id": "luke-74",
+   "name": {
+    "en": "Heli",
+    "ru": "Илий"
+   },
+   "row": 74,
+   "col": "k",
+   "line": "k",
+   "from": [
+    "luke-73"
+   ],
+   "refs": [
+    "LUK 3:23"
+   ],
+   "note": {
+    "en": "“Joseph, which was the son of Heli.” Some take Heli to be Mary’s father and Joseph his son-in-law; others, Joseph’s father by law through a brother’s marriage. See “Why two lists?”",
+    "ru": "«Иосифов, Илиев». Одни считают Илия отцом Марии, а Иосифа — его зятем; другие — отцом Иосифа по закону о браке брата. См. раздел «Почему два родословия?»."
+   }
+  },
+  {
+   "id": "joseph",
+   "name": {
+    "en": "Joseph",
+    "ru": "Иосиф"
+   },
+   "row": 75,
+   "col": "t",
+   "line": "b",
+   "from": [
+    "mat-jacob",
+    "luke-74"
+   ],
+   "refs": [
+    "MAT 1:16",
+    "MAT 1:20",
+    "LUK 2:4",
+    "LUK 3:23",
+    "MAT 13:55"
+   ],
+   "note": {
+    "en": "The carpenter of Nazareth, “of the house and lineage of David”. The angel called him “thou son of David”. Through him Jesus was heir to David’s throne, though not his son by birth.",
+    "ru": "Плотник из Назарета, «из дома и рода Давидова». Ангел назвал его «сын Давидов». Через него Иисус был наследником престола Давида, хотя и не был его сыном по рождению."
+   },
+   "plate": "joseph-mary",
+   "matN": 40
+  },
+  {
+   "id": "mary",
+   "name": {
+    "en": "Mary",
+    "ru": "Мария"
+   },
+   "row": 75,
+   "col": "r",
+   "line": "",
+   "refs": [
+    "LUK 1:26-35",
+    "MAT 1:16",
+    "MAT 1:18"
+   ],
+   "note": {
+    "en": "The virgin of Nazareth. Matthew’s wording changes here: not “Joseph begat”, but “Mary, of whom was born Jesus”.",
+    "ru": "Дева из Назарета. Здесь Матфей меняет слова: не «Иосиф родил», а «Марии, от Которой родился Иисус»."
+   },
+   "kind": "spouse",
+   "spouseOf": "joseph",
+   "plate": "joseph-mary",
+   "woman": true
+  },
+  {
+   "id": "jesus",
+   "name": {
+    "en": "Jesus Christ",
+    "ru": "Иисус Христос"
+   },
+   "row": 76,
+   "col": "t",
+   "line": "b",
+   "from": [
+    "mary"
+   ],
+   "refs": [
+    "MAT 1:1",
+    "MAT 1:16",
+    "LUK 3:23",
+    "LUK 1:32-35",
+    "ROM 1:3-4"
+   ],
+   "note": {
+    "en": "“The son of David, the son of Abraham”; “being (as was supposed) the son of Joseph”; and, at the far end of Luke’s list, the Son of God.",
+    "ru": "«Иисуса Христа, Сына Давидова, Сына Авраамова»; «как думали, Сын Иосифов»; а в конце родословия у Луки — Сын Божий."
+   },
+   "legal": [
+    "joseph"
+   ],
+   "plate": "jesus",
+   "kind": "christ",
+   "matN": 41
+  }
+ ],
+ "plates": [
+  {
+   "id": "adam-eve",
+   "title": {
+    "en": "Adam and Eve: the first promise",
+    "ru": "Адам и Ева: первое обетование"
+   },
+   "short": {
+    "en": "Adam and Eve",
+    "ru": "Адам и Ева"
+   },
+   "chapter": {
+    "en": "Genesis 3",
+    "ru": "Бытие 3"
+   },
+   "verse": "GEN 3:15",
+   "level": "detail",
+   "summary": {
+    "en": "The line begins where the need began. On the day of the fall God promised a Deliverer who would be born of a woman.",
+    "ru": "Родословие начинается там, где возникла нужда в Спасителе. В день грехопадения Бог обещал Избавителя, рождённого женщиной."
+   },
+   "where": {
+    "en": "Eden, “eastward” (<a data-ref=\"GEN 2:8\">Gen 2:8</a>); its place is not known.",
+    "ru": "Едем, «на востоке» (<a data-ref=\"GEN 2:8\">Быт. 2:8</a>); где он был, неизвестно."
+   },
+   "picture": {
+    "en": "Adam and Eve outside the garden at dusk, an altar of field stones before them, the guarded gate of Eden behind.",
+    "ru": "Адам и Ева вне сада в сумерках; перед ними жертвенник из полевых камней, позади — охраняемые врата Едема."
+   },
+   "prompt": "Adam and Eve, clothed in simple garments of animal skin, kneeling beside a small altar of rough field stones at dusk, just outside a lush walled garden; behind them the garden gate glows with a flaming light; a newborn child lies wrapped in Eve’s arms; a crushed serpent trail in the dust at the foreground edge; hopeful, solemn mood.",
+   "image": {
+    "src": "img/lineage/adam-eve.webp",
+    "thumb": "img/lineage/adam-eve-thumb.webp",
+    "width": 1600,
+    "height": 995
+   },
+   "parts": [
+    {
+     "title": {
+      "en": "Adam, “the son of God”",
+      "ru": "Адам, «Божий»"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LUK 3:38\">Luke 3:38</a> · <a data-ref=\"GEN 5:1-2\">Gen 5:1–2</a>",
+      "ru": "<a data-ref=\"LUK 3:38\">Лк. 3:38</a> · <a data-ref=\"GEN 5:1-2\">Быт. 5:1–2</a>"
+     },
+     "text": {
+      "en": "Luke’s list runs back past Abraham to Adam, and from Adam to God who made him.",
+      "ru": "Родословие у Луки идёт дальше Авраама — к Адаму, а от Адама к сотворившему его Богу."
+     },
+     "at": [
+      335,
+      215
+     ]
+    },
+    {
+     "title": {
+      "en": "Eve, mother of all living",
+      "ru": "Ева, мать всех живущих"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 3:20\">Gen 3:20</a> · <a data-ref=\"GEN 4:1\">Gen 4:1</a>",
+      "ru": "<a data-ref=\"GEN 3:20\">Быт. 3:20</a> · <a data-ref=\"GEN 4:1\">Быт. 4:1</a>"
+     },
+     "text": {
+      "en": "At Cain’s birth she said, “I have gotten a man from the LORD.”",
+      "ru": "При рождении Каина она сказала: «Приобрела я человека от Господа»."
+     },
+     "at": [
+      480,
+      180
+     ]
+    },
+    {
+     "title": {
+      "en": "The altar and the promise",
+      "ru": "Жертвенник и обетование"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 3:15\">Gen 3:15</a> · <a data-ref=\"GEN 3:21\">Gen 3:21</a> · <a data-ref=\"GEN 4:4\">Gen 4:4</a>",
+      "ru": "<a data-ref=\"GEN 3:15\">Быт. 3:15</a> · <a data-ref=\"GEN 3:21\">Быт. 3:21</a> · <a data-ref=\"GEN 4:4\">Быт. 4:4</a>"
+     },
+     "text": {
+      "en": "The Seed of the woman would bruise the serpent’s head. Every later name on the tree waits for this one birth.",
+      "ru": "Семя жены поразит змея в голову. Каждое следующее имя в родословии ждёт этого одного рождения."
+     },
+     "at": [
+      380,
+      280
+     ]
+    },
+    {
+     "title": {
+      "en": "The child: “another seed”",
+      "ru": "Дитя: «другое семя»"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 4:25\">Gen 4:25</a>",
+      "ru": "<a data-ref=\"GEN 4:25\">Быт. 4:25</a>"
+     },
+     "text": {
+      "en": "Seth, given in place of Abel; the line of the promise goes on through him.",
+      "ru": "Сиф, данный вместо Авеля; линия обетования продолжается через него."
+     },
+     "at": [
+      447,
+      212
+     ]
+    }
+   ],
+   "columns": [
+    [
+     {
+      "en": "God made man in His own image, male and female (<a data-ref=\"GEN 1:27\">Gen 1:27</a>). When they sinned, He spoke the promise in their hearing while He judged the serpent: “I will put enmity between thee and the woman, and between thy seed and her seed” (<a data-ref=\"GEN 3:15\">Gen 3:15</a>). Adam lived 930 years and “begat sons and daughters” (<a data-ref=\"GEN 5:4-5\">Gen 5:4–5</a>).",
+      "ru": "Бог сотворил человека по образу Своему, мужчину и женщину (<a data-ref=\"GEN 1:27\">Быт. 1:27</a>). Когда они согрешили, Он произнёс обетование при них, осуждая змея: «И вражду положу между тобою и между женою, и между семенем твоим и между семенем её» (<a data-ref=\"GEN 3:15\">Быт. 3:15</a>). Адам жил 930 лет «и родил он сынов и дочерей» (<a data-ref=\"GEN 5:4-5\">Быт. 5:4–5</a>)."
+     }
+    ],
+    [
+     {
+      "en": "Matthew starts with Abraham; Luke alone goes back to Adam (<a data-ref=\"LUK 3:38\">Luke 3:38</a>). Paul builds on it: “As in Adam all die, even so in Christ shall all be made alive” (<a data-ref=\"1CO 15:22\">1 Cor 15:22</a>); Christ is “the last Adam” (<a data-ref=\"1CO 15:45\">1 Cor 15:45</a>), born “of a woman” (<a data-ref=\"GAL 4:4\">Gal 4:4</a>).",
+      "ru": "Матфей начинает с Авраама; только Лука восходит к Адаму (<a data-ref=\"LUK 3:38\">Лк. 3:38</a>). На этом строит Павел: «Как в Адаме все умирают, так во Христе все оживут» (<a data-ref=\"1CO 15:22\">1 Кор. 15:22</a>); Христос — «последний Адам» (<a data-ref=\"1CO 15:45\">1 Кор. 15:45</a>), Он «родился от жены» (<a data-ref=\"GAL 4:4\">Гал. 4:4</a>)."
+     }
+    ]
+   ],
+   "white": [
+    {
+     "en": "She quotes Luke’s last line against the idea that man rose from lower forms: the genealogy of our race traces its origin “to the great Creator”, and Adam was “the son of God” <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"2\">PP ch. 2</a>. The promise in Eden she calls the first gospel sermon <span class=\"cite-ref\">DA 663</span>. Christ took our nature after four thousand years of sin and “accepted the results of the working of the great law of heredity” <span class=\"cite-ref\">DA 49</span>.",
+     "ru": "Она приводит последнюю строку Луки против мысли, будто человек произошёл от низших форм: родословие нашего рода восходит к великому Творцу, и Адам был сыном Божьим <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"2\">PP, гл. 2</a>. Обетование в Едеме она называет первой евангельской проповедью <span class=\"cite-ref\">DA 663</span>. Христос принял нашу природу после четырёх тысяч лет греха и принял на Себя действие великого закона наследственности <span class=\"cite-ref\">DA 49</span>."
+    }
+   ],
+   "people": [
+    "adam",
+    "eve",
+    "seth"
+   ]
+  },
+  {
+   "id": "seth-enoch",
+   "title": {
+    "en": "Seth and Enoch: the line that called on the LORD",
+    "ru": "Сиф и Енох: род, призывавший Господа"
+   },
+   "short": {
+    "en": "Seth and Enoch",
+    "ru": "Сиф и Енох"
+   },
+   "chapter": {
+    "en": "Genesis 4–5",
+    "ru": "Бытие 4–5"
+   },
+   "verse": "GEN 5:24",
+   "level": "detail",
+   "summary": {
+    "en": "Ten generations from Adam to Noah. Genesis gives each man’s age; of one it says more: he walked with God.",
+    "ru": "Десять поколений от Адама до Ноя. Бытие называет возраст каждого; об одном сказано больше: он ходил с Богом."
+   },
+   "where": {
+    "en": "Not stated. The line of Seth lived apart from the city Cain built (<a data-ref=\"GEN 4:16-17\">Gen 4:16–17</a>).",
+    "ru": "Не указано. Род Сифа жил отдельно от города, построенного Каином (<a data-ref=\"GEN 4:16-17\">Быт. 4:16–17</a>)."
+   },
+   "picture": {
+    "en": "Enoch walking on a hill path at sunrise, looking up; below, a family of the line of Seth at worship by their tents.",
+    "ru": "Енох идёт по горной тропе на восходе, глядя вверх; внизу семья из рода Сифа молится у шатров."
+   },
+   "prompt": "An aged man with a white beard and simple woollen robe walking alone up a hillside path at sunrise, face lifted toward a bright break in the clouds; in the valley below, a small family kneels in worship beside goat-hair tents and a stone altar with rising smoke; an elderly patriarch with a staff stands among them; peaceful golden light.",
+   "image": {
+    "src": "img/lineage/seth-enoch.webp",
+    "thumb": "img/lineage/seth-enoch-thumb.webp",
+    "width": 1600,
+    "height": 995
+   },
+   "parts": [
+    {
+     "title": {
+      "en": "Seth, “appointed”",
+      "ru": "Сиф, «положенный»"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 4:25\">Gen 4:25</a> · <a data-ref=\"GEN 5:3\">Gen 5:3</a>",
+      "ru": "<a data-ref=\"GEN 4:25\">Быт. 4:25</a> · <a data-ref=\"GEN 5:3\">Быт. 5:3</a>"
+     },
+     "text": {
+      "en": "Born in Adam’s likeness when Adam was 130.",
+      "ru": "Родился по подобию Адама, когда Адаму было 130 лет."
+     },
+     "at": [
+      525,
+      262
+     ]
+    },
+    {
+     "title": {
+      "en": "Worship by the tents",
+      "ru": "Молитва у шатров"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 4:26\">Gen 4:26</a>",
+      "ru": "<a data-ref=\"GEN 4:26\">Быт. 4:26</a>"
+     },
+     "text": {
+      "en": "“Then began men to call upon the name of the LORD.”",
+      "ru": "«Тогда начали призывать имя Господа»."
+     },
+     "at": [
+      372,
+      252
+     ]
+    },
+    {
+     "title": {
+      "en": "Enoch walked with God",
+      "ru": "Енох ходил пред Богом"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 5:22-24\">Gen 5:22–24</a> · <a data-ref=\"HEB 11:5\">Heb 11:5</a> · <a data-ref=\"JUD 1:14\">Jude 1:14</a>",
+      "ru": "<a data-ref=\"GEN 5:22-24\">Быт. 5:22–24</a> · <a data-ref=\"HEB 11:5\">Евр. 11:5</a> · <a data-ref=\"JUD 1:14\">Иуд. 1:14</a>"
+     },
+     "text": {
+      "en": "The seventh from Adam. He was taken to heaven without dying, after 365 years.",
+      "ru": "Седьмой от Адама. Был взят на небо, не увидев смерти, прожив 365 лет."
+     },
+     "at": [
+      200,
+      215
+     ]
+    },
+    {
+     "title": {
+      "en": "Methuselah",
+      "ru": "Мафусал"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 5:25-27\">Gen 5:25–27</a>",
+      "ru": "<a data-ref=\"GEN 5:25-27\">Быт. 5:25–27</a>"
+     },
+     "text": {
+      "en": "Enoch’s son lived 969 years, the longest life in the record.",
+      "ru": "Сын Еноха прожил 969 лет — дольше всех в этом списке."
+     },
+     "at": [
+      438,
+      312
+     ]
+    }
+   ],
+   "columns": [
+    [
+     {
+      "en": "Genesis 5 is the first genealogy of the Bible: “This is the book of the generations of Adam” (<a data-ref=\"GEN 5:1\">Gen 5:1</a>). Each entry has the same form: so many years, then a son, then more years, “and he died”. Enoch breaks the form.",
+      "ru": "Бытие 5 — первое родословие Библии: «Вот родословие Адама» (<a data-ref=\"GEN 5:1\">Быт. 5:1</a>). Каждая запись построена одинаково: столько-то лет, затем сын, ещё столько-то лет, «и он умер». Запись о Енохе нарушает этот порядок."
+     }
+    ],
+    [
+     {
+      "en": "All ten names stand in Luke’s list (<a data-ref=\"LUK 3:36-38\">Luke 3:36–38</a>) and in <a data-ref=\"1CH 1:1-4\">1 Chr 1:1–4</a>. Matthew does not go back this far.",
+      "ru": "Все десять имён стоят у Луки (<a data-ref=\"LUK 3:36-38\">Лк. 3:36–38</a>) и в <a data-ref=\"1CH 1:1-4\">1 Пар. 1:1–4</a>. Матфей не восходит так далеко."
+     }
+    ]
+   ],
+   "white": [
+    {
+     "en": "Seth is “the inheritor of the divine promise, the heir of the spiritual birthright”. Enoch is “one of the holy line, the preservers of the true faith, the progenitors of the promised seed”; from Adam’s own lips he learned the story of the fall and of the promise <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"6\">PP ch. 6</a>.",
+     "ru": "Сиф — наследник Божественного обетования и духовного первородства. Енох — один из святого рода, хранителей истинной веры, прародителей обещанного Семени; из уст самого Адама он узнал историю грехопадения и обетования <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"6\">PP, гл. 6</a>."
+    }
+   ],
+   "people": [
+    "seth",
+    "enosh",
+    "enoch",
+    "methuselah"
+   ]
+  },
+  {
+   "id": "noah",
+   "title": {
+    "en": "Noah and Shem: through the flood",
+    "ru": "Ной и Сим: через потоп"
+   },
+   "short": {
+    "en": "Noah and Shem",
+    "ru": "Ной и Сим"
+   },
+   "chapter": {
+    "en": "Genesis 6–9",
+    "ru": "Бытие 6–9"
+   },
+   "verse": "GEN 9:26",
+   "level": "detail",
+   "summary": {
+    "en": "The whole human family narrows to eight people in an ark. The promised line passes through one of Noah’s three sons.",
+    "ru": "Вся человеческая семья сужается до восьми человек в ковчеге. Обещанная линия проходит через одного из трёх сыновей Ноя."
+   },
+   "where": {
+    "en": "“The mountains of Ararat” (<a data-ref=\"GEN 8:4\">Gen 8:4</a>).",
+    "ru": "«Горы Араратские» (<a data-ref=\"GEN 8:4\">Быт. 8:4</a>)."
+   },
+   "picture": {
+    "en": "Noah’s family at an altar on a mountainside, the ark behind them and a rainbow over the valley.",
+    "ru": "Семья Ноя у жертвенника на склоне горы; позади ковчег, над долиной радуга."
+   },
+   "prompt": "An old bearded man raising his hands in thanks beside a stone altar with smoke rising, on a rocky mountainside after rain; behind him a huge weathered wooden ark resting on the slope; a full rainbow arches across a wet green valley; three adult sons and their wives stand nearby, animals descending in the distance; clear washed light.",
+   "image": {
+    "src": "img/lineage/noah.webp",
+    "thumb": "img/lineage/noah-thumb.webp",
+    "width": 1600,
+    "height": 995
+   },
+   "parts": [
+    {
+     "title": {
+      "en": "Noah",
+      "ru": "Ной"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 6:8-9\">Gen 6:8–9</a> · <a data-ref=\"GEN 7:1\">Gen 7:1</a> · <a data-ref=\"HEB 11:7\">Heb 11:7</a>",
+      "ru": "<a data-ref=\"GEN 6:8-9\">Быт. 6:8–9</a> · <a data-ref=\"GEN 7:1\">Быт. 7:1</a> · <a data-ref=\"HEB 11:7\">Евр. 11:7</a>"
+     },
+     "text": {
+      "en": "“A just man and perfect in his generations, and Noah walked with God.”",
+      "ru": "«Человек праведный и непорочный в роде своём; Ной ходил пред Богом»."
+     },
+     "at": [
+      398,
+      215
+     ]
+    },
+    {
+     "title": {
+      "en": "The ark",
+      "ru": "Ковчег"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 6:14-18\">Gen 6:14–18</a> · <a data-ref=\"GEN 7:13\">Gen 7:13</a>",
+      "ru": "<a data-ref=\"GEN 6:14-18\">Быт. 6:14–18</a> · <a data-ref=\"GEN 7:13\">Быт. 7:13</a>"
+     },
+     "text": {
+      "en": "Eight people entered: Noah, his wife, three sons and their wives.",
+      "ru": "Вошли восемь человек: Ной, его жена, три сына и их жёны."
+     },
+     "at": [
+      440,
+      115
+     ]
+    },
+    {
+     "title": {
+      "en": "The altar and the bow",
+      "ru": "Жертвенник и радуга"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 8:20\">Gen 8:20</a> · <a data-ref=\"GEN 9:12-13\">Gen 9:12–13</a>",
+      "ru": "<a data-ref=\"GEN 8:20\">Быт. 8:20</a> · <a data-ref=\"GEN 9:12-13\">Быт. 9:12–13</a>"
+     },
+     "text": {
+      "en": "The covenant with every living creature.",
+      "ru": "Завет со всякой душою живою."
+     },
+     "at": [
+      335,
+      282
+     ]
+    },
+    {
+     "title": {
+      "en": "Shem",
+      "ru": "Сим"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 9:26\">Gen 9:26</a> · <a data-ref=\"GEN 11:10\">Gen 11:10</a>",
+      "ru": "<a data-ref=\"GEN 9:26\">Быт. 9:26</a> · <a data-ref=\"GEN 11:10\">Быт. 11:10</a>"
+     },
+     "text": {
+      "en": "“Blessed be the LORD God of Shem.”",
+      "ru": "«Благословен Господь Бог Симов»."
+     },
+     "at": [
+      470,
+      225
+     ]
+    }
+   ],
+   "columns": [
+    [
+     {
+      "en": "At Noah’s birth his father hoped, “This same shall comfort us” (<a data-ref=\"GEN 5:29\">Gen 5:29</a>). After the flood Noah’s words over his sons set Shem apart (<a data-ref=\"GEN 9:25-27\">Gen 9:25–27</a>); Genesis 11 then follows Shem’s line alone, ten generations to Abram (<a data-ref=\"GEN 11:10-26\">Gen 11:10–26</a>).",
+      "ru": "При рождении Ноя его отец надеялся: «Он утешит нас» (<a data-ref=\"GEN 5:29\">Быт. 5:29</a>). После потопа слова Ноя о сыновьях выделили Сима (<a data-ref=\"GEN 9:25-27\">Быт. 9:25–27</a>); затем Бытие 11 прослеживает только род Сима, десять поколений до Аврама (<a data-ref=\"GEN 11:10-26\">Быт. 11:10–26</a>)."
+     }
+    ],
+    [
+     {
+      "en": "Luke names Noah and Shem (<a data-ref=\"LUK 3:36\">Luke 3:36</a>). Between Arphaxad and Shelah Luke has a Cainan whom the Hebrew text of <a data-ref=\"GEN 11:12\">Gen 11:12</a> does not have; the ancient Greek translation of Genesis has him, and Luke’s list agrees with it.",
+      "ru": "Лука называет Ноя и Сима (<a data-ref=\"LUK 3:36\">Лк. 3:36</a>). Между Арфаксадом и Салой у Луки стоит Каинан, которого нет в еврейском тексте <a data-ref=\"GEN 11:12\">Быт. 11:12</a>; он есть в древнем греческом переводе Бытия, и список Луки с ним совпадает."
+     }
+    ]
+   ],
+   "white": [
+    {
+     "en": "“The line of Shem was to be that of the chosen people, of God’s covenant, of the promised Redeemer. Jehovah was the God of Shem. From him would descend Abraham, and the people of Israel, through whom Christ was to come” <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"10\">PP ch. 10</a>. The flood itself: <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"7\">PP ch. 7</a>.",
+     "ru": "Род Сима должен был стать родом избранного народа, Божьего завета и обещанного Искупителя. Иегова был Богом Сима; от него должны были произойти Авраам и народ Израильский, через который придёт Христос <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"10\">PP, гл. 10</a>. О самом потопе: <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"7\">PP, гл. 7</a>."
+    }
+   ],
+   "people": [
+    "lamech",
+    "noah",
+    "shem",
+    "ham-japheth",
+    "cainan"
+   ]
+  },
+  {
+   "id": "abraham",
+   "title": {
+    "en": "Abraham: the promise to all families",
+    "ru": "Авраам: обетование всем племенам"
+   },
+   "short": {
+    "en": "Abraham",
+    "ru": "Авраам"
+   },
+   "chapter": {
+    "en": "Genesis 12–17",
+    "ru": "Бытие 12–17"
+   },
+   "verse": "GEN 12:3",
+   "level": "detail",
+   "summary": {
+    "en": "Matthew’s list opens here. God called one man out of Ur and promised that through his seed every nation would be blessed.",
+    "ru": "Здесь открывается родословие у Матфея. Бог вызвал одного человека из Ура и обещал, что через его семя благословятся все народы."
+   },
+   "where": {
+    "en": "Ur of the Chaldees, Haran, Shechem, Bethel, Hebron (<a data-ref=\"GEN 11:31\">Gen 11:31</a> · <a data-ref=\"GEN 12:5-8\">Gen 12:5–8</a> · <a data-ref=\"GEN 13:18\">Gen 13:18</a>).",
+    "ru": "Ур Халдейский, Харран, Сихем, Вефиль, Хеврон (<a data-ref=\"GEN 11:31\">Быт. 11:31</a> · <a data-ref=\"GEN 12:5-8\">Быт. 12:5–8</a> · <a data-ref=\"GEN 13:18\">Быт. 13:18</a>)."
+   },
+   "picture": {
+    "en": "Abraham outside his tent at night under a sky full of stars, Sarah at the tent door.",
+    "ru": "Авраам ночью у шатра под небом, полным звёзд; Сарра у входа в шатёр."
+   },
+   "prompt": "An elderly bearded nomad in a striped woollen cloak standing outside a large goat-hair tent at night, gazing up at a vast sky crowded with stars and the Milky Way; an elderly woman watches from the lamp-lit tent doorway; oak trees, a few sheep and a desert horizon; quiet awe.",
+   "image": {
+    "src": "img/lineage/abraham.webp",
+    "thumb": "img/lineage/abraham-thumb.webp",
+    "width": 1600,
+    "height": 995
+   },
+   "parts": [
+    {
+     "title": {
+      "en": "The call",
+      "ru": "Призвание"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 12:1-4\">Gen 12:1–4</a> · <a data-ref=\"ACT 7:2-4\">Acts 7:2–4</a> · <a data-ref=\"HEB 11:8\">Heb 11:8</a>",
+      "ru": "<a data-ref=\"GEN 12:1-4\">Быт. 12:1–4</a> · <a data-ref=\"ACT 7:2-4\">Деян. 7:2–4</a> · <a data-ref=\"HEB 11:8\">Евр. 11:8</a>"
+     },
+     "text": {
+      "en": "“Get thee out of thy country.” He went out at seventy-five, “not knowing whither he went”.",
+      "ru": "«Пойди из земли твоей». Он вышел в семьдесят пять лет, «не зная, куда идёт»."
+     },
+     "at": [
+      255,
+      235
+     ]
+    },
+    {
+     "title": {
+      "en": "The stars",
+      "ru": "Звёзды"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 15:5-6\">Gen 15:5–6</a> · <a data-ref=\"ROM 4:3\">Rom 4:3</a>",
+      "ru": "<a data-ref=\"GEN 15:5-6\">Быт. 15:5–6</a> · <a data-ref=\"ROM 4:3\">Рим. 4:3</a>"
+     },
+     "text": {
+      "en": "“So shall thy seed be.” He believed, and it was counted to him for righteousness.",
+      "ru": "«Столько будет у тебя потомков». Он поверил, и это вменилось ему в праведность."
+     },
+     "at": [
+      255,
+      75
+     ]
+    },
+    {
+     "title": {
+      "en": "Sarah",
+      "ru": "Сарра"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 17:15-19\">Gen 17:15–19</a> · <a data-ref=\"GEN 21:1-3\">Gen 21:1–3</a>",
+      "ru": "<a data-ref=\"GEN 17:15-19\">Быт. 17:15–19</a> · <a data-ref=\"GEN 21:1-3\">Быт. 21:1–3</a>"
+     },
+     "text": {
+      "en": "The promised son was to be hers, not another’s.",
+      "ru": "Обещанный сын должен был родиться именно от неё."
+     },
+     "at": [
+      515,
+      250
+     ]
+    },
+    {
+     "title": {
+      "en": "The seed",
+      "ru": "Семя"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 22:18\">Gen 22:18</a> · <a data-ref=\"GAL 3:16\">Gal 3:16</a>",
+      "ru": "<a data-ref=\"GEN 22:18\">Быт. 22:18</a> · <a data-ref=\"GAL 3:16\">Гал. 3:16</a>"
+     },
+     "text": {
+      "en": "“In thy seed shall all the nations of the earth be blessed.” Paul: the seed is Christ.",
+      "ru": "«Благословятся в семени твоём все народы земли». Павел: это семя — Христос."
+     },
+     "at": [
+      425,
+      258
+     ]
+    }
+   ],
+   "columns": [
+    [
+     {
+      "en": "Abram was the son of Terah, tenth from Shem (<a data-ref=\"GEN 11:26\">Gen 11:26</a>). God changed his name to Abraham, “a father of many nations” (<a data-ref=\"GEN 17:5\">Gen 17:5</a>), and bound Himself by covenant to him and to his seed (<a data-ref=\"GEN 17:7\">Gen 17:7</a>). He died at 175 (<a data-ref=\"GEN 25:7-8\">Gen 25:7–8</a>).",
+      "ru": "Аврам был сыном Фарры, десятым от Сима (<a data-ref=\"GEN 11:26\">Быт. 11:26</a>). Бог дал ему имя Авраам: «Я сделаю тебя отцом множества народов» (<a data-ref=\"GEN 17:5\">Быт. 17:5</a>), и связал Себя заветом с ним и с его потомками (<a data-ref=\"GEN 17:7\">Быт. 17:7</a>). Он умер в 175 лет (<a data-ref=\"GEN 25:7-8\">Быт. 25:7–8</a>)."
+     }
+    ],
+    [
+     {
+      "en": "Matthew’s first line calls Jesus “the son of David, the son of Abraham” (<a data-ref=\"MAT 1:1\">Matt 1:1</a>) and counts fourteen generations from Abraham to David (<a data-ref=\"MAT 1:17\">Matt 1:17</a>). From Abraham to David the two lists give the same names (<a data-ref=\"MAT 1:2-6\">Matt 1:2–6</a> · <a data-ref=\"LUK 3:31-34\">Luke 3:31–34</a>).",
+      "ru": "Первая строка Матфея: «Родословие Иисуса Христа, Сына Давидова, Сына Авраамова» (<a data-ref=\"MAT 1:1\">Мф. 1:1</a>). Он насчитывает четырнадцать родов от Авраама до Давида (<a data-ref=\"MAT 1:17\">Мф. 1:17</a>). От Авраама до Давида оба родословия называют одни и те же имена (<a data-ref=\"MAT 1:2-6\">Мф. 1:2–6</a> · <a data-ref=\"LUK 3:31-34\">Лк. 3:31–34</a>)."
+     }
+    ]
+   ],
+   "white": [
+    {
+     "en": "With the call came the assurance “that of his line the Redeemer of the world should come” <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"11\">PP ch. 11</a>. The covenant was renewed to Abraham in the words of <a data-ref=\"GEN 22:18\">Gen 22:18</a>: “This promise pointed to Christ. So Abraham understood it” <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"32\">PP ch. 32</a>. See also <span class=\"cite-ref\">DA 27</span> and <span class=\"cite-ref\">PK 683</span>.",
+     "ru": "Вместе с призванием было дано заверение, что из его рода придёт Искупитель мира <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"11\">PP, гл. 11</a>. Завет был возобновлён Аврааму словами <a data-ref=\"GEN 22:18\">Быт. 22:18</a>: это обетование указывало на Христа, и так Авраам его понимал <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"32\">PP, гл. 32</a>. См. также <span class=\"cite-ref\">DA 27</span> и <span class=\"cite-ref\">PK 683</span>."
+    }
+   ],
+   "people": [
+    "terah",
+    "abraham",
+    "sarah",
+    "nahor-haran"
+   ]
+  },
+  {
+   "id": "isaac",
+   "title": {
+    "en": "Isaac: the son of promise",
+    "ru": "Исаак: сын обетования"
+   },
+   "short": {
+    "en": "Isaac",
+    "ru": "Исаак"
+   },
+   "chapter": {
+    "en": "Genesis 21–22",
+    "ru": "Бытие 21–22"
+   },
+   "verse": "GEN 22:8",
+   "level": "detail",
+   "summary": {
+    "en": "The line hangs on one child, born when his parents were past age, and then asked for on Mount Moriah.",
+    "ru": "Вся линия держится на одном ребёнке, рождённом у престарелых родителей, а затем потребованном на горе Мориа."
+   },
+   "where": {
+    "en": "Beersheba; “the land of Moriah” (<a data-ref=\"GEN 22:2\">Gen 22:2</a>), where the temple later stood (<a data-ref=\"2CH 3:1\">2 Chr 3:1</a>).",
+    "ru": "Вирсавия; «земля Мориа» (<a data-ref=\"GEN 22:2\">Быт. 22:2</a>), где позднее стоял храм (<a data-ref=\"2CH 3:1\">2 Пар. 3:1</a>)."
+   },
+   "picture": {
+    "en": "Abraham and the young Isaac climbing a rocky hill, Isaac carrying the wood; a ram caught in a thicket above.",
+    "ru": "Авраам и юный Исаак поднимаются на скалистую гору, Исаак несёт дрова; выше в чаще запутался овен."
+   },
+   "prompt": "An old bearded father and his teenage son climbing a bare rocky hill in early morning light; the youth carries a bundle of split firewood on his back, the father carries a clay fire-pot and a knife at his belt; higher up, a ram stands caught by its horns in a thorn thicket beside a flat rock; distant hills; solemn, tender mood.",
+   "image": {
+    "src": "img/lineage/isaac.webp",
+    "thumb": "img/lineage/isaac-thumb.webp",
+    "width": 1600,
+    "height": 995
+   },
+   "parts": [
+    {
+     "title": {
+      "en": "The wood laid on Isaac",
+      "ru": "Дрова, возложенные на Исаака"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 22:6\">Gen 22:6</a>",
+      "ru": "<a data-ref=\"GEN 22:6\">Быт. 22:6</a>"
+     },
+     "text": {
+      "en": "The son carried the wood up the hill himself.",
+      "ru": "Сын сам нёс дрова на гору."
+     },
+     "at": [
+      245,
+      165
+     ]
+    },
+    {
+     "title": {
+      "en": "“God will provide himself a lamb”",
+      "ru": "«Бог усмотрит Себе агнца»"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 22:7-8\">Gen 22:7–8</a>",
+      "ru": "<a data-ref=\"GEN 22:7-8\">Быт. 22:7–8</a>"
+     },
+     "text": {
+      "en": "Abraham’s answer to “Where is the lamb?”",
+      "ru": "Ответ Авраама на вопрос: «Где же агнец?»"
+     },
+     "at": [
+      165,
+      225
+     ]
+    },
+    {
+     "title": {
+      "en": "The ram in the thicket",
+      "ru": "Овен в чаще"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 22:13-14\">Gen 22:13–14</a>",
+      "ru": "<a data-ref=\"GEN 22:13-14\">Быт. 22:13–14</a>"
+     },
+     "text": {
+      "en": "Offered “in the stead of his son”. The place was named Jehovah-jireh.",
+      "ru": "Принесён «вместо сына». Место было названо Иегова-ире."
+     },
+     "at": [
+      505,
+      118
+     ]
+    },
+    {
+     "title": {
+      "en": "The promise repeated",
+      "ru": "Обетование повторено"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 22:16-18\">Gen 22:16–18</a> · <a data-ref=\"GEN 26:3-4\">Gen 26:3–4</a>",
+      "ru": "<a data-ref=\"GEN 22:16-18\">Быт. 22:16–18</a> · <a data-ref=\"GEN 26:3-4\">Быт. 26:3–4</a>"
+     },
+     "text": {
+      "en": "Sworn to Abraham on Moriah, and later spoken to Isaac himself.",
+      "ru": "Подтверждено клятвой Аврааму на Мориа, а позже сказано самому Исааку."
+     },
+     "at": [
+      545,
+      152
+     ]
+    }
+   ],
+   "columns": [
+    [
+     {
+      "en": "Isaac was born when Abraham was a hundred (<a data-ref=\"GEN 21:5\">Gen 21:5</a>). God had said, “In Isaac shall thy seed be called” (<a data-ref=\"GEN 21:12\">Gen 21:12</a>), which made the command of Genesis 22 a test of the promise itself. Isaac married Rebekah, of Abraham’s own kindred (<a data-ref=\"GEN 24:67\">Gen 24:67</a>), and lived 180 years (<a data-ref=\"GEN 35:28\">Gen 35:28</a>).",
+      "ru": "Исаак родился, когда Аврааму было сто лет (<a data-ref=\"GEN 21:5\">Быт. 21:5</a>). Бог сказал: «В Исааке наречётся тебе семя» (<a data-ref=\"GEN 21:12\">Быт. 21:12</a>), поэтому повеление Бытия 22 испытывало само обетование. Исаак женился на Ревекке, из родни Авраама (<a data-ref=\"GEN 24:67\">Быт. 24:67</a>), и жил 180 лет (<a data-ref=\"GEN 35:28\">Быт. 35:28</a>)."
+     }
+    ],
+    [
+     {
+      "en": "“Abraham begat Isaac” (<a data-ref=\"MAT 1:2\">Matt 1:2</a> · <a data-ref=\"LUK 3:34\">Luke 3:34</a>). The New Testament reads Moriah as a picture of the resurrection: Abraham reckoned “that God was able to raise him up, even from the dead” (<a data-ref=\"HEB 11:17-19\">Heb 11:17–19</a>). Believers, “as Isaac was, are the children of promise” (<a data-ref=\"GAL 4:28\">Gal 4:28</a>).",
+      "ru": "«Авраам родил Исаака» (<a data-ref=\"MAT 1:2\">Мф. 1:2</a> · <a data-ref=\"LUK 3:34\">Лк. 3:34</a>). Новый Завет видит в Мориа образ воскресения: Авраам думал, «что Бог силён и из мёртвых воскресить» (<a data-ref=\"HEB 11:17-19\">Евр. 11:17–19</a>). Верующие — «дети обетования по Исааку» (<a data-ref=\"GAL 4:28\">Гал. 4:28</a>)."
+     }
+    ]
+   ],
+   "white": [
+    {
+     "en": "“It was to impress Abraham’s mind with the reality of the gospel, as well as to test his faith, that God commanded him to slay his son”; through his own anguish he was to understand something of the Father’s sacrifice <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"13\">PP ch. 13</a>. Isaac’s marriage: <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"15\">PP ch. 15</a>.",
+     "ru": "Бог повелел ему принести сына в жертву, чтобы запечатлеть в сознании Авраама реальность Евангелия и испытать его веру; собственной мукой он должен был отчасти постичь жертву Отца <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"13\">PP, гл. 13</a>. О женитьбе Исаака: <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"15\">PP, гл. 15</a>."
+    }
+   ],
+   "people": [
+    "isaac",
+    "rebekah",
+    "ishmael"
+   ]
+  },
+  {
+   "id": "jacob",
+   "title": {
+    "en": "Jacob: the ladder at Bethel",
+    "ru": "Иаков: лестница в Вефиле"
+   },
+   "short": {
+    "en": "Jacob",
+    "ru": "Иаков"
+   },
+   "chapter": {
+    "en": "Genesis 25–35",
+    "ru": "Бытие 25–35"
+   },
+   "verse": "GEN 28:14",
+   "level": "detail",
+   "summary": {
+    "en": "The younger twin, a fugitive with a stone for a pillow, hears the promise of Abraham spoken to him.",
+    "ru": "Младший из близнецов, беглец с камнем под головой, слышит обращённое к нему обетование Авраама."
+   },
+   "where": {
+    "en": "Beersheba, Bethel, Haran, Peniel, Shechem, Hebron, and at last Egypt (<a data-ref=\"GEN 28:10-19\">Gen 28:10–19</a> · <a data-ref=\"GEN 32:30\">Gen 32:30</a> · <a data-ref=\"GEN 46:5-6\">Gen 46:5–6</a>).",
+    "ru": "Вирсавия, Вефиль, Харран, Пенуэл, Сихем, Хеврон и, наконец, Египет (<a data-ref=\"GEN 28:10-19\">Быт. 28:10–19</a> · <a data-ref=\"GEN 32:30\">Быт. 32:30</a> · <a data-ref=\"GEN 46:5-6\">Быт. 46:5–6</a>)."
+   },
+   "picture": {
+    "en": "Jacob asleep on the ground at night with his head on a stone; a stairway of light rises to heaven with angels on it.",
+    "ru": "Иаков спит ночью на земле, положив голову на камень; к небу поднимается лестница из света с ангелами."
+   },
+   "prompt": "A young traveller asleep on rocky ground at night, his head resting on a flat stone, a staff and small bundle beside him; from the ground near him a broad stairway of soft light rises into an opening in the night clouds, with shining angelic figures ascending and descending; barren hill country, deep blue night, warm light from above.",
+   "image": {
+    "src": "img/lineage/jacob.webp",
+    "thumb": "img/lineage/jacob-thumb.webp",
+    "width": 1600,
+    "height": 995
+   },
+   "parts": [
+    {
+     "title": {
+      "en": "The stone pillow",
+      "ru": "Камень в изголовье"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 28:11\">Gen 28:11</a> · <a data-ref=\"GEN 28:18-19\">Gen 28:18–19</a>",
+      "ru": "<a data-ref=\"GEN 28:11\">Быт. 28:11</a> · <a data-ref=\"GEN 28:18-19\">Быт. 28:18–19</a>"
+     },
+     "text": {
+      "en": "He set it up as a pillar and named the place Bethel, “house of God”.",
+      "ru": "Он поставил его памятником и назвал место Вефиль, «дом Божий»."
+     },
+     "at": [
+      140,
+      262
+     ]
+    },
+    {
+     "title": {
+      "en": "The ladder",
+      "ru": "Лестница"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 28:12\">Gen 28:12</a> · <a data-ref=\"JHN 1:51\">John 1:51</a>",
+      "ru": "<a data-ref=\"GEN 28:12\">Быт. 28:12</a> · <a data-ref=\"JHN 1:51\">Ин. 1:51</a>"
+     },
+     "text": {
+      "en": "Jesus applied it to Himself: angels “ascending and descending upon the Son of man”.",
+      "ru": "Иисус отнёс её к Себе: ангелы восходят и нисходят «к Сыну Человеческому»."
+     },
+     "at": [
+      382,
+      215
+     ]
+    },
+    {
+     "title": {
+      "en": "The promise",
+      "ru": "Обетование"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 28:13-14\">Gen 28:13–14</a>",
+      "ru": "<a data-ref=\"GEN 28:13-14\">Быт. 28:13–14</a>"
+     },
+     "text": {
+      "en": "“In thee and in thy seed shall all the families of the earth be blessed.”",
+      "ru": "«Благословятся в тебе и в семени твоём все племена земные»."
+     },
+     "at": [
+      440,
+      40
+     ]
+    },
+    {
+     "title": {
+      "en": "The traveller: Israel",
+      "ru": "Путник: Израиль"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 32:28\">Gen 32:28</a> · <a data-ref=\"GEN 35:10-12\">Gen 35:10–12</a>",
+      "ru": "<a data-ref=\"GEN 32:28\">Быт. 32:28</a> · <a data-ref=\"GEN 35:10-12\">Быт. 35:10–12</a>"
+     },
+     "text": {
+      "en": "Renamed after the night of wrestling; twelve sons became twelve tribes.",
+      "ru": "Получил новое имя после ночи борьбы; двенадцать сыновей стали двенадцатью коленами."
+     },
+     "at": [
+      305,
+      268
+     ]
+    }
+   ],
+   "columns": [
+    [
+     {
+      "en": "Before the twins were born, God said, “The elder shall serve the younger” (<a data-ref=\"GEN 25:23\">Gen 25:23</a>). Esau sold the birthright (<a data-ref=\"GEN 25:29-34\">Gen 25:29–34</a>); Jacob took the blessing by deceit and fled (<a data-ref=\"GEN 27:41-43\">Gen 27:41–43</a>). Twenty years later he returned with eleven sons; Benjamin was born near Bethlehem (<a data-ref=\"GEN 35:16-19\">Gen 35:16–19</a>). He died in Egypt at 147 (<a data-ref=\"GEN 47:28\">Gen 47:28</a>).",
+      "ru": "Ещё до рождения близнецов Бог сказал: «Больший будет служить меньшему» (<a data-ref=\"GEN 25:23\">Быт. 25:23</a>). Исав продал первородство (<a data-ref=\"GEN 25:29-34\">Быт. 25:29–34</a>); Иаков обманом получил благословение и бежал (<a data-ref=\"GEN 27:41-43\">Быт. 27:41–43</a>). Через двадцать лет он вернулся с одиннадцатью сыновьями; Вениамин родился близ Вифлеема (<a data-ref=\"GEN 35:16-19\">Быт. 35:16–19</a>). Он умер в Египте в 147 лет (<a data-ref=\"GEN 47:28\">Быт. 47:28</a>)."
+     }
+    ],
+    [
+     {
+      "en": "“Isaac begat Jacob; and Jacob begat Judas and his brethren” (<a data-ref=\"MAT 1:2\">Matt 1:2</a>). Of twelve sons the line follows the fourth, Judah, son of Leah (<a data-ref=\"GEN 29:35\">Gen 29:35</a>), not the firstborn Reuben and not Joseph (<a data-ref=\"1CH 5:1-2\">1 Chr 5:1–2</a>).",
+      "ru": "«Исаак родил Иакова; Иаков родил Иуду и братьев его» (<a data-ref=\"MAT 1:2\">Мф. 1:2</a>). Из двенадцати сыновей линия идёт через четвёртого, Иуду, сына Лии (<a data-ref=\"GEN 29:35\">Быт. 29:35</a>), а не через первенца Рувима и не через Иосифа (<a data-ref=\"1CH 5:1-2\">1 Пар. 5:1–2</a>)."
+     }
+    ]
+   ],
+   "white": [
+    {
+     "en": "The birthright Jacob longed for included the honour “to be the progenitor of the chosen people, and of the promised Messiah”; Esau cared nothing for it <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"16\">PP ch. 16</a>. At Bethel the promise given to Abraham and to Isaac “was renewed to Jacob” <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"17\">PP ch. 17</a>.",
+     "ru": "Первородство, которого желал Иаков, включало честь стать прародителем избранного народа и обещанного Мессии; Исав этим не дорожил <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"16\">PP, гл. 16</a>. В Вефиле обетование, данное Аврааму и Исааку, было возобновлено Иакову <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"17\">PP, гл. 17</a>."
+    }
+   ],
+   "people": [
+    "jacob",
+    "leah",
+    "esau",
+    "brothers"
+   ]
+  },
+  {
+   "id": "judah-tamar",
+   "title": {
+    "en": "Judah and Tamar: the sceptre",
+    "ru": "Иуда и Фамарь: скипетр"
+   },
+   "short": {
+    "en": "Judah and Tamar",
+    "ru": "Иуда и Фамарь"
+   },
+   "chapter": {
+    "en": "Genesis 38; 49",
+    "ru": "Бытие 38; 49"
+   },
+   "verse": "GEN 49:10",
+   "level": "brief",
+   "summary": {
+    "en": "The royal tribe begins with a chapter the Bible does not soften, and with the first of four women Matthew names.",
+    "ru": "Царское колено начинается с главы, которую Библия не смягчает, и с первой из четырёх женщин, названных Матфеем."
+   },
+   "where": {
+    "en": "Adullam, Chezib and Timnath, in the hill country of Judah (<a data-ref=\"GEN 38:1\">Gen 38:1</a> · <a data-ref=\"GEN 38:5\">Gen 38:5</a> · <a data-ref=\"GEN 38:12-14\">Gen 38:12–14</a>).",
+    "ru": "Одоллам, Хезив и Фамна, в нагорье Иудеи (<a data-ref=\"GEN 38:1\">Быт. 38:1</a> · <a data-ref=\"GEN 38:5\">Быт. 38:5</a> · <a data-ref=\"GEN 38:12-14\">Быт. 38:12–14</a>)."
+   },
+   "picture": {
+    "en": "The aged Jacob on his bed blessing Judah, who kneels with a staff; a signet on a cord lies on the table; a lion carved on the bedpost.",
+    "ru": "Престарелый Иаков на ложе благословляет Иуду, преклонившего колени с посохом; на столе печать на шнуре; на изголовье вырезан лев."
+   },
+   "prompt": "An aged, nearly blind patriarch propped on a low bed in an Egyptian-period room, stretching his hand in blessing over a strong middle-aged son who kneels holding a wooden shepherd’s staff; on a small table lie a cylinder signet seal on a twisted cord; other sons stand in the shadows; a carved lion on the bedpost; warm lamp light.",
+   "image": {
+    "src": "img/lineage/judah-tamar.webp",
+    "thumb": "img/lineage/judah-tamar-thumb.webp",
+    "width": 1600,
+    "height": 995
+   },
+   "parts": [
+    {
+     "title": {
+      "en": "Signet, cord and staff",
+      "ru": "Печать, перевязь и трость"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 38:18\">Gen 38:18</a> · <a data-ref=\"GEN 38:25-26\">Gen 38:25–26</a>",
+      "ru": "<a data-ref=\"GEN 38:18\">Быт. 38:18</a> · <a data-ref=\"GEN 38:25-26\">Быт. 38:25–26</a>"
+     },
+     "text": {
+      "en": "Judah’s own pledge identified him. He confessed, “She hath been more righteous than I.”",
+      "ru": "Собственный залог Иуды обличил его. Он признал: «Она правее меня»."
+     },
+     "at": [
+      146,
+      200
+     ]
+    },
+    {
+     "title": {
+      "en": "Judah kneeling",
+      "ru": "Иуда на коленях"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 44:18-34\">Gen 44:18–34</a>",
+      "ru": "<a data-ref=\"GEN 44:18-34\">Быт. 44:18–34</a>"
+     },
+     "text": {
+      "en": "The man who sold Joseph later offered himself as a slave in Benjamin’s place.",
+      "ru": "Тот, кто продал Иосифа, позже предложил себя в рабы вместо Вениамина."
+     },
+     "at": [
+      470,
+      250
+     ]
+    },
+    {
+     "title": {
+      "en": "Jacob’s blessing",
+      "ru": "Благословение Иакова"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 49:8-10\">Gen 49:8–10</a>",
+      "ru": "<a data-ref=\"GEN 49:8-10\">Быт. 49:8–10</a>"
+     },
+     "text": {
+      "en": "“The sceptre shall not depart from Judah … until Shiloh come.”",
+      "ru": "«Не отойдёт скипетр от Иуды… доколе не приидет Примиритель»."
+     },
+     "at": [
+      300,
+      125
+     ]
+    },
+    {
+     "title": {
+      "en": "The lion",
+      "ru": "Лев"
+     },
+     "refs": {
+      "en": "<a data-ref=\"GEN 49:9\">Gen 49:9</a> · <a data-ref=\"REV 5:5\">Rev 5:5</a>",
+      "ru": "<a data-ref=\"GEN 49:9\">Быт. 49:9</a> · <a data-ref=\"REV 5:5\">Откр. 5:5</a>"
+     },
+     "text": {
+      "en": "“Judah is a lion’s whelp.” Revelation: “the Lion of the tribe of Juda, the Root of David”.",
+      "ru": "«Молодой лев Иуда». Откровение: «лев от колена Иудина, корень Давидов»."
+     },
+     "at": [
+      62,
+      185
+     ]
+    }
+   ],
+   "columns": [
+    [
+     {
+      "en": "Tamar was the widow of Judah’s sons Er and Onan. When Judah withheld his third son, she veiled herself and conceived by Judah himself; twins were born, Perez and Zerah (<a data-ref=\"GEN 38:6-30\">Gen 38:6–30</a>). Perez’s line is the one traced at the end of Ruth (<a data-ref=\"RUT 4:18-22\">Ruth 4:18–22</a>).",
+      "ru": "Фамарь была вдовой сыновей Иуды — Ира и Онана. Когда Иуда не дал ей третьего сына, она закрылась покрывалом и зачала от самого Иуды; родились близнецы Фарес и Зара (<a data-ref=\"GEN 38:6-30\">Быт. 38:6–30</a>). Именно род Фареса прослежен в конце книги Руфь (<a data-ref=\"RUT 4:18-22\">Руфь 4:18–22</a>)."
+     }
+    ],
+    [
+     {
+      "en": "“Judas begat Phares and Zara of Thamar” (<a data-ref=\"MAT 1:3\">Matt 1:3</a>). Matthew names the mother and both twins, though only Perez is in the line. The elders of Bethlehem blessed Boaz by this house (<a data-ref=\"RUT 4:12\">Ruth 4:12</a>). “It is evident that our Lord sprang out of Juda” (<a data-ref=\"HEB 7:14\">Heb 7:14</a>).",
+      "ru": "«Иуда родил Фареса и Зару от Фамари» (<a data-ref=\"MAT 1:3\">Мф. 1:3</a>). Матфей называет мать и обоих близнецов, хотя в линии стоит только Фарес. Старейшины Вифлеема благословили Вооза именем этого дома (<a data-ref=\"RUT 4:12\">Руфь 4:12</a>). «Известно, что Господь наш воссиял из колена Иудина» (<a data-ref=\"HEB 7:14\">Евр. 7:14</a>)."
+     }
+    ]
+   ],
+   "white": [
+    {
+     "en": "“The crowning blessings of the birthright were transferred to Judah.” The lion is a fitting symbol of this tribe, “from which came David, and the Son of David, Shiloh, the true ‘Lion of the tribe of Judah’” <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"21\">PP ch. 21</a>. Jacob’s dying words filled Israel with hope <span class=\"cite-ref\">DA 34</span>; “the Messiah was to be of the royal line” <span class=\"cite-ref\">AA 223</span>. No comment on Tamar or Genesis 38 was found in the books this site carries.",
+     "ru": "Высшие благословения первородства были переданы Иуде. Лев — подходящий символ этого колена, из которого вышли Давид и Сын Давидов, Примиритель, истинный «Лев от колена Иудина» <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"21\">PP, гл. 21</a>. Предсмертные слова Иакова наполняли Израиль надеждой <span class=\"cite-ref\">DA 34</span>; Мессия должен был происходить из царского рода <span class=\"cite-ref\">AA 223</span>. О Фамари и о Бытии 38 в книгах, которые есть на этом сайте, комментария не найдено."
+    }
+   ],
+   "people": [
+    "judah",
+    "tamar",
+    "perez",
+    "zerah"
+   ]
+  },
+  {
+   "id": "rahab",
+   "title": {
+    "en": "Rahab: the scarlet cord",
+    "ru": "Раав: червлёная верёвка"
+   },
+   "short": {
+    "en": "Rahab",
+    "ru": "Раав"
+   },
+   "chapter": {
+    "en": "Joshua 2; 6",
+    "ru": "Иисус Навин 2; 6"
+   },
+   "verse": "JOS 2:11",
+   "level": "brief",
+   "summary": {
+    "en": "A Canaanite woman of a doomed city believed what she had heard of Israel’s God, and became an ancestress of David.",
+    "ru": "Хананеянка из обречённого города поверила тому, что слышала о Боге Израиля, и стала праматерью Давида."
+   },
+   "where": {
+    "en": "Jericho (<a data-ref=\"JOS 2:1\">Josh 2:1</a>).",
+    "ru": "Иерихон (<a data-ref=\"JOS 2:1\">Нав. 2:1</a>)."
+   },
+   "picture": {
+    "en": "Rahab at the window of a house built on Jericho’s wall, tying a scarlet cord; flax stalks on the flat roof.",
+    "ru": "Раав у окна дома, встроенного в стену Иерихона, привязывает червлёную верёвку; на плоской кровле стебли льна."
+   },
+   "prompt": "A Canaanite woman in simple Bronze Age dress leaning from a small window of a mud-brick house built into a massive city wall, tying a thick scarlet cord to the window frame; bundles of flax stalks drying on the flat roof above; palm trees and the Jordan plain below in evening light; distant camp fires across the plain.",
+   "image": {
+    "src": "img/lineage/rahab.webp",
+    "thumb": "img/lineage/rahab-thumb.webp",
+    "width": 1600,
+    "height": 995
+   },
+   "parts": [
+    {
+     "title": {
+      "en": "The flax on the roof",
+      "ru": "Лён на кровле"
+     },
+     "refs": {
+      "en": "<a data-ref=\"JOS 2:4-6\">Josh 2:4–6</a>",
+      "ru": "<a data-ref=\"JOS 2:4-6\">Нав. 2:4–6</a>"
+     },
+     "text": {
+      "en": "She hid the two spies under the stalks.",
+      "ru": "Она спрятала двух соглядатаев под снопами."
+     },
+     "at": [
+      510,
+      55
+     ]
+    },
+    {
+     "title": {
+      "en": "Her confession",
+      "ru": "Её исповедание"
+     },
+     "refs": {
+      "en": "<a data-ref=\"JOS 2:9-11\">Josh 2:9–11</a>",
+      "ru": "<a data-ref=\"JOS 2:9-11\">Нав. 2:9–11</a>"
+     },
+     "text": {
+      "en": "“The LORD your God, he is God in heaven above, and in earth beneath.”",
+      "ru": "«Господь Бог ваш есть Бог на небе вверху и на земле внизу»."
+     },
+     "at": [
+      425,
+      200
+     ]
+    },
+    {
+     "title": {
+      "en": "The scarlet line",
+      "ru": "Червлёная верёвка"
+     },
+     "refs": {
+      "en": "<a data-ref=\"JOS 2:18-21\">Josh 2:18–21</a>",
+      "ru": "<a data-ref=\"JOS 2:18-21\">Нав. 2:18–21</a>"
+     },
+     "text": {
+      "en": "The sign by which her household would be spared.",
+      "ru": "Знак, по которому её дом будет пощажён."
+     },
+     "at": [
+      492,
+      262
+     ]
+    },
+    {
+     "title": {
+      "en": "The wall",
+      "ru": "Стена"
+     },
+     "refs": {
+      "en": "<a data-ref=\"JOS 6:22-25\">Josh 6:22–25</a> · <a data-ref=\"HEB 11:31\">Heb 11:31</a> · <a data-ref=\"JAS 2:25\">Jas 2:25</a>",
+      "ru": "<a data-ref=\"JOS 6:22-25\">Нав. 6:22–25</a> · <a data-ref=\"HEB 11:31\">Евр. 11:31</a> · <a data-ref=\"JAS 2:25\">Иак. 2:25</a>"
+     },
+     "text": {
+      "en": "Jericho fell; Rahab and her family were brought out, and “she dwelleth in Israel”.",
+      "ru": "Иерихон пал; Раав и её родных вывели, и «она живёт среди Израиля»."
+     },
+     "at": [
+      230,
+      180
+     ]
+    }
+   ],
+   "columns": [
+    [
+     {
+      "en": "Joshua calls her “Rahab the harlot” (<a data-ref=\"JOS 6:25\">Josh 6:25</a>), and so do Hebrews and James, as examples of faith and of works. Her husband, by Matthew, was Salmon, whose father Nahshon had been prince of Judah in the wilderness (<a data-ref=\"NUM 1:7\">Num 1:7</a> · <a data-ref=\"1CH 2:10-11\">1 Chr 2:10–11</a>).",
+      "ru": "Иисус Навин называет её «Раав блудница» (<a data-ref=\"JOS 6:25\">Нав. 6:25</a>); так же называют её Послание к Евреям и Иаков — как пример веры и дел. Её мужем, по Матфею, был Салмон, отец которого Наассон был начальником колена Иуды в пустыне (<a data-ref=\"NUM 1:7\">Числ. 1:7</a> · <a data-ref=\"1CH 2:10-11\">1 Пар. 2:10–11</a>)."
+     }
+    ],
+    [
+     {
+      "en": "“Salmon begat Booz of Rachab” (<a data-ref=\"MAT 1:5\">Matt 1:5</a>). Only Matthew records this marriage. From Salmon, at the conquest, to David the lists have four names (Boaz, Obed, Jesse, David) for a period of some centuries, so many readers conclude that names are passed over here, as Matthew passes over kings later.",
+      "ru": "«Салмон родил Вооза от Рахавы» (<a data-ref=\"MAT 1:5\">Мф. 1:5</a>). Об этом браке сообщает только Матфей. От Салмона, времени завоевания, до Давида в списках четыре имени (Вооз, Овид, Иессей, Давид) на несколько столетий, поэтому многие заключают, что часть имён здесь пропущена, как позже Матфей пропускает царей."
+     }
+    ]
+   ],
+   "white": [
+    {
+     "en": "The spies “were, however, preserved by Rahab, a woman of Jericho, at the peril of her own life” <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"44\">PP ch. 44</a>; “only faithful Rahab, with her household, was spared” <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"45\">PP ch. 45</a>. The knowledge of Jehovah that came to her “proved her salvation” <span class=\"cite-ref\">PK 369</span>. All who, “like Rahab the Canaanite and Ruth the Moabitess, turned from idolatry to the worship of the true God were to unite themselves with His chosen people” <span class=\"cite-ref\">PK 19</span> <span class=\"cite-ref\">COL 290</span>. She does not comment on Rahab’s place in the genealogy.",
+     "ru": "Соглядатаев спасла Раав, женщина из Иерихона, с опасностью для собственной жизни <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"44\">PP, гл. 44</a>; пощажена была только верная Раав со своим домом <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"45\">PP, гл. 45</a>. Познание Иеговы стало для неё спасением <span class=\"cite-ref\">PK 369</span>. Все, кто, подобно хананеянке Раав и моавитянке Руфи, обращался от идолов к истинному Богу, должны были присоединяться к Его избранному народу <span class=\"cite-ref\">PK 19</span> <span class=\"cite-ref\">COL 290</span>. О месте Раав в родословии она не говорит."
+    }
+   ],
+   "people": [
+    "nahshon",
+    "salmon",
+    "rahab"
+   ]
+  },
+  {
+   "id": "ruth",
+   "title": {
+    "en": "Ruth and Boaz: the kinsman redeemer",
+    "ru": "Руфь и Вооз: родственник-искупитель"
+   },
+   "short": {
+    "en": "Ruth and Boaz",
+    "ru": "Руфь и Вооз"
+   },
+   "chapter": {
+    "en": "Ruth 1–4",
+    "ru": "Руфь 1–4"
+   },
+   "verse": "RUT 4:17",
+   "level": "brief",
+   "summary": {
+    "en": "A widow from Moab follows her mother-in-law to Bethlehem and becomes the great-grandmother of David.",
+    "ru": "Вдова из Моава идёт за свекровью в Вифлеем и становится прабабушкой Давида."
+   },
+   "where": {
+    "en": "The country of Moab; Bethlehem in Judah (<a data-ref=\"RUT 1:1-2\">Ruth 1:1–2</a> · <a data-ref=\"RUT 1:22\">Ruth 1:22</a>).",
+    "ru": "Поля Моавитские; Вифлеем Иудейский (<a data-ref=\"RUT 1:1-2\">Руфь 1:1–2</a> · <a data-ref=\"RUT 1:22\">Руфь 1:22</a>)."
+   },
+   "picture": {
+    "en": "Ruth gleaning in a barley field at Bethlehem; Boaz speaks with her; reapers and the town on its ridge behind.",
+    "ru": "Руфь подбирает колосья на ячменном поле у Вифлеема; с ней говорит Вооз; позади жнецы и город на гребне холма."
+   },
+   "prompt": "A young woman in a plain head-covering stooping to gather stalks of ripe barley in a golden field at harvest; a dignified older landowner in a fine cloak stands speaking kindly to her; reapers with sickles and bound sheaves behind; an older widow watching from the field’s edge; the small stone town of Bethlehem on a ridge in the distance; late afternoon sun.",
+   "image": {
+    "src": "img/lineage/ruth.webp",
+    "thumb": "img/lineage/ruth-thumb.webp",
+    "width": 1600,
+    "height": 995
+   },
+   "parts": [
+    {
+     "title": {
+      "en": "Ruth",
+      "ru": "Руфь"
+     },
+     "refs": {
+      "en": "<a data-ref=\"RUT 1:16-17\">Ruth 1:16–17</a>",
+      "ru": "<a data-ref=\"RUT 1:16-17\">Руфь 1:16–17</a>"
+     },
+     "text": {
+      "en": "“Thy people shall be my people, and thy God my God.”",
+      "ru": "«Народ твой будет моим народом, и твой Бог — моим Богом»."
+     },
+     "at": [
+      215,
+      215
+     ]
+    },
+    {
+     "title": {
+      "en": "The barley",
+      "ru": "Ячмень"
+     },
+     "refs": {
+      "en": "<a data-ref=\"RUT 2:2-3\">Ruth 2:2–3</a> · <a data-ref=\"LEV 19:9-10\">Lev 19:9–10</a>",
+      "ru": "<a data-ref=\"RUT 2:2-3\">Руфь 2:2–3</a> · <a data-ref=\"LEV 19:9-10\">Лев. 19:9–10</a>"
+     },
+     "text": {
+      "en": "The law left the gleanings for the poor and the stranger.",
+      "ru": "Закон оставлял оставшиеся колосья бедному и пришельцу."
+     },
+     "at": [
+      280,
+      270
+     ]
+    },
+    {
+     "title": {
+      "en": "Boaz, the near kinsman",
+      "ru": "Вооз, близкий родственник"
+     },
+     "refs": {
+      "en": "<a data-ref=\"RUT 2:20\">Ruth 2:20</a> · <a data-ref=\"RUT 4:9-10\">Ruth 4:9–10</a>",
+      "ru": "<a data-ref=\"RUT 2:20\">Руфь 2:20</a> · <a data-ref=\"RUT 4:9-10\">Руфь 4:9–10</a>"
+     },
+     "text": {
+      "en": "He redeemed the inheritance and took Ruth as wife before the elders at the gate.",
+      "ru": "Он выкупил наследство и взял Руфь в жёны перед старейшинами у ворот."
+     },
+     "at": [
+      372,
+      200
+     ]
+    },
+    {
+     "title": {
+      "en": "Naomi and Bethlehem",
+      "ru": "Ноеминь и Вифлеем"
+     },
+     "refs": {
+      "en": "<a data-ref=\"RUT 4:14-17\">Ruth 4:14–17</a>",
+      "ru": "<a data-ref=\"RUT 4:14-17\">Руфь 4:14–17</a>"
+     },
+     "text": {
+      "en": "Naomi nursed the child Obed, “the father of Jesse, the father of David”.",
+      "ru": "Ноеминь нянчила младенца Овида; он «отец Иессея, отца Давидова»."
+     },
+     "at": [
+      108,
+      158
+     ]
+    }
+   ],
+   "columns": [
+    [
+     {
+      "en": "The law said that a Moabite should not enter the congregation of the LORD (<a data-ref=\"DEU 23:3\">Deut 23:3</a>); Ruth came under the wings of the God of Israel (<a data-ref=\"RUT 2:12\">Ruth 2:12</a>). The book ends with the genealogy both Gospels use: Perez, Hezron, Ram, Amminadab, Nahshon, Salmon, Boaz, Obed, Jesse, David (<a data-ref=\"RUT 4:18-22\">Ruth 4:18–22</a>).",
+      "ru": "Закон говорил, что моавитянин не может войти в общество Господне (<a data-ref=\"DEU 23:3\">Втор. 23:3</a>); Руфь пришла под крылья Бога Израилева (<a data-ref=\"RUT 2:12\">Руфь 2:12</a>). Книга заканчивается родословием, которым пользуются оба Евангелия: Фарес, Есром, Арам, Аминадав, Наассон, Салмон, Вооз, Овид, Иессей, Давид (<a data-ref=\"RUT 4:18-22\">Руфь 4:18–22</a>)."
+     }
+    ],
+    [
+     {
+      "en": "“Booz begat Obed of Ruth” (<a data-ref=\"MAT 1:5\">Matt 1:5</a>); Luke has Boaz and Obed without the mothers (<a data-ref=\"LUK 3:32\">Luke 3:32</a>). Ruth is the third woman Matthew names, and the second from outside Israel.",
+      "ru": "«Вооз родил Овида от Руфи» (<a data-ref=\"MAT 1:5\">Мф. 1:5</a>); у Луки Вооз и Овид названы без матерей (<a data-ref=\"LUK 3:32\">Лк. 3:32</a>). Руфь — третья женщина, названная Матфеем, и вторая не из Израиля."
+     }
+    ]
+   ],
+   "white": [
+    {
+     "en": "Citing <a data-ref=\"RUT 2:20\">Ruth 2:20</a>, she writes that the duty of redeeming a kinsman and his inheritance fell to the nearest of kin; so the work of redeeming us fell upon Christ: “It was to redeem us that He became our kinsman” <span class=\"cite-ref\">DA 327</span>. Ruth is named with Rahab among those who turned from idolatry to the true God <span class=\"cite-ref\">PK 19</span> <span class=\"cite-ref\">COL 290</span>. The story of Ruth itself is not retold in the books this site carries.",
+     "ru": "Ссылаясь на <a data-ref=\"RUT 2:20\">Руфь 2:20</a>, она пишет, что долг выкупить родственника и его наследство лежал на ближайшем родственнике; так и дело нашего искупления легло на Христа: чтобы искупить нас, Он стал нашим родственником <span class=\"cite-ref\">DA 327</span>. Руфь названа вместе с Раав среди тех, кто обратился от идолов к истинному Богу <span class=\"cite-ref\">PK 19</span> <span class=\"cite-ref\">COL 290</span>. Сама история Руфи в книгах, которые есть на этом сайте, не пересказывается."
+    }
+   ],
+   "people": [
+    "boaz",
+    "ruth",
+    "obed"
+   ]
+  },
+  {
+   "id": "david",
+   "title": {
+    "en": "David: the king from Bethlehem",
+    "ru": "Давид: царь из Вифлеема"
+   },
+   "short": {
+    "en": "David",
+    "ru": "Давид"
+   },
+   "chapter": {
+    "en": "1 Samuel 16; 2 Samuel 7",
+    "ru": "1 Царств 16; 2 Царств 7"
+   },
+   "verse": "2SA 7:16",
+   "level": "detail",
+   "summary": {
+    "en": "Both lists pass through him, and here they part. “Son of David” became the name the people gave the Messiah.",
+    "ru": "Через него проходят оба родословия, и здесь они расходятся. «Сын Давидов» — так народ называл Мессию."
+   },
+   "where": {
+    "en": "Bethlehem; Hebron; Jerusalem (<a data-ref=\"1SA 16:1\">1 Sam 16:1</a> · <a data-ref=\"2SA 5:4-7\">2 Sam 5:4–7</a>).",
+    "ru": "Вифлеем; Хеврон; Иерусалим (<a data-ref=\"1SA 16:1\">1 Цар. 16:1</a> · <a data-ref=\"2SA 5:4-7\">2 Цар. 5:4–7</a>)."
+   },
+   "picture": {
+    "en": "The prophet Samuel anointing the young shepherd David with a horn of oil before Jesse and his sons at Bethlehem.",
+    "ru": "Пророк Самуил помазывает юного пастуха Давида елеем из рога перед Иессеем и его сыновьями в Вифлееме."
+   },
+   "prompt": "An aged prophet in a long mantle pouring oil from a ram’s horn onto the head of a ruddy teenage shepherd boy who kneels holding a shepherd’s staff and sling; an elderly father and seven taller older brothers watch in surprise in the courtyard of a stone village house; sheep on the hillside beyond; a small harp leaning against the wall; morning light.",
+   "image": {
+    "src": "img/lineage/david.webp",
+    "thumb": "img/lineage/david-thumb.webp",
+    "width": 1600,
+    "height": 995
+   },
+   "parts": [
+    {
+     "title": {
+      "en": "The horn of oil",
+      "ru": "Рог с елеем"
+     },
+     "refs": {
+      "en": "<a data-ref=\"1SA 16:11-13\">1 Sam 16:11–13</a>",
+      "ru": "<a data-ref=\"1SA 16:11-13\">1 Цар. 16:11–13</a>"
+     },
+     "text": {
+      "en": "The youngest, called in from the sheep. “The LORD looketh on the heart.”",
+      "ru": "Младший, которого позвали от овец. «Господь смотрит на сердце»."
+     },
+     "at": [
+      268,
+      182
+     ]
+    },
+    {
+     "title": {
+      "en": "Jesse and his sons",
+      "ru": "Иессей и его сыновья"
+     },
+     "refs": {
+      "en": "<a data-ref=\"1SA 16:6-10\">1 Sam 16:6–10</a> · <a data-ref=\"ISA 11:1\">Isa 11:1</a>",
+      "ru": "<a data-ref=\"1SA 16:6-10\">1 Цар. 16:6–10</a> · <a data-ref=\"ISA 11:1\">Ис. 11:1</a>"
+     },
+     "text": {
+      "en": "Seven passed before Samuel first. Isaiah: “a rod out of the stem of Jesse”.",
+      "ru": "Сначала перед Самуилом прошли семеро. Исаия: «отрасль от корня Иессеева»."
+     },
+     "at": [
+      420,
+      175
+     ]
+    },
+    {
+     "title": {
+      "en": "Shepherd and psalmist",
+      "ru": "Пастух и псалмопевец"
+     },
+     "refs": {
+      "en": "<a data-ref=\"PSA 78:70-71\">Ps 78:70–71</a> · <a data-ref=\"2SA 23:1\">2 Sam 23:1</a>",
+      "ru": "<a data-ref=\"PSA 78:70-71\">Пс. 77:70–71</a> · <a data-ref=\"2SA 23:1\">2 Цар. 23:1</a>"
+     },
+     "text": {
+      "en": "Taken “from the sheepfolds” to feed Israel.",
+      "ru": "Взят «от дворов овчих», чтобы пасти Израиль."
+     },
+     "at": [
+      548,
+      270
+     ]
+    },
+    {
+     "title": {
+      "en": "The throne for ever",
+      "ru": "Престол навеки"
+     },
+     "refs": {
+      "en": "<a data-ref=\"2SA 7:12-16\">2 Sam 7:12–16</a> · <a data-ref=\"PSA 89:3-4\">Ps 89:3–4</a> · <a data-ref=\"LUK 1:32-33\">Luke 1:32–33</a>",
+      "ru": "<a data-ref=\"2SA 7:12-16\">2 Цар. 7:12–16</a> · <a data-ref=\"PSA 89:3-4\">Пс. 88:4–5</a> · <a data-ref=\"LUK 1:32-33\">Лк. 1:32–33</a>"
+     },
+     "text": {
+      "en": "God’s covenant with David; Gabriel repeated it to Mary.",
+      "ru": "Завет Бога с Давидом; Гавриил повторил его Марии."
+     },
+     "at": [
+      322,
+      262
+     ]
+    }
+   ],
+   "columns": [
+    [
+     {
+      "en": "David reigned forty years: seven and a half in Hebron, thirty-three in Jerusalem (<a data-ref=\"2SA 5:4-5\">2 Sam 5:4–5</a>). When he wished to build God a house, God promised to build him one: “Thy throne shall be established for ever” (<a data-ref=\"2SA 7:16\">2 Sam 7:16</a>). His sons are listed in <a data-ref=\"1CH 3:1-9\">1 Chr 3:1–9</a>; four were born to Bathsheba, among them Solomon and Nathan.",
+      "ru": "Давид царствовал сорок лет: семь с половиной в Хевроне и тридцать три в Иерусалиме (<a data-ref=\"2SA 5:4-5\">2 Цар. 5:4–5</a>). Когда он пожелал построить дом Богу, Бог обещал устроить дом ему: «Престол твой устоит во веки» (<a data-ref=\"2SA 7:16\">2 Цар. 7:16</a>). Его сыновья перечислены в <a data-ref=\"1CH 3:1-9\">1 Пар. 3:1–9</a>; четверо родились от Вирсавии, среди них Соломон и Нафан."
+     }
+    ],
+    [
+     {
+      "en": "Matthew writes “David the king” (<a data-ref=\"MAT 1:6\">Matt 1:6</a>) and builds his list on him: three groups of fourteen (<a data-ref=\"MAT 1:17\">Matt 1:17</a>). In Hebrew the letters of David’s name (D-V-D) add up to fourteen, which many think Matthew had in mind. Jesus is called Son of David by the blind, by the crowds and by Paul (<a data-ref=\"MAT 9:27\">Matt 9:27</a> · <a data-ref=\"MAT 21:9\">Matt 21:9</a> · <a data-ref=\"ROM 1:3\">Rom 1:3</a>); He calls Himself “the root and the offspring of David” (<a data-ref=\"REV 22:16\">Rev 22:16</a>).",
+      "ru": "Матфей пишет «Давида царя» (<a data-ref=\"MAT 1:6\">Мф. 1:6</a>) и строит на нём своё родословие: три группы по четырнадцать родов (<a data-ref=\"MAT 1:17\">Мф. 1:17</a>). В еврейском письме буквы имени Давид (Д-В-Д) дают в сумме четырнадцать; многие думают, что Матфей это имел в виду. Сыном Давидовым Иисуса называют слепые, народ и Павел (<a data-ref=\"MAT 9:27\">Мф. 9:27</a> · <a data-ref=\"MAT 21:9\">Мф. 21:9</a> · <a data-ref=\"ROM 1:3\">Рим. 1:3</a>); Сам Он называет Себя: «корень и потомок Давида» (<a data-ref=\"REV 22:16\">Откр. 22:16</a>)."
+     }
+    ]
+   ],
+   "white": [
+    {
+     "en": "The anointing at Bethlehem: <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"62\">PP ch. 62</a>. “The Son of David” was “the title which prophecy had given to the Messiah”; yet many who used it “did not understand that the Son of David was also the Son of God” <span class=\"cite-ref\">DA 608–609</span>. Because Mary was of David’s lineage, “the Son of David must be born in David’s city” <span class=\"cite-ref\">DA 44</span>.",
+     "ru": "О помазании в Вифлееме: <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"62\">PP, гл. 62</a>. «Сын Давидов» — имя, которое пророчество дало Мессии; однако многие, произносившие его, не понимали, что Сын Давидов есть и Сын Божий <span class=\"cite-ref\">DA 608–609</span>. Поскольку Мария происходила из рода Давида, Сын Давидов должен был родиться в городе Давида <span class=\"cite-ref\">DA 44</span>."
+    }
+   ],
+   "people": [
+    "jesse",
+    "david",
+    "jesse-sons"
+   ]
+  },
+  {
+   "id": "solomon",
+   "title": {
+    "en": "Bathsheba, Solomon and Nathan: where the lists part",
+    "ru": "Вирсавия, Соломон и Нафан: где родословия расходятся"
+   },
+   "short": {
+    "en": "Solomon and Nathan",
+    "ru": "Соломон и Нафан"
+   },
+   "chapter": {
+    "en": "2 Samuel 11–12; 1 Chronicles 3",
+    "ru": "2 Царств 11–12; 1 Паралипоменон 3"
+   },
+   "verse": "1CH 3:5",
+   "level": "detail",
+   "summary": {
+    "en": "Two sons of David by the same mother. Matthew follows the king, Solomon; Luke follows his brother Nathan, who never reigned.",
+    "ru": "Два сына Давида от одной матери. Матфей идёт через царя Соломона; Лука — через его брата Нафана, который не царствовал."
+   },
+   "where": {
+    "en": "Jerusalem (<a data-ref=\"2SA 5:13-14\">2 Sam 5:13–14</a>).",
+    "ru": "Иерусалим (<a data-ref=\"2SA 5:13-14\">2 Цар. 5:13–14</a>)."
+   },
+   "picture": {
+    "en": "The aged David seated with Bathsheba; their sons Solomon, in a royal robe, and Nathan, plainly dressed, stand before them; the temple site on the hill beyond.",
+    "ru": "Престарелый Давид сидит рядом с Вирсавией; перед ними их сыновья — Соломон в царской одежде и просто одетый Нафан; вдали холм, где будет храм."
+   },
+   "prompt": "An aged king with a white beard seated on a cushioned chair on a palace terrace in ancient Jerusalem, a dignified older queen beside him; before them stand two grown sons, one in a rich purple robe with a gold circlet, the other in a plain linen tunic; beyond the terrace a bare hilltop threshing floor marked out with builders’ cords and cedar beams; soft evening light.",
+   "image": {
+    "src": "img/lineage/solomon.webp",
+    "thumb": "img/lineage/solomon-thumb.webp",
+    "width": 1600,
+    "height": 995
+   },
+   "parts": [
+    {
+     "title": {
+      "en": "Bathsheba",
+      "ru": "Вирсавия"
+     },
+     "refs": {
+      "en": "<a data-ref=\"2SA 11:3\">2 Sam 11:3</a> · <a data-ref=\"2SA 12:24\">2 Sam 12:24</a> · <a data-ref=\"MAT 1:6\">Matt 1:6</a>",
+      "ru": "<a data-ref=\"2SA 11:3\">2 Цар. 11:3</a> · <a data-ref=\"2SA 12:24\">2 Цар. 12:24</a> · <a data-ref=\"MAT 1:6\">Мф. 1:6</a>"
+     },
+     "text": {
+      "en": "Matthew does not use her name: “her that had been the wife of Urias”. The wrong done to Uriah stays in the record.",
+      "ru": "Матфей не называет её по имени: «от бывшей за Уриею». Зло, причинённое Урии, остаётся в записи."
+     },
+     "at": [
+      570,
+      215
+     ]
+    },
+    {
+     "title": {
+      "en": "Solomon",
+      "ru": "Соломон"
+     },
+     "refs": {
+      "en": "<a data-ref=\"2SA 12:24-25\">2 Sam 12:24–25</a> · <a data-ref=\"1KI 1:28-30\">1 Kgs 1:28–30</a> · <a data-ref=\"1CH 22:9-10\">1 Chr 22:9–10</a>",
+      "ru": "<a data-ref=\"2SA 12:24-25\">2 Цар. 12:24–25</a> · <a data-ref=\"1KI 1:28-30\">3 Цар. 1:28–30</a> · <a data-ref=\"1CH 22:9-10\">1 Пар. 22:9–10</a>"
+     },
+     "text": {
+      "en": "Named Jedidiah, “beloved of the LORD”; chosen to reign and to build the temple.",
+      "ru": "Назван Иедидиа, «возлюбленный Господом»; избран царствовать и построить храм."
+     },
+     "at": [
+      320,
+      185
+     ]
+    },
+    {
+     "title": {
+      "en": "Nathan",
+      "ru": "Нафан"
+     },
+     "refs": {
+      "en": "<a data-ref=\"2SA 5:14\">2 Sam 5:14</a> · <a data-ref=\"1CH 3:5\">1 Chr 3:5</a> · <a data-ref=\"LUK 3:31\">Luke 3:31</a>",
+      "ru": "<a data-ref=\"2SA 5:14\">2 Цар. 5:14</a> · <a data-ref=\"1CH 3:5\">1 Пар. 3:5</a> · <a data-ref=\"LUK 3:31\">Лк. 3:31</a>"
+     },
+     "text": {
+      "en": "Solomon’s full brother. Luke’s list runs through him.",
+      "ru": "Родной брат Соломона. Через него идёт родословие у Луки."
+     },
+     "at": [
+      262,
+      215
+     ]
+    },
+    {
+     "title": {
+      "en": "The temple hill",
+      "ru": "Храмовая гора"
+     },
+     "refs": {
+      "en": "<a data-ref=\"1KI 6:1\">1 Kgs 6:1</a> · <a data-ref=\"1KI 9:4-7\">1 Kgs 9:4–7</a>",
+      "ru": "<a data-ref=\"1KI 6:1\">3 Цар. 6:1</a> · <a data-ref=\"1KI 9:4-7\">3 Цар. 9:4–7</a>"
+     },
+     "text": {
+      "en": "The promise to Solomon’s throne was conditional: “if thou wilt walk before me”.",
+      "ru": "Обетование престолу Соломона было условным: «если ты будешь ходить пред лицем Моим»."
+     },
+     "at": [
+      130,
+      225
+     ]
+    }
+   ],
+   "columns": [
+    [
+     {
+      "en": "David took Uriah’s wife and had Uriah killed; the prophet Nathan said, “Thou art the man” (<a data-ref=\"2SA 12:7\">2 Sam 12:7</a>). David repented (<a data-ref=\"2SA 12:13\">2 Sam 12:13</a>), and the first child died. Afterward Bathsheba bore Solomon, and “the LORD loved him” (<a data-ref=\"2SA 12:24\">2 Sam 12:24</a>). Chronicles lists her four sons: Shimea, Shobab, Nathan and Solomon (<a data-ref=\"1CH 3:5\">1 Chr 3:5</a>).",
+      "ru": "Давид взял жену Урии и погубил Урию; пророк Нафан сказал: «Ты — тот человек» (<a data-ref=\"2SA 12:7\">2 Цар. 12:7</a>). Давид раскаялся (<a data-ref=\"2SA 12:13\">2 Цар. 12:13</a>), а первый ребёнок умер. Затем Вирсавия родила Соломона, «и Господь возлюбил его» (<a data-ref=\"2SA 12:24\">2 Цар. 12:24</a>). Паралипоменон называет четырёх её сыновей: Шима, Шовав, Нафан и Соломон (<a data-ref=\"1CH 3:5\">1 Пар. 3:5</a>)."
+     }
+    ],
+    [
+     {
+      "en": "From here to Joseph the lists share only two names, Shealtiel and Zerubbabel. Matthew’s line is the line of the throne (<a data-ref=\"MAT 1:6-11\">Matt 1:6–11</a>). Luke’s is a line of private men (<a data-ref=\"LUK 3:27-31\">Luke 3:27–31</a>); the Old Testament knows it only as “the family of the house of Nathan” (<a data-ref=\"ZEC 12:12\">Zech 12:12</a>).",
+      "ru": "Отсюда до Иосифа в списках только два общих имени: Салафииль и Зоровавель. Линия Матфея — линия престола (<a data-ref=\"MAT 1:6-11\">Мф. 1:6–11</a>). Линия Луки — линия частных людей (<a data-ref=\"LUK 3:27-31\">Лк. 3:27–31</a>); Ветхий Завет знает её только как «племя дома Нафанова» (<a data-ref=\"ZEC 12:12\">Зах. 12:12</a>)."
+     }
+    ]
+   ],
+   "white": [
+    {
+     "en": "She does not excuse the king: “David had committed a grievous sin, toward both Uriah and Bathsheba, and he keenly felt this. But infinitely greater was his sin against God” <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"71\">PP ch. 71</a>. Bathsheba, “the mother of Solomon”, helped secure his succession <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"73\">PP ch. 73</a>. Solomon “had been called Jedidiah”, yet “his life was darkened by apostasy” <span class=\"cite-ref\">PK 51</span>. No comment on Nathan the son of David was found.",
+     "ru": "Она не оправдывает царя: Давид тяжко согрешил и против Урии, и против Вирсавии, и остро это чувствовал; но несравненно больше был его грех против Бога <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"71\">PP, гл. 71</a>. Вирсавия, мать Соломона, помогла утвердить его на престоле <a class=\"cite-ref\" data-work=\"patriarchs-and-prophets\" data-part=\"73\">PP, гл. 73</a>. Соломон был назван Иедидиа, однако его жизнь омрачило отступничество <span class=\"cite-ref\">PK 51</span>. О Нафане, сыне Давида, комментария не найдено."
+    }
+   ],
+   "people": [
+    "bathsheba",
+    "solomon",
+    "luke-35"
+   ]
+  },
+  {
+   "id": "kings",
+   "title": {
+    "en": "The kings of Judah: a lamp kept burning",
+    "ru": "Цари Иудеи: неугасающий светильник"
+   },
+   "short": {
+    "en": "The kings",
+    "ru": "Цари"
+   },
+   "chapter": {
+    "en": "1 Kings 12 – 2 Kings 23",
+    "ru": "3 Царств 12 – 4 Царств 23"
+   },
+   "verse": "2CH 21:7",
+   "level": "detail",
+   "summary": {
+    "en": "Good kings and wicked ones, father to son for four centuries. Matthew lists fourteen from Solomon to Jeconiah and passes over four.",
+    "ru": "Добрые и нечестивые цари, от отца к сыну четыре столетия. Матфей называет четырнадцать от Соломона до Иехонии и четверых пропускает."
+   },
+   "where": {
+    "en": "Jerusalem.",
+    "ru": "Иерусалим."
+   },
+   "picture": {
+    "en": "The boy-king Joash crowned in the temple court by the priest Jehoiada, guards around him; a lamp burns in the temple door.",
+    "ru": "Юного царя Иоаса венчает на царство во дворе храма священник Иодай, вокруг стража; в дверях храма горит светильник."
+   },
+   "prompt": "A seven-year-old boy in a small royal robe standing by a bronze pillar in the court of Solomon’s temple while an old high priest in white linen and blue ephod places a gold crown on his head and hands him a scroll; armed Levite guards with spears and shields encircle them; people rejoicing; through the tall temple doors a golden lampstand burns; bright morning.",
+   "image": {
+    "src": "img/lineage/kings.webp",
+    "thumb": "img/lineage/kings-thumb.webp",
+    "width": 1600,
+    "height": 995
+   },
+   "parts": [
+    {
+     "title": {
+      "en": "The crown",
+      "ru": "Венец"
+     },
+     "refs": {
+      "en": "<a data-ref=\"1KI 12:16-19\">1 Kgs 12:16–19</a> · <a data-ref=\"2CH 21:7\">2 Chr 21:7</a>",
+      "ru": "<a data-ref=\"1KI 12:16-19\">3 Цар. 12:16–19</a> · <a data-ref=\"2CH 21:7\">2 Пар. 21:7</a>"
+     },
+     "text": {
+      "en": "Rehoboam lost ten tribes, but David’s house kept Judah: God had promised “to give a light to him and to his sons for ever”.",
+      "ru": "Ровоам потерял десять колен, но дом Давида сохранил Иудею: Бог обещал «дать ему светильник и сыновьям его на все времена»."
+     },
+     "at": [
+      283,
+      158
+     ]
+    },
+    {
+     "title": {
+      "en": "Joash, the hidden child",
+      "ru": "Иоас, спрятанный ребёнок"
+     },
+     "refs": {
+      "en": "<a data-ref=\"2KI 11:1-3\">2 Kgs 11:1–3</a> · <a data-ref=\"2KI 11:12\">2 Kgs 11:12</a>",
+      "ru": "<a data-ref=\"2KI 11:1-3\">4 Цар. 11:1–3</a> · <a data-ref=\"2KI 11:12\">4 Цар. 11:12</a>"
+     },
+     "text": {
+      "en": "Athaliah killed the royal family; one infant was hidden six years in the temple. The line hung on him.",
+      "ru": "Гофолия истребила царский род; одного младенца шесть лет скрывали в храме. На нём держалась вся линия."
+     },
+     "at": [
+      285,
+      270
+     ]
+    },
+    {
+     "title": {
+      "en": "The scroll",
+      "ru": "Свиток"
+     },
+     "refs": {
+      "en": "<a data-ref=\"2KI 22:8-11\">2 Kgs 22:8–11</a> · <a data-ref=\"2KI 23:25\">2 Kgs 23:25</a>",
+      "ru": "<a data-ref=\"2KI 22:8-11\">4 Цар. 22:8–11</a> · <a data-ref=\"2KI 23:25\">4 Цар. 23:25</a>"
+     },
+     "text": {
+      "en": "In Josiah’s reign the book of the law was found, and king and people renewed the covenant.",
+      "ru": "При Иосии была найдена книга закона, и царь с народом возобновили завет."
+     },
+     "at": [
+      335,
+      222
+     ]
+    },
+    {
+     "title": {
+      "en": "The lamp",
+      "ru": "Светильник"
+     },
+     "refs": {
+      "en": "<a data-ref=\"2KI 18:5-7\">2 Kgs 18:5–7</a> · <a data-ref=\"2KI 20:5-6\">2 Kgs 20:5–6</a> · <a data-ref=\"2CH 33:12-13\">2 Chr 33:12–13</a>",
+      "ru": "<a data-ref=\"2KI 18:5-7\">4 Цар. 18:5–7</a> · <a data-ref=\"2KI 20:5-6\">4 Цар. 20:5–6</a> · <a data-ref=\"2CH 33:12-13\">2 Пар. 33:12–13</a>"
+     },
+     "text": {
+      "en": "Hezekiah trusted the LORD and was healed; his son Manasseh did worse than the heathen, yet was heard when he humbled himself.",
+      "ru": "Езекия уповал на Господа и был исцелён; его сын Манассия поступал хуже язычников, но был услышан, когда смирился."
+     },
+     "at": [
+      322,
+      128
+     ]
+    }
+   ],
+   "columns": [
+    [
+     {
+      "en": "The kings are judged one by one in Kings and Chronicles: Asa, Jehoshaphat, Hezekiah and Josiah “did that which was right”; Joram, Ahaz, Manasseh and Amon did evil. Chronicles gives the whole succession in a few verses (<a data-ref=\"1CH 3:10-16\">1 Chr 3:10–16</a>).",
+      "ru": "Каждому царю дана оценка в книгах Царств и Паралипоменон: Аса, Иосафат, Езекия и Иосия делали «угодное в очах Господних»; Иорам, Ахаз, Манассия и Амон делали злое. Паралипоменон даёт всю преемственность в нескольких стихах (<a data-ref=\"1CH 3:10-16\">1 Пар. 3:10–16</a>)."
+     }
+    ],
+    [
+     {
+      "en": "<a data-ref=\"MAT 1:7-11\">Matt 1:7–11</a>. After Joram, Matthew goes straight to Uzziah (“Ozias”), passing over Ahaziah, Joash and Amaziah (<a data-ref=\"1CH 3:11-12\">1 Chr 3:11–12</a>); these three descend from the marriage with Athaliah, daughter of Ahab, which may be why they are left out. In the King James text Jehoiakim is also absent between Josiah and Jeconiah. “Begat” here means “was the ancestor of”, as “son” can mean “descendant” (<a data-ref=\"MAT 1:1\">Matt 1:1</a>).",
+      "ru": "<a data-ref=\"MAT 1:7-11\">Мф. 1:7–11</a>. После Иорама Матфей сразу называет Озию, пропуская Охозию, Иоаса и Амасию (<a data-ref=\"1CH 3:11-12\">1 Пар. 3:11–12</a>); эти трое происходят от брака с Гофолией, дочерью Ахава, и, возможно, поэтому опущены. Иоаким между Иосией и Иехонией в Синодальном тексте назван, а в древнейших рукописях его нет. «Родил» здесь значит «был предком», как и «сын» может значить «потомок» (<a data-ref=\"MAT 1:1\">Мф. 1:1</a>)."
+     }
+    ]
+   ],
+   "white": [
+    {
+     "en": "When Athaliah struck, “all the descendants of David who were eligible to the throne were destroyed, save one, a babe named Joash” <span class=\"cite-ref\">PK 215</span>. Christ accepted the working of the law of heredity: “What these results were is shown in the history of His earthly ancestors” <span class=\"cite-ref\">DA 49</span>. The kings at length: Rehoboam <span class=\"cite-ref\">PK 87–98</span>, Hezekiah <span class=\"cite-ref\">PK 331–339</span>, Manasseh and Josiah <span class=\"cite-ref\">PK 381–391</span>, the book of the law <span class=\"cite-ref\">PK 392–406</span>.",
+     "ru": "Когда Гофолия нанесла удар, были истреблены все потомки Давида, имевшие право на престол, кроме одного — младенца по имени Иоас <span class=\"cite-ref\">PK 215</span>. Христос принял на Себя действие закона наследственности; каким оно было, показывает история Его земных предков <span class=\"cite-ref\">DA 49</span>. О царях подробно: Ровоам <span class=\"cite-ref\">PK 87–98</span>, Езекия <span class=\"cite-ref\">PK 331–339</span>, Манассия и Иосия <span class=\"cite-ref\">PK 381–391</span>, книга закона <span class=\"cite-ref\">PK 392–406</span>."
+    }
+   ],
+   "people": [
+    "rehoboam",
+    "joram",
+    "joash",
+    "hezekiah",
+    "manasseh",
+    "josiah"
+   ]
+  },
+  {
+   "id": "jeconiah",
+   "title": {
+    "en": "Jeconiah: the carrying away to Babylon",
+    "ru": "Иехония: переселение в Вавилон"
+   },
+   "short": {
+    "en": "Jeconiah",
+    "ru": "Иехония"
+   },
+   "chapter": {
+    "en": "2 Kings 24–25; Jeremiah 22",
+    "ru": "4 Царств 24–25; Иеремия 22"
+   },
+   "verse": "2KI 24:15",
+   "level": "brief",
+   "summary": {
+    "en": "The throne of David falls. Matthew makes the exile the hinge of his whole list.",
+    "ru": "Престол Давида падает. Матфей делает плен поворотной точкой всего своего родословия."
+   },
+   "where": {
+    "en": "Jerusalem; Babylon (<a data-ref=\"2KI 24:10-16\">2 Kgs 24:10–16</a>).",
+    "ru": "Иерусалим; Вавилон (<a data-ref=\"2KI 24:10-16\">4 Цар. 24:10–16</a>)."
+   },
+   "picture": {
+    "en": "The young king Jeconiah led out of Jerusalem’s gate in chains among captives, with Babylonian soldiers and the temple treasures on carts.",
+    "ru": "Юного царя Иехонию в оковах выводят из ворот Иерусалима среди пленных; вавилонские воины, на повозках сокровища храма."
+   },
+   "prompt": "A young Judean king of about eighteen in a torn royal robe, wrists bound with bronze chains, walking out of a stone city gate at the head of a long column of captives — his mother, officials, craftsmen and smiths — guarded by Babylonian soldiers in conical helmets; ox-carts loaded with golden temple vessels; the walls of Jerusalem and the temple behind under a heavy sky.",
+   "image": {
+    "src": "img/lineage/jeconiah.webp",
+    "thumb": "img/lineage/jeconiah-thumb.webp",
+    "width": 1600,
+    "height": 995
+   },
+   "parts": [
+    {
+     "title": {
+      "en": "The captive king",
+      "ru": "Пленный царь"
+     },
+     "refs": {
+      "en": "<a data-ref=\"2KI 24:8-12\">2 Kgs 24:8–12</a>",
+      "ru": "<a data-ref=\"2KI 24:8-12\">4 Цар. 24:8–12</a>"
+     },
+     "text": {
+      "en": "He was eighteen and had reigned three months when he surrendered to Nebuchadnezzar.",
+      "ru": "Ему было восемнадцать, и он царствовал три месяца, когда сдался Навуходоносору."
+     },
+     "at": [
+      215,
+      245
+     ]
+    },
+    {
+     "title": {
+      "en": "His mother and the captives",
+      "ru": "Его мать и пленные"
+     },
+     "refs": {
+      "en": "<a data-ref=\"2KI 24:14-16\">2 Kgs 24:14–16</a> · <a data-ref=\"MAT 1:11\">Matt 1:11</a>",
+      "ru": "<a data-ref=\"2KI 24:14-16\">4 Цар. 24:14–16</a> · <a data-ref=\"MAT 1:11\">Мф. 1:11</a>"
+     },
+     "text": {
+      "en": "Ten thousand were taken, with the craftsmen and smiths. Matthew: “Jechonias and his brethren”.",
+      "ru": "Увели десять тысяч, с плотниками и кузнецами. У Матфея: «Иехонию и братьев его»."
+     },
+     "at": [
+      282,
+      250
+     ]
+    },
+    {
+     "title": {
+      "en": "The temple vessels",
+      "ru": "Сосуды храма"
+     },
+     "refs": {
+      "en": "<a data-ref=\"2KI 24:13\">2 Kgs 24:13</a>",
+      "ru": "<a data-ref=\"2KI 24:13\">4 Цар. 24:13</a>"
+     },
+     "text": {
+      "en": "The treasures of the house of the LORD went with him.",
+      "ru": "Сокровища дома Господня ушли вместе с ним."
+     },
+     "at": [
+      540,
+      225
+     ]
+    },
+    {
+     "title": {
+      "en": "The gate behind him",
+      "ru": "Ворота позади"
+     },
+     "refs": {
+      "en": "<a data-ref=\"JER 22:24-30\">Jer 22:24–30</a> · <a data-ref=\"2KI 25:27-30\">2 Kgs 25:27–30</a>",
+      "ru": "<a data-ref=\"JER 22:24-30\">Иер. 22:24–30</a> · <a data-ref=\"2KI 25:27-30\">4 Цар. 25:27–30</a>"
+     },
+     "text": {
+      "en": "Jeremiah: no man of his seed would prosper “sitting upon the throne of David”. Thirty-seven years later he was freed and ate at the king of Babylon’s table.",
+      "ru": "Иеремия: никто из его потомков не будет «сидеть на престоле Давидовом». Через тридцать семь лет его освободили, и он ел за столом царя Вавилонского."
+     },
+     "at": [
+      110,
+      135
+     ]
+    }
+   ],
+   "columns": [
+    [
+     {
+      "en": "Jeconiah is also called Jehoiachin and Coniah. His uncle Zedekiah reigned eleven years more, until Jerusalem was burned (<a data-ref=\"2KI 25:1-9\">2 Kgs 25:1–9</a>). In Babylon Jeconiah had sons, Shealtiel among them (<a data-ref=\"1CH 3:17-18\">1 Chr 3:17–18</a>).",
+      "ru": "Иехония назван также Иоахином. Его дядя Седекия царствовал ещё одиннадцать лет, пока Иерусалим не был сожжён (<a data-ref=\"2KI 25:1-9\">4 Цар. 25:1–9</a>). В Вавилоне у Иехонии были сыновья, среди них Салафииль (<a data-ref=\"1CH 3:17-18\">1 Пар. 3:17–18</a>)."
+     }
+    ],
+    [
+     {
+      "en": "Matthew counts to and from this point: fourteen generations “until the carrying away into Babylon”, and fourteen after it (<a data-ref=\"MAT 1:11-12\">Matt 1:11–12</a> · <a data-ref=\"MAT 1:17\">Matt 1:17</a>). Jeremiah’s word that no descendant of Jeconiah would prosper on David’s throne (<a data-ref=\"JER 22:30\">Jer 22:30</a>) is often set beside the virgin birth: Jesus was heir to the throne through Joseph, but not Joseph’s son by blood. Others point to <a data-ref=\"HAG 2:23\">Hag 2:23</a>, where God calls Jeconiah’s grandson Zerubbabel His “signet”, the very image used in the judgment (<a data-ref=\"JER 22:24\">Jer 22:24</a>).",
+      "ru": "Матфей ведёт счёт до этой точки и от неё: четырнадцать родов «до переселения в Вавилон» и четырнадцать после (<a data-ref=\"MAT 1:11-12\">Мф. 1:11–12</a> · <a data-ref=\"MAT 1:17\">Мф. 1:17</a>). Слово Иеремии о том, что ни один потомок Иехонии не будет благоденствовать на престоле Давида (<a data-ref=\"JER 22:30\">Иер. 22:30</a>), часто сопоставляют с рождением от Девы: Иисус был наследником престола через Иосифа, но не был его сыном по крови. Другие указывают на <a data-ref=\"HAG 2:23\">Агг. 2:23</a>, где Бог называет внука Иехонии, Зоровавеля, Своей «печатью» — тем самым образом, что и в приговоре (<a data-ref=\"JER 22:24\">Иер. 22:24</a>)."
+     }
+    ]
+   ],
+   "white": [
+    {
+     "en": "“Jehoiachin [also known as Jeconiah, and Coniah], the son of Jehoiakim, occupied the throne only three months and ten days, when he surrendered to the Chaldean armies” <span class=\"cite-ref\">PK 438</span>. Jehoiakim, Jehoiachin and Zedekiah were each in turn to become vassals of Babylon and to rebel <span class=\"cite-ref\">PK 422–423</span>. No comment on Jeremiah 22:30 and the genealogy was found.",
+     "ru": "Иехония, сын Иоакима, занимал престол только три месяца и десять дней, а затем сдался халдейскому войску <span class=\"cite-ref\">PK 438</span>. Иоаким, Иехония и Седекия один за другим становились данниками Вавилона и восставали <span class=\"cite-ref\">PK 422–423</span>. О связи Иер. 22:30 с родословием комментария не найдено."
+    }
+   ],
+   "people": [
+    "josiah",
+    "jehoiakim",
+    "jeconiah"
+   ]
+  },
+  {
+   "id": "zerubbabel",
+   "title": {
+    "en": "Shealtiel and Zerubbabel: where the lists meet",
+    "ru": "Салафииль и Зоровавель: где родословия сходятся"
+   },
+   "short": {
+    "en": "Zerubbabel",
+    "ru": "Зоровавель"
+   },
+   "chapter": {
+    "en": "Ezra 1–6; Haggai 2",
+    "ru": "Ездра 1–6; Аггей 2"
+   },
+   "verse": "HAG 2:23",
+   "level": "detail",
+   "summary": {
+    "en": "A prince of David’s house with no throne leads the exiles home and rebuilds the temple. Both lists name him and his father.",
+    "ru": "Князь из дома Давида, не имеющий престола, ведёт пленников домой и восстанавливает храм. Оба родословия называют его и его отца."
+   },
+   "where": {
+    "en": "From Babylon to Jerusalem (<a data-ref=\"EZR 2:1-2\">Ezra 2:1–2</a>).",
+    "ru": "Из Вавилона в Иерусалим (<a data-ref=\"EZR 2:1-2\">Езд. 2:1–2</a>)."
+   },
+   "picture": {
+    "en": "Zerubbabel, plumb line in hand, by the new foundation of the temple in ruined Jerusalem; the priest Joshua at the altar; old men weeping, young men shouting.",
+    "ru": "Зоровавель с отвесом в руке у нового основания храма в разрушенном Иерусалиме; священник Иисус у жертвенника; старики плачут, молодые восклицают."
+   },
+   "prompt": "A Jewish governor in Persian-period dress holding a plumb line, standing on freshly laid great foundation stones amid the overgrown ruins of Jerusalem; beside him a high priest in white linen at a rebuilt stone altar with rising smoke; priests with silver trumpets and Levites with cymbals; old men weeping while young men shout for joy; broken city walls and hills beyond; a signet ring visible on the governor’s hand.",
+   "image": {
+    "src": "img/lineage/zerubbabel.webp",
+    "thumb": "img/lineage/zerubbabel-thumb.webp",
+    "width": 1600,
+    "height": 995
+   },
+   "parts": [
+    {
+     "title": {
+      "en": "The governor",
+      "ru": "Правитель"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EZR 2:1-2\">Ezra 2:1–2</a> · <a data-ref=\"HAG 1:1\">Hag 1:1</a>",
+      "ru": "<a data-ref=\"EZR 2:1-2\">Езд. 2:1–2</a> · <a data-ref=\"HAG 1:1\">Агг. 1:1</a>"
+     },
+     "text": {
+      "en": "“Zerubbabel the son of Shealtiel, governor of Judah”, with Joshua the high priest.",
+      "ru": "Зоровавель, сын Салафиилев, правитель Иудеи, и с ним великий иерей Иисус."
+     },
+     "at": [
+      160,
+      185
+     ]
+    },
+    {
+     "title": {
+      "en": "The altar and the foundation",
+      "ru": "Жертвенник и основание"
+     },
+     "refs": {
+      "en": "<a data-ref=\"EZR 3:2\">Ezra 3:2</a> · <a data-ref=\"EZR 3:10-13\">Ezra 3:10–13</a>",
+      "ru": "<a data-ref=\"EZR 3:2\">Езд. 3:2</a> · <a data-ref=\"EZR 3:10-13\">Езд. 3:10–13</a>"
+     },
+     "text": {
+      "en": "First the altar, then the foundation, to weeping and shouting together.",
+      "ru": "Сначала жертвенник, потом основание — под плач и радостные возгласы."
+     },
+     "at": [
+      305,
+      208
+     ]
+    },
+    {
+     "title": {
+      "en": "The plumb line",
+      "ru": "Отвес"
+     },
+     "refs": {
+      "en": "<a data-ref=\"ZEC 4:6-10\">Zech 4:6–10</a>",
+      "ru": "<a data-ref=\"ZEC 4:6-10\">Зах. 4:6–10</a>"
+     },
+     "text": {
+      "en": "“Not by might, nor by power, but by my spirit.” His hands began the house and would finish it.",
+      "ru": "«Не воинством и не силою, но Духом Моим». Его руки положили основание дому и окончат его."
+     },
+     "at": [
+      203,
+      268
+     ]
+    },
+    {
+     "title": {
+      "en": "The signet",
+      "ru": "Печать"
+     },
+     "refs": {
+      "en": "<a data-ref=\"HAG 2:23\">Hag 2:23</a> · <a data-ref=\"JER 22:24\">Jer 22:24</a>",
+      "ru": "<a data-ref=\"HAG 2:23\">Агг. 2:23</a> · <a data-ref=\"JER 22:24\">Иер. 22:24</a>"
+     },
+     "text": {
+      "en": "God would “make thee as a signet: for I have chosen thee”.",
+      "ru": "«Буду держать тебя как печать, ибо Я избрал тебя»."
+     },
+     "at": [
+      118,
+      92
+     ]
+    }
+   ],
+   "columns": [
+    [
+     {
+      "en": "Cyrus let the exiles go in 538 BC (<a data-ref=\"EZR 1:1-4\">Ezra 1:1–4</a>). Zerubbabel never wore a crown; Judah was a Persian province. Chronicles lists his children: Meshullam, Hananiah, their sister Shelomith and five more (<a data-ref=\"1CH 3:19-20\">1 Chr 3:19–20</a>).",
+      "ru": "Кир отпустил пленников в 538 г. до н. э. (<a data-ref=\"EZR 1:1-4\">Езд. 1:1–4</a>). Зоровавель не носил венца: Иудея была персидской областью. Паралипоменон перечисляет его детей: Мешуллам, Ханания, их сестра Шеломиф и ещё пятеро (<a data-ref=\"1CH 3:19-20\">1 Пар. 3:19–20</a>)."
+     }
+    ],
+    [
+     {
+      "en": "Matthew: “Jechonias begat Salathiel; and Salathiel begat Zorobabel” (<a data-ref=\"MAT 1:12\">Matt 1:12</a>). Luke: “Zorobabel, which was the son of Salathiel, which was the son of Neri” (<a data-ref=\"LUK 3:27\">Luke 3:27</a>). So Shealtiel has two fathers in the lists, and in the Hebrew of <a data-ref=\"1CH 3:19\">1 Chr 3:19</a> Zerubbabel is the son of Pedaiah, Shealtiel’s brother. A childless man’s heir, or a brother raising a son to the dead (<a data-ref=\"DEU 25:5-6\">Deut 25:5–6</a>), would explain both. After Zerubbabel the lists part again: Abiud in Matthew, Rhesa in Luke; neither name is among his children in Chronicles.",
+      "ru": "Матфей: «Иехония родил Салафииля; Салафииль родил Зоровавеля» (<a data-ref=\"MAT 1:12\">Мф. 1:12</a>). Лука: «Зоровавелев, Салафиилев, Нириев» (<a data-ref=\"LUK 3:27\">Лк. 3:27</a>). Итак, у Салафииля в списках два отца, а в <a data-ref=\"1CH 3:19\">1 Пар. 3:19</a> Зоровавель — сын Федаии, брата Салафииля. Наследник бездетного человека или брат, восстановивший семя умершему (<a data-ref=\"DEU 25:5-6\">Втор. 25:5–6</a>), объяснили бы и то и другое. После Зоровавеля списки снова расходятся: Авиуд у Матфея, Рисай у Луки; ни одного из этих имён нет среди его детей в Паралипоменон."
+     }
+    ]
+   ],
+   "white": [
+    {
+     "en": "Cyrus placed the responsibility of governor on Zerubbabel, “a descendant of King David” <span class=\"cite-ref\">PK 559</span>. Of Haggai’s promise of the signet: “Now the governor of Israel could see the meaning of the providence that had led him through discouragement and perplexity” <span class=\"cite-ref\">PK 577</span>. Zechariah’s message to him: <span class=\"cite-ref\">PK 593–597</span>.",
+     "ru": "Кир возложил обязанности правителя на Зоровавеля, потомка царя Давида <span class=\"cite-ref\">PK 559</span>. Об обетовании Аггея о печати: теперь правитель Израиля мог понять смысл провидения, которое вело его через уныние и недоумение <span class=\"cite-ref\">PK 577</span>. Весть Захарии к нему: <span class=\"cite-ref\">PK 593–597</span>."
+    }
+   ],
+   "people": [
+    "luke-54",
+    "shealtiel",
+    "zerubbabel",
+    "mat-abiud",
+    "luke-57"
+   ]
+  },
+  {
+   "id": "joseph-mary",
+   "title": {
+    "en": "Joseph and Mary: the house of David in Nazareth",
+    "ru": "Иосиф и Мария: дом Давида в Назарете"
+   },
+   "short": {
+    "en": "Joseph and Mary",
+    "ru": "Иосиф и Мария"
+   },
+   "chapter": {
+    "en": "Matthew 1; Luke 1–2",
+    "ru": "Матфея 1; Луки 1–2"
+   },
+   "verse": "LUK 1:32",
+   "level": "detail",
+   "summary": {
+    "en": "The royal family, six centuries after the throne fell: a carpenter and his betrothed in a village of Galilee.",
+    "ru": "Царская семья через шесть столетий после падения престола: плотник и его обручённая в галилейском селении."
+   },
+   "where": {
+    "en": "Nazareth in Galilee; Bethlehem in Judea (<a data-ref=\"LUK 1:26-27\">Luke 1:26–27</a> · <a data-ref=\"LUK 2:4-5\">Luke 2:4–5</a>).",
+    "ru": "Назарет в Галилее; Вифлеем в Иудее (<a data-ref=\"LUK 1:26-27\">Лк. 1:26–27</a> · <a data-ref=\"LUK 2:4-5\">Лк. 2:4–5</a>)."
+   },
+   "picture": {
+    "en": "Joseph leading a donkey that carries Mary along the hill road toward Bethlehem at evening; his carpenter’s tools in the saddle-bag.",
+    "ru": "Иосиф ведёт осла, на котором едет Мария, по горной дороге к Вифлеему вечером; в суме его плотницкие инструменты."
+   },
+   "prompt": "A working man of about thirty in a rough tunic and cloak leading a donkey by its halter along a stony hill road at dusk; on the donkey rides a young pregnant woman in a blue-grey mantle; a saddle-bag shows a wooden mallet and saw; ahead on a ridge the lamp-lit stone houses of Bethlehem; terraced olive groves and the first stars; quiet, weary, expectant.",
+   "image": {
+    "src": "img/lineage/joseph-mary.webp",
+    "thumb": "img/lineage/joseph-mary-thumb.webp",
+    "width": 1600,
+    "height": 995
+   },
+   "parts": [
+    {
+     "title": {
+      "en": "Mary",
+      "ru": "Мария"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LUK 1:26-35\">Luke 1:26–35</a>",
+      "ru": "<a data-ref=\"LUK 1:26-35\">Лк. 1:26–35</a>"
+     },
+     "text": {
+      "en": "Gabriel: her Son would be given “the throne of his father David”.",
+      "ru": "Гавриил: её Сыну будет дан «престол Давида, отца Его»."
+     },
+     "at": [
+      385,
+      150
+     ]
+    },
+    {
+     "title": {
+      "en": "Joseph, “thou son of David”",
+      "ru": "Иосиф, «сын Давидов»"
+     },
+     "refs": {
+      "en": "<a data-ref=\"MAT 1:18-25\">Matt 1:18–25</a>",
+      "ru": "<a data-ref=\"MAT 1:18-25\">Мф. 1:18–25</a>"
+     },
+     "text": {
+      "en": "So the angel addressed him. He took Mary as his wife and named the child Jesus, making Him his heir.",
+      "ru": "Так обратился к нему ангел. Он принял Марию как жену и нарёк Младенцу имя Иисус, сделав Его своим наследником."
+     },
+     "at": [
+      220,
+      215
+     ]
+    },
+    {
+     "title": {
+      "en": "The carpenter’s tools",
+      "ru": "Плотницкие инструменты"
+     },
+     "refs": {
+      "en": "<a data-ref=\"MAT 13:55\">Matt 13:55</a> · <a data-ref=\"MRK 6:3\">Mark 6:3</a>",
+      "ru": "<a data-ref=\"MAT 13:55\">Мф. 13:55</a> · <a data-ref=\"MRK 6:3\">Мк. 6:3</a>"
+     },
+     "text": {
+      "en": "The heir of David’s house lived by his trade.",
+      "ru": "Наследник дома Давида жил своим ремеслом."
+     },
+     "at": [
+      425,
+      212
+     ]
+    },
+    {
+     "title": {
+      "en": "The road to Bethlehem",
+      "ru": "Дорога в Вифлеем"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LUK 2:1-5\">Luke 2:1–5</a> · <a data-ref=\"MIC 5:2\">Mic 5:2</a>",
+      "ru": "<a data-ref=\"LUK 2:1-5\">Лк. 2:1–5</a> · <a data-ref=\"MIC 5:2\">Мих. 5:2</a>"
+     },
+     "text": {
+      "en": "He went to be enrolled “because he was of the house and lineage of David”.",
+      "ru": "Он пошёл записаться, «потому что он был из дома и рода Давидова»."
+     },
+     "at": [
+      505,
+      68
+     ]
+    }
+   ],
+   "columns": [
+    [
+     {
+      "en": "Mary was betrothed to Joseph when the angel came to her (<a data-ref=\"LUK 1:27\">Luke 1:27</a>). Her kinswoman Elisabeth was “of the daughters of Aaron” (<a data-ref=\"LUK 1:5\">Luke 1:5</a> · <a data-ref=\"LUK 1:36\">Luke 1:36</a>). The Gospels do not name Mary’s parents.",
+      "ru": "Мария была обручена Иосифу, когда к ней пришёл ангел (<a data-ref=\"LUK 1:27\">Лк. 1:27</a>). Её родственница Елисавета была «из рода Ааронова» (<a data-ref=\"LUK 1:5\">Лк. 1:5</a> · <a data-ref=\"LUK 1:36\">Лк. 1:36</a>). Евангелия не называют родителей Марии."
+     }
+    ],
+    [
+     {
+      "en": "Both lists arrive at Joseph, by different fathers: “Jacob begat Joseph” (<a data-ref=\"MAT 1:16\">Matt 1:16</a>); “Joseph, which was the son of Heli” (<a data-ref=\"LUK 3:23\">Luke 3:23</a>). Both are careful about Jesus: Matthew changes from “begat” to “Mary, of whom was born Jesus”, and Luke writes “as was supposed”. How Joseph can have two fathers is taken up under “Why two lists?” below.",
+      "ru": "Оба родословия приходят к Иосифу, но через разных отцов: «Иаков родил Иосифа» (<a data-ref=\"MAT 1:16\">Мф. 1:16</a>); «Иосифов, Илиев» (<a data-ref=\"LUK 3:23\">Лк. 3:23</a>). Оба осторожны в словах об Иисусе: Матфей вместо «родил» пишет «Марии, от Которой родился Иисус», а Лука — «как думали». Как у Иосифа может быть два отца, рассмотрено ниже, в разделе «Почему два родословия?»."
+     }
+    ]
+   ],
+   "white": [
+    {
+     "en": "Of Mary on the road to Bethlehem: “She is of the lineage of David, and the Son of David must be born in David’s city”; yet “in the city of their royal line, Joseph and Mary are unrecognized and unhonored” <span class=\"cite-ref\">DA 44</span>. Returning from Egypt, Joseph, “regarding Jesus as the heir of David’s throne”, wished to settle in Bethlehem <span class=\"cite-ref\">DA 66</span>. She does not discuss why the two lists differ.",
+     "ru": "О Марии на пути в Вифлеем: она из рода Давида, и Сын Давидов должен родиться в городе Давида; но в городе их царского рода Иосиф и Мария не узнаны и не почтены <span class=\"cite-ref\">DA 44</span>. Возвращаясь из Египта, Иосиф, считая Иисуса наследником престола Давида, хотел поселиться в Вифлееме <span class=\"cite-ref\">DA 66</span>. Почему родословия различаются, она не рассматривает."
+    }
+   ],
+   "people": [
+    "mat-jacob",
+    "luke-74",
+    "joseph",
+    "mary"
+   ]
+  },
+  {
+   "id": "jesus",
+   "title": {
+    "en": "Jesus Christ: Son of David, Son of Abraham, Son of God",
+    "ru": "Иисус Христос: Сын Давидов, Сын Авраамов, Сын Божий"
+   },
+   "short": {
+    "en": "Jesus Christ",
+    "ru": "Иисус Христос"
+   },
+   "chapter": {
+    "en": "Matthew 1–2; Luke 2",
+    "ru": "Матфея 1–2; Луки 2"
+   },
+   "verse": "MAT 1:1",
+   "level": "detail",
+   "summary": {
+    "en": "The name every other name on the tree leads to.",
+    "ru": "Имя, к которому ведут все остальные имена родословия."
+   },
+   "where": {
+    "en": "Bethlehem of Judea, the city of David (<a data-ref=\"LUK 2:4-7\">Luke 2:4–7</a> · <a data-ref=\"MAT 2:1-6\">Matt 2:1–6</a>).",
+    "ru": "Вифлеем Иудейский, город Давидов (<a data-ref=\"LUK 2:4-7\">Лк. 2:4–7</a> · <a data-ref=\"MAT 2:1-6\">Мф. 2:1–6</a>)."
+   },
+   "picture": {
+    "en": "The newborn Jesus in a manger in a stable at Bethlehem, Mary and Joseph beside Him, shepherds at the door, a star above.",
+    "ru": "Новорождённый Иисус в яслях в вифлеемском хлеву; рядом Мария и Иосиф, у входа пастухи, над ними звезда."
+   },
+   "prompt": "A newborn infant wrapped in strips of linen lying in a stone feeding trough filled with straw inside a simple cave stable at night; a young mother kneeling close and a bearded carpenter standing guard with a small oil lamp; three shepherds with staffs and a lamb kneeling at the entrance; an ox and a donkey in the shadows; through the opening the hill town of Bethlehem and one bright star.",
+   "image": {
+    "src": "img/lineage/jesus.webp",
+    "thumb": "img/lineage/jesus-thumb.webp",
+    "width": 1600,
+    "height": 995
+   },
+   "parts": [
+    {
+     "title": {
+      "en": "The child in the manger",
+      "ru": "Младенец в яслях"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LUK 2:6-7\">Luke 2:6–7</a> · <a data-ref=\"LUK 2:11\">Luke 2:11</a>",
+      "ru": "<a data-ref=\"LUK 2:6-7\">Лк. 2:6–7</a> · <a data-ref=\"LUK 2:11\">Лк. 2:11</a>"
+     },
+     "text": {
+      "en": "“Unto you is born this day in the city of David a Saviour, which is Christ the Lord.”",
+      "ru": "«Ныне родился вам в городе Давидовом Спаситель, Который есть Христос Господь»."
+     },
+     "at": [
+      370,
+      290
+     ]
+    },
+    {
+     "title": {
+      "en": "The shepherds: Son of David",
+      "ru": "Пастухи: Сын Давидов"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LUK 1:32-33\">Luke 1:32–33</a> · <a data-ref=\"ROM 1:3\">Rom 1:3</a> · <a data-ref=\"REV 22:16\">Rev 22:16</a>",
+      "ru": "<a data-ref=\"LUK 1:32-33\">Лк. 1:32–33</a> · <a data-ref=\"ROM 1:3\">Рим. 1:3</a> · <a data-ref=\"REV 22:16\">Откр. 22:16</a>"
+     },
+     "text": {
+      "en": "Born in the shepherd-king’s own town, heir to his throne.",
+      "ru": "Рождён в городе царя-пастуха, наследник его престола."
+     },
+     "at": [
+      120,
+      255
+     ]
+    },
+    {
+     "title": {
+      "en": "Bethlehem: Son of Abraham",
+      "ru": "Вифлеем: Сын Авраамов"
+     },
+     "refs": {
+      "en": "<a data-ref=\"MIC 5:2\">Mic 5:2</a> · <a data-ref=\"GAL 3:8\">Gal 3:8</a> · <a data-ref=\"GAL 3:16\">Gal 3:16</a>",
+      "ru": "<a data-ref=\"MIC 5:2\">Мих. 5:2</a> · <a data-ref=\"GAL 3:8\">Гал. 3:8</a> · <a data-ref=\"GAL 3:16\">Гал. 3:16</a>"
+     },
+     "text": {
+      "en": "The Seed in whom all nations are blessed; the ruler foretold from this small town.",
+      "ru": "Семя, в Котором благословляются все народы; Владыка, предсказанный из этого малого города."
+     },
+     "at": [
+      95,
+      125
+     ]
+    },
+    {
+     "title": {
+      "en": "The star: Son of God",
+      "ru": "Звезда: Сын Божий"
+     },
+     "refs": {
+      "en": "<a data-ref=\"LUK 3:38\">Luke 3:38</a> · <a data-ref=\"LUK 1:35\">Luke 1:35</a> · <a data-ref=\"MAT 22:41-45\">Matt 22:41–45</a>",
+      "ru": "<a data-ref=\"LUK 3:38\">Лк. 3:38</a> · <a data-ref=\"LUK 1:35\">Лк. 1:35</a> · <a data-ref=\"MAT 22:41-45\">Мф. 22:41–45</a>"
+     },
+     "text": {
+      "en": "Luke’s list ends in God. Jesus asked how David’s son could be David’s Lord.",
+      "ru": "Родословие у Луки заканчивается Богом. Иисус спросил, как сын Давида может быть Господом Давида."
+     },
+     "at": [
+      168,
+      60
+     ]
+    }
+   ],
+   "columns": [
+    [
+     {
+      "en": "The promises narrow step by step: the Seed of the woman (<a data-ref=\"GEN 3:15\">Gen 3:15</a>); of Shem (<a data-ref=\"GEN 9:26\">Gen 9:26</a>); of Abraham, Isaac and Jacob (<a data-ref=\"GEN 22:18\">Gen 22:18</a> · <a data-ref=\"GEN 26:4\">Gen 26:4</a> · <a data-ref=\"GEN 28:14\">Gen 28:14</a>); of Judah (<a data-ref=\"GEN 49:10\">Gen 49:10</a>); of Jesse and David (<a data-ref=\"ISA 11:1\">Isa 11:1</a> · <a data-ref=\"2SA 7:12-13\">2 Sam 7:12–13</a>); born of a virgin (<a data-ref=\"ISA 7:14\">Isa 7:14</a>) in Bethlehem (<a data-ref=\"MIC 5:2\">Mic 5:2</a>).",
+      "ru": "Обетования шаг за шагом сужаются: Семя жены (<a data-ref=\"GEN 3:15\">Быт. 3:15</a>); от Сима (<a data-ref=\"GEN 9:26\">Быт. 9:26</a>); от Авраама, Исаака и Иакова (<a data-ref=\"GEN 22:18\">Быт. 22:18</a> · <a data-ref=\"GEN 26:4\">Быт. 26:4</a> · <a data-ref=\"GEN 28:14\">Быт. 28:14</a>); от Иуды (<a data-ref=\"GEN 49:10\">Быт. 49:10</a>); от Иессея и Давида (<a data-ref=\"ISA 11:1\">Ис. 11:1</a> · <a data-ref=\"2SA 7:12-13\">2 Цар. 7:12–13</a>); рождённый Девой (<a data-ref=\"ISA 7:14\">Ис. 7:14</a>) в Вифлееме (<a data-ref=\"MIC 5:2\">Мих. 5:2</a>)."
+     }
+    ],
+    [
+     {
+      "en": "Matthew writes for readers who ask whether Jesus is Israel’s promised King, and sets the genealogy first (<a data-ref=\"MAT 1:1\">Matt 1:1</a>). Luke sets it at the baptism, after the voice from heaven, “Thou art my beloved Son” (<a data-ref=\"LUK 3:22-23\">Luke 3:22–23</a>), and carries it back to Adam: this Son of God is kin to every human being. “God sent forth his Son, made of a woman” (<a data-ref=\"GAL 4:4\">Gal 4:4</a>).",
+      "ru": "Матфей пишет для тех, кто спрашивает, является ли Иисус обещанным Царём Израиля, и ставит родословие в начало (<a data-ref=\"MAT 1:1\">Мф. 1:1</a>). Лука помещает его при крещении, после голоса с неба: «Ты Сын Мой Возлюбленный» (<a data-ref=\"LUK 3:22-23\">Лк. 3:22–23</a>), и возводит его к Адаму: этот Сын Божий — родня каждому человеку. «Бог послал Сына Своего… Который родился от жены» (<a data-ref=\"GAL 4:4\">Гал. 4:4</a>)."
+     }
+    ]
+   ],
+   "white": [
+    {
+     "en": "“Like every child of Adam He accepted the results of the working of the great law of heredity. What these results were is shown in the history of His earthly ancestors. He came with such a heredity to share our sorrows and temptations, and to give us the example of a sinless life” <span class=\"cite-ref\">DA 49</span>. The babe in the temple “was the promised seed … Shiloh, the peace giver … the Root and the Offspring of David” <span class=\"cite-ref\">DA 52</span>. From the promise given to Adam, “down through the patriarchal line”, the light of heaven marked the Redeemer’s footsteps <span class=\"cite-ref\">DA 212</span>. See also <span class=\"cite-ref\">DA 578</span>.",
+     "ru": "Как всякое дитя Адама, Он принял на Себя действие великого закона наследственности. Каким оно было, показывает история Его земных предков. С такой наследственностью Он пришёл разделить наши скорби и искушения и дать нам пример безгрешной жизни <span class=\"cite-ref\">DA 49</span>. Младенец в храме был обещанным Семенем, Примирителем, Корнем и Потомком Давида <span class=\"cite-ref\">DA 52</span>. От обетования, данного Адаму, через род патриархов небесный свет отмечал путь Искупителя <span class=\"cite-ref\">DA 212</span>. См. также <span class=\"cite-ref\">DA 578</span>."
+    }
+   ],
+   "people": [
+    "joseph",
+    "mary",
+    "jesus"
+   ]
+  }
+ ],
+ "map": {
+  "title": {
+   "en": "Where the family lived",
+   "ru": "Где жила эта семья"
+  },
+  "intro": {
+   "en": "Five journeys carried the line from Mesopotamia to Bethlehem. Choose one to see its road, or a place for what happened there. Roads are drawn as straight lines between the places Scripture names.",
+   "ru": "Пять путешествий привели этот род из Месопотамии в Вифлеем. Выберите путешествие, чтобы увидеть его путь, или место — чтобы узнать, что там произошло. Пути показаны прямыми линиями между местами, названными в Писании."
+  },
+  "bounds": [
+   28.5,
+   28.5,
+   48.5,
+   40.5
+  ],
+  "all": {
+   "en": "All the places",
+   "ru": "Все места"
+  },
+  "places": [
+   {
+    "id": "ab89be9",
+    "note": {
+     "en": "The ark came to rest “upon the mountains of Ararat”.",
+     "ru": "Ковчег остановился «на горах Араратских»."
+    },
+    "refs": [
+     "GEN 8:4"
+    ]
+   },
+   {
+    "id": "a6cf75c",
+    "note": {
+     "en": "Ur of the Chaldees, the home of Terah’s family. Abram was called here.",
+     "ru": "Ур Халдейский, родина семьи Фарры. Здесь был призван Аврам."
+    },
+    "refs": [
+     "GEN 11:28-31",
+     "ACT 7:2-4"
+    ]
+   },
+   {
+    "id": "a6d9af3",
+    "note": {
+     "en": "Terah died here, and Abram set out for Canaan at seventy-five. Jacob later served Laban here twenty years; Judah was born here.",
+     "ru": "Здесь умер Фарра, и отсюда Аврам в семьдесят пять лет вышел в Ханаан. Позже Иаков двадцать лет служил здесь Лавану; здесь родился Иуда."
+    },
+    "refs": [
+     "GEN 11:31-32",
+     "GEN 12:4",
+     "GEN 29:4",
+     "GEN 29:35"
+    ]
+   },
+   {
+    "id": "adf74d4",
+    "note": {
+     "en": "Abram’s first altar in Canaan: “Unto thy seed will I give this land.” Jacob bought a field here.",
+     "ru": "Первый жертвенник Аврама в Ханаане: «Потомству твоему отдам Я землю сию». Иаков купил здесь поле."
+    },
+    "refs": [
+     "GEN 12:6-7",
+     "GEN 33:18-20"
+    ]
+   },
+   {
+    "id": "a64f355",
+    "note": {
+     "en": "Abram built an altar here; Jacob saw the ladder and heard the promise.",
+     "ru": "Здесь Аврам построил жертвенник; здесь Иаков видел лестницу и услышал обетование."
+    },
+    "refs": [
+     "GEN 12:8",
+     "GEN 28:12-19"
+    ]
+   },
+   {
+    "id": "a85151a",
+    "note": {
+     "en": "Home of Abraham, Isaac and Jacob, and their burial place. David was first made king here.",
+     "ru": "Здесь жили и погребены Авраам, Исаак и Иаков. Здесь Давид впервые стал царём."
+    },
+    "refs": [
+     "GEN 13:18",
+     "GEN 35:27",
+     "GEN 49:29-31",
+     "2SA 5:3-5"
+    ]
+   },
+   {
+    "id": "ad2f6c2",
+    "note": {
+     "en": "Home of Abraham and Isaac. Jacob left from here for Haran, and stopped here on the way to Egypt.",
+     "ru": "Здесь жили Авраам и Исаак. Отсюда Иаков ушёл в Харран и здесь остановился по пути в Египет."
+    },
+    "refs": [
+     "GEN 21:33",
+     "GEN 26:23-25",
+     "GEN 28:10",
+     "GEN 46:1"
+    ]
+   },
+   {
+    "id": "af82614",
+    "ru": "Одоллам",
+    "note": {
+     "en": "Judah settled near here; Tamar met him on the road to Timnath.",
+     "ru": "Иуда поселился поблизости; Фамарь встретила его на дороге в Фамну."
+    },
+    "refs": [
+     "GEN 38:1",
+     "GEN 38:12-14"
+    ]
+   },
+   {
+    "id": "a079b21",
+    "note": {
+     "en": "Goshen, “the land of Rameses”, where Jacob’s household settled. Perez and Hezron came with him; the line stayed in Egypt until the exodus.",
+     "ru": "Гесем, «земля Раамсес», где поселился дом Иакова. С ним пришли Фарес и Есром; род оставался в Египте до исхода."
+    },
+    "refs": [
+     "GEN 46:12",
+     "GEN 47:11",
+     "EXO 12:37"
+    ]
+   },
+   {
+    "id": "af301ca",
+    "note": {
+     "en": "Abram came here in a famine. Centuries later Joseph brought Mary and the child here from Herod.",
+     "ru": "Сюда Аврам пришёл во время голода. Столетия спустя Иосиф привёл сюда Марию и Младенца, спасая от Ирода."
+    },
+    "refs": [
+     "GEN 12:10",
+     "MAT 2:13-15"
+    ]
+   },
+   {
+    "id": "a231f80",
+    "note": {
+     "en": "Rahab hid the spies and was spared when the city fell.",
+     "ru": "Раав укрыла соглядатаев и была пощажена, когда город пал."
+    },
+    "refs": [
+     "JOS 2:1",
+     "JOS 6:25"
+    ]
+   },
+   {
+    "id": "aa0b1d6",
+    "note": {
+     "en": "Ruth’s country. Elimelech’s family came here from Bethlehem in a famine.",
+     "ru": "Страна Руфи. Сюда из Вифлеема пришла во время голода семья Елимелеха."
+    },
+    "refs": [
+     "RUT 1:1-4"
+    ]
+   },
+   {
+    "id": "a112427",
+    "note": {
+     "en": "Ephrath: Rachel died near here. The town of Boaz and Ruth, of Jesse and of David, and the birthplace of Jesus.",
+     "ru": "Ефрафа: близ неё умерла Рахиль. Город Вооза и Руфи, Иессея и Давида и место рождения Иисуса."
+    },
+    "refs": [
+     "GEN 35:19",
+     "RUT 1:22",
+     "1SA 16:1",
+     "MIC 5:2",
+     "LUK 2:4-7"
+    ]
+   },
+   {
+    "id": "a15257a",
+    "note": {
+     "en": "Moriah, where Abraham offered Isaac. David’s capital and the city of all the kings from Solomon to Jeconiah; rebuilt under Zerubbabel.",
+     "ru": "Мориа, где Авраам приносил в жертву Исаака. Столица Давида и город всех царей от Соломона до Иехонии; восстановлен при Зоровавеле."
+    },
+    "refs": [
+     "GEN 22:2",
+     "2CH 3:1",
+     "2SA 5:6-7",
+     "EZR 3:8"
+    ]
+   },
+   {
+    "id": "ab2bde8",
+    "ru": "Ривла",
+    "note": {
+     "en": "Nebuchadnezzar’s headquarters on the road north; here Zedekiah, the last king, was judged.",
+     "ru": "Ставка Навуходоносора на северной дороге; здесь судили Седекию, последнего царя."
+    },
+    "refs": [
+     "2KI 25:6-7"
+    ]
+   },
+   {
+    "id": "a217d18",
+    "note": {
+     "en": "Babel in the land of Shinar; later the city of the exile, where Jeconiah lived and Shealtiel and Zerubbabel were born.",
+     "ru": "Вавилон в земле Сеннаар; позже город плена, где жил Иехония и родились Салафииль и Зоровавель."
+    },
+    "refs": [
+     "GEN 11:2-9",
+     "2KI 24:15",
+     "2KI 25:27-30"
+    ]
+   },
+   {
+    "id": "af5884f",
+    "note": {
+     "en": "Home of Mary and Joseph; here Gabriel came to Mary, and here Jesus grew up.",
+     "ru": "Дом Марии и Иосифа; здесь Гавриил явился Марии и здесь вырос Иисус."
+    },
+    "refs": [
+     "LUK 1:26-27",
+     "LUK 2:39",
+     "MAT 2:23"
+    ]
+   }
+  ],
+  "journeys": [
+   {
+    "id": "abraham",
+    "title": {
+     "en": "Abraham: from Ur to Canaan",
+     "ru": "Авраам: из Ура в Ханаан"
+    },
+    "ref": "GEN 11:31",
+    "refs": {
+     "en": "<a data-ref=\"GEN 11:31\">Gen 11:31</a> · <a data-ref=\"GEN 12:4-10\">Gen 12:4–10</a> · <a data-ref=\"GEN 13:1-4\">Gen 13:1–4</a> · <a data-ref=\"GEN 13:18\">Gen 13:18</a>",
+     "ru": "<a data-ref=\"GEN 11:31\">Быт. 11:31</a> · <a data-ref=\"GEN 12:4-10\">Быт. 12:4–10</a> · <a data-ref=\"GEN 13:1-4\">Быт. 13:1–4</a> · <a data-ref=\"GEN 13:18\">Быт. 13:18</a>"
+    },
+    "text": {
+     "en": "Terah’s family left Ur and settled in Haran. From there Abram went on to Shechem and Bethel, down to Egypt in a famine, back to Bethel, and at last to Hebron.",
+     "ru": "Семья Фарры вышла из Ура и поселилась в Харране. Оттуда Аврам пошёл в Сихем и Вефиль, во время голода спустился в Египет, вернулся в Вефиль и, наконец, поселился в Хевроне."
+    },
+    "stops": [
+     "a6cf75c",
+     "a6d9af3",
+     "adf74d4",
+     "a64f355",
+     "af301ca",
+     "a64f355",
+     "a85151a"
+    ]
+   },
+   {
+    "id": "jacob",
+    "title": {
+     "en": "Jacob: to Haran, home again, and down to Egypt",
+     "ru": "Иаков: в Харран, домой и в Египет"
+    },
+    "ref": "GEN 28:10",
+    "refs": {
+     "en": "<a data-ref=\"GEN 28:10-19\">Gen 28:10–19</a> · <a data-ref=\"GEN 29:1-4\">Gen 29:1–4</a> · <a data-ref=\"GEN 33:18\">Gen 33:18</a> · <a data-ref=\"GEN 35:6\">Gen 35:6</a> · <a data-ref=\"GEN 35:19\">Gen 35:19</a> · <a data-ref=\"GEN 35:27\">Gen 35:27</a> · <a data-ref=\"GEN 46:1-6\">Gen 46:1–6</a>",
+     "ru": "<a data-ref=\"GEN 28:10-19\">Быт. 28:10–19</a> · <a data-ref=\"GEN 29:1-4\">Быт. 29:1–4</a> · <a data-ref=\"GEN 33:18\">Быт. 33:18</a> · <a data-ref=\"GEN 35:6\">Быт. 35:6</a> · <a data-ref=\"GEN 35:19\">Быт. 35:19</a> · <a data-ref=\"GEN 35:27\">Быт. 35:27</a> · <a data-ref=\"GEN 46:1-6\">Быт. 46:1–6</a>"
+    },
+    "text": {
+     "en": "Jacob fled from Beersheba by Bethel to Haran. Twenty years later he came back by Shechem and Bethel, buried Rachel near Bethlehem and reached his father at Hebron. In old age he went by Beersheba to Goshen in Egypt.",
+     "ru": "Иаков бежал из Вирсавии через Вефиль в Харран. Через двадцать лет он вернулся через Сихем и Вефиль, похоронил Рахиль близ Вифлеема и пришёл к отцу в Хеврон. В старости он через Вирсавию ушёл в Гесем, в Египет."
+    },
+    "stops": [
+     "ad2f6c2",
+     "a64f355",
+     "a6d9af3",
+     "adf74d4",
+     "a64f355",
+     "a112427",
+     "a85151a",
+     "ad2f6c2",
+     "a079b21"
+    ]
+   },
+   {
+    "id": "ruth",
+    "title": {
+     "en": "Ruth: from Moab to Bethlehem",
+     "ru": "Руфь: из Моава в Вифлеем"
+    },
+    "ref": "RUT 1:22",
+    "refs": {
+     "en": "<a data-ref=\"RUT 1:1-2\">Ruth 1:1–2</a> · <a data-ref=\"RUT 1:19-22\">Ruth 1:19–22</a>",
+     "ru": "<a data-ref=\"RUT 1:1-2\">Руфь 1:1–2</a> · <a data-ref=\"RUT 1:19-22\">Руфь 1:19–22</a>"
+    },
+    "text": {
+     "en": "Naomi’s family left Bethlehem for Moab. Ten years later she returned a widow, and Ruth came with her “in the beginning of barley harvest”.",
+     "ru": "Семья Ноемини ушла из Вифлеема в Моав. Через десять лет она вернулась вдовой, и с ней пришла Руфь «в начале жатвы ячменя»."
+    },
+    "stops": [
+     "a112427",
+     "aa0b1d6",
+     "a112427"
+    ]
+   },
+   {
+    "id": "exile",
+    "title": {
+     "en": "The exile and the return",
+     "ru": "Плен и возвращение"
+    },
+    "ref": "2KI 24:15",
+    "refs": {
+     "en": "<a data-ref=\"2KI 24:12-16\">2 Kgs 24:12–16</a> · <a data-ref=\"EZR 1:1-4\">Ezra 1:1–4</a> · <a data-ref=\"EZR 2:1-2\">Ezra 2:1–2</a>",
+     "ru": "<a data-ref=\"2KI 24:12-16\">4 Цар. 24:12–16</a> · <a data-ref=\"EZR 1:1-4\">Езд. 1:1–4</a> · <a data-ref=\"EZR 2:1-2\">Езд. 2:1–2</a>"
+    },
+    "text": {
+     "en": "Jeconiah and the royal family were taken to Babylon. Some sixty years later his grandson Zerubbabel led the first company home. Scripture does not give the route; the usual road ran north by Riblah and Hamath and down the Euphrates.",
+     "ru": "Иехонию и царскую семью увели в Вавилон. Примерно через шестьдесят лет его внук Зоровавель привёл домой первых возвратившихся. Писание не называет путь; обычная дорога шла на север через Ривлу и Емаф и вниз по Евфрату."
+    },
+    "stops": [
+     "a15257a",
+     "ab2bde8",
+     "ac62cbc",
+     "aab8f2d",
+     "a217d18"
+    ]
+   },
+   {
+    "id": "nativity",
+    "title": {
+     "en": "Joseph and Mary: Nazareth, Bethlehem, Egypt",
+     "ru": "Иосиф и Мария: Назарет, Вифлеем, Египет"
+    },
+    "ref": "LUK 2:4",
+    "refs": {
+     "en": "<a data-ref=\"LUK 2:4-7\">Luke 2:4–7</a> · <a data-ref=\"MAT 2:13-15\">Matt 2:13–15</a> · <a data-ref=\"MAT 2:19-23\">Matt 2:19–23</a>",
+     "ru": "<a data-ref=\"LUK 2:4-7\">Лк. 2:4–7</a> · <a data-ref=\"MAT 2:13-15\">Мф. 2:13–15</a> · <a data-ref=\"MAT 2:19-23\">Мф. 2:19–23</a>"
+    },
+    "text": {
+     "en": "The census brought Joseph and Mary from Nazareth to Bethlehem, where Jesus was born. Warned of Herod, they fled to Egypt, and after his death returned to Nazareth.",
+     "ru": "Перепись привела Иосифа и Марию из Назарета в Вифлеем, где родился Иисус. Предупреждённые об Ироде, они бежали в Египет, а после его смерти вернулись в Назарет."
+    },
+    "stops": [
+     "af5884f",
+     "a112427",
+     "af301ca",
+     "af5884f"
+    ]
+   }
+  ]
+ },
+ "compare": {
+  "title": {
+   "en": "Why two lists?",
+   "ru": "Почему два родословия?"
+  },
+  "intro": {
+   "en": "From Abraham to David the lists agree. From David to Joseph they share only Shealtiel and Zerubbabel, and they give Joseph different fathers.",
+   "ru": "От Авраама до Давида списки совпадают. От Давида до Иосифа у них общие только Салафииль и Зоровавель, и отцом Иосифа они называют разных людей."
+  },
+  "explainTitle": {
+   "en": "Three explanations Christians have given",
+   "ru": "Три объяснения, которые предлагали христиане"
+  },
+  "explainNote": {
+   "en": "Scripture does not say which is right, and Ellen G. White does not take up the question; she says only that Mary was “of the lineage of David” <span class=\"cite-ref\">DA 44</span>. All three agree on what both Evangelists state: Jesus belongs to David’s house, and Joseph was not His father by birth.",
+   "ru": "Писание не говорит, какое объяснение верно, и Эллен Г. Уайт этот вопрос не рассматривает; она говорит только, что Мария была из рода Давида <span class=\"cite-ref\">DA 44</span>. Все три объяснения согласны в том, что утверждают оба евангелиста: Иисус принадлежит к дому Давида, а Иосиф не был Его отцом по рождению."
+  },
+  "noticeTitle": {
+   "en": "Worth noticing",
+   "ru": "На что стоит обратить внимание"
+  },
+  "notice": [
+   {
+    "en": "<b>Three fourteens.</b> <a data-ref=\"MAT 1:17\">Matt 1:17</a> counts fourteen generations three times. Abraham to David is fourteen names and Solomon to Jeconiah fourteen, but Shealtiel to Jesus is thirteen, unless Jeconiah (or David) is counted in two groups. In Hebrew the letters of David’s name add up to fourteen.",
+    "ru": "<b>Три раза по четырнадцать.</b> <a data-ref=\"MAT 1:17\">Мф. 1:17</a> трижды насчитывает четырнадцать родов. От Авраама до Давида четырнадцать имён. В Синодальном тексте, где назван Иоаким, сходятся и две другие группы: от Соломона до Иоакима четырнадцать и от Иехонии до Иисуса четырнадцать. В древнейших рукописях Иоакима нет, и тогда в последней группе тринадцать имён, если не считать Иехонию (или Давида) дважды. В еврейском письме буквы имени Давид дают в сумме четырнадцать."
+   },
+   {
+    "en": "<b>Kings passed over.</b> Between Joram and Uzziah Matthew omits Ahaziah, Joash and Amaziah (<a data-ref=\"1CH 3:11-12\">1 Chr 3:11–12</a>), and in the King James text Jehoiakim too (<a data-ref=\"1CH 3:15-16\">1 Chr 3:15–16</a>). On the tree they are drawn with a broken outline.",
+    "ru": "<b>Пропущенные цари.</b> Между Иорамом и Озией Матфей опускает Охозию, Иоаса и Амасию (<a data-ref=\"1CH 3:11-12\">1 Пар. 3:11–12</a>). Иоаким (<a data-ref=\"1CH 3:15-16\">1 Пар. 3:15–16</a>) в Синодальном тексте назван, а в древнейших рукописях его нет. На древе они показаны прерывистым контуром."
+   },
+   {
+    "en": "<b>Four women, and Mary.</b> Tamar, Rahab, Ruth and Bathsheba: at least two were foreigners, and each came into the line in a way no one would have planned. Matthew names them and leaves out Sarah, Rebekah and Leah.",
+    "ru": "<b>Четыре женщины и Мария.</b> Фамарь, Рахава, Руфь и Вирсавия: по меньшей мере две были чужеземками, и каждая вошла в род путём, которого никто бы не задумал. Матфей называет их и не называет Сарру, Ревекку и Лию."
+   },
+   {
+    "en": "<b>The second Cainan.</b> <a data-ref=\"LUK 3:36\">Luke 3:36</a> has a Cainan between Arphaxad and Shelah. The Hebrew of <a data-ref=\"GEN 11:12\">Gen 11:12</a> and <a data-ref=\"1CH 1:18\">1 Chr 1:18</a> does not; the ancient Greek translation of Genesis does.",
+    "ru": "<b>Второй Каинан.</b> В <a data-ref=\"LUK 3:36\">Лк. 3:36</a> между Арфаксадом и Салой стоит Каинан. В еврейском тексте <a data-ref=\"GEN 11:12\">Быт. 11:12</a> и <a data-ref=\"1CH 1:18\">1 Пар. 1:18</a> его нет; он есть в древнем греческом переводе Бытия."
+   },
+   {
+    "en": "<b>“Begat” and “son”.</b> Both words can span more than one generation: Jesus is “the son of David, the son of Abraham” (<a data-ref=\"MAT 1:1\">Matt 1:1</a>). A genealogy shows whose line a person belongs to; it need not name every link.",
+    "ru": "<b>«Родил» и «сын».</b> Оба слова могут охватывать больше одного поколения: в словах «Сына Давидова, Сына Авраамова» (<a data-ref=\"MAT 1:1\">Мф. 1:1</a>) между именами лежат столетия. Родословие показывает, к чьему роду принадлежит человек; оно не обязано называть каждое звено."
+   }
+  ],
+  "table": [
+   [
+    {
+     "en": "",
+     "ru": ""
+    },
+    {
+     "en": "Matthew",
+     "ru": "Матфей"
+    },
+    {
+     "en": "Luke",
+     "ru": "Лука"
+    }
+   ],
+   [
+    {
+     "en": "Passage",
+     "ru": "Отрывок"
+    },
+    {
+     "en": "<a data-ref=\"MAT 1:1-17\">Matt 1:1–17</a>",
+     "ru": "<a data-ref=\"MAT 1:1-17\">Мф. 1:1–17</a>"
+    },
+    {
+     "en": "<a data-ref=\"LUK 3:23-38\">Luke 3:23–38</a>",
+     "ru": "<a data-ref=\"LUK 3:23-38\">Лк. 3:23–38</a>"
+    }
+   ],
+   [
+    {
+     "en": "Direction",
+     "ru": "Направление"
+    },
+    {
+     "en": "Down: “Abraham begat Isaac”",
+     "ru": "Вниз: «Авраам родил Исаака»"
+    },
+    {
+     "en": "Up: “the son of Joseph, which was the son of Heli”",
+     "ru": "Вверх: «Иосифов, Илиев»"
+    }
+   ],
+   [
+    {
+     "en": "From … to",
+     "ru": "От … до"
+    },
+    {
+     "en": "Abraham to Jesus",
+     "ru": "От Авраама до Иисуса"
+    },
+    {
+     "en": "Jesus to Adam, “the son of God”",
+     "ru": "От Иисуса до Адама и Бога"
+    }
+   ],
+   [
+    {
+     "en": "Names",
+     "ru": "Имён"
+    },
+    {
+     "en": "41 in the King James text, in three groups of fourteen generations",
+     "ru": "42 в Синодальном тексте (41 в древнейших рукописях), три группы по четырнадцать родов"
+    },
+    {
+     "en": "Jesus, 75 ancestors, then God",
+     "ru": "Иисус, 75 предков и Бог"
+    }
+   ],
+   [
+    {
+     "en": "David’s son",
+     "ru": "Сын Давида"
+    },
+    {
+     "en": "Solomon, then the kings of Judah",
+     "ru": "Соломон, затем цари Иудеи"
+    },
+    {
+     "en": "Nathan, then men otherwise unknown",
+     "ru": "Нафан, затем люди, более нигде не названные"
+    }
+   ],
+   [
+    {
+     "en": "Joseph’s father",
+     "ru": "Отец Иосифа"
+    },
+    {
+     "en": "Jacob",
+     "ru": "Иаков"
+    },
+    {
+     "en": "Heli",
+     "ru": "Илий"
+    }
+   ],
+   [
+    {
+     "en": "Women named",
+     "ru": "Названы женщины"
+    },
+    {
+     "en": "Tamar, Rahab, Ruth, “her that had been the wife of Urias”, Mary",
+     "ru": "Фамарь, Рахава, Руфь, жена Урии, Мария"
+    },
+    {
+     "en": "None",
+     "ru": "Нет"
+    }
+   ],
+   [
+    {
+     "en": "Where it stands",
+     "ru": "Где стоит"
+    },
+    {
+     "en": "At the opening of the Gospel",
+     "ru": "В самом начале Евангелия"
+    },
+    {
+     "en": "At the baptism, when Jesus “began to be about thirty years of age”",
+     "ru": "При крещении, когда Иисус «был лет тридцати»"
+    }
+   ]
+  ],
+  "explain": [
+   {
+    "title": {
+     "en": "A brother’s marriage",
+     "ru": "Брак по закону о брате"
+    },
+    "text": {
+     "en": "The oldest explanation on record is that of Julius Africanus, early in the third century, preserved by Eusebius. Matthan, of Solomon’s line, and Melchi, of Nathan’s line, married in turn the same woman, Estha; so their sons Jacob and Heli were half-brothers. Heli died childless, Jacob married his widow as the law required (<a data-ref=\"DEU 25:5-6\">Deut 25:5–6</a>), and Joseph was born: son of Jacob by nature, son of Heli by law. Africanus said the account came from the Lord’s own relatives. He counts Melchi as Heli’s father, so his copy of Luke seems to have lacked Matthat and Levi.",
+     "ru": "Самое древнее из известных объяснений принадлежит Юлию Африкану (начало III века) и сохранено Евсевием. Матфан из рода Соломона и Мелхий из рода Нафана поочерёдно были женаты на одной женщине, Эсте; поэтому их сыновья Иаков и Илий были единоутробными братьями. Илий умер бездетным, Иаков по закону взял его вдову (<a data-ref=\"DEU 25:5-6\">Втор. 25:5–6</a>), и родился Иосиф: по природе сын Иакова, по закону сын Илия. Африкан говорил, что это предание идёт от родственников Господа. Отцом Илия он считает Мелхия; видимо, в его списке Луки не было Матфата и Левия."
+    }
+   },
+   {
+    "title": {
+     "en": "Luke gives Mary’s line",
+     "ru": "Лука приводит род Марии"
+    },
+    "text": {
+     "en": "A later and now widespread view: Heli was Mary’s father, and Joseph is his “son” as his son-in-law and heir. Luke’s “as was supposed” then sets Joseph aside, and the list gives the descent of Jesus by blood, “of the seed of David according to the flesh” (<a data-ref=\"ROM 1:3\">Rom 1:3</a>). It fits Luke’s first chapters, which are told from Mary’s side. Against it: Luke names Joseph, not Mary, and does not say that he means her family.",
+     "ru": "Более позднее и теперь широко распространённое мнение: Илий был отцом Марии, а Иосиф назван его «сыном» как зять и наследник. Тогда слова Луки «как думали» отстраняют Иосифа, а список показывает происхождение Иисуса по крови, «от семени Давидова по плоти» (<a data-ref=\"ROM 1:3\">Рим. 1:3</a>). Это согласуется с первыми главами Луки, написанными как бы со стороны Марии. Возражение: Лука называет Иосифа, а не Марию, и не говорит, что имеет в виду её род."
+    }
+   },
+   {
+    "title": {
+     "en": "The throne and the family",
+     "ru": "Престол и семья"
+    },
+    "text": {
+     "en": "A third view: Matthew gives the succession to David’s throne, heir after heir, while Luke gives Joseph’s own forefathers. The two meet whenever an heir had to be found outside the king’s direct line, as when Shealtiel, son of Neri, became heir of Jeconiah.",
+     "ru": "Третье мнение: Матфей приводит преемственность престола Давида, наследника за наследником, а Лука — собственных предков Иосифа. Линии сходятся, когда наследника приходилось искать вне прямой царской линии, как в случае Салафииля, сына Нирия, ставшего наследником Иехонии."
+    }
+   }
+  ]
+ },
+ "sources": {
+  "title": {
+   "en": "Sources",
+   "ru": "Источники"
+  },
+  "intro": {
+   "en": "Where each statement comes from.",
+   "ru": "Откуда взято каждое утверждение."
+  },
+  "groups": [
+   {
+    "title": {
+     "en": "Scripture",
+     "ru": "Писание"
+    },
+    "items": [
+     {
+      "en": "The tree is built from <a data-ref=\"MAT 1:1-17\">Matt 1:1–17</a> and <a data-ref=\"LUK 3:23-38\">Luke 3:23–38</a>, with <a data-ref=\"GEN 5:1-32\">Gen 5:1–32</a>, <a data-ref=\"GEN 11:10-32\">Gen 11:10–32</a>, <a data-ref=\"RUT 4:18-22\">Ruth 4:18–22</a> and <a data-ref=\"1CH 3:1-19\">1 Chr 3:1–19</a>. Every name in both Gospel lists is on it, checked against the King James text and the Russian Synodal text carried by this site.",
+      "ru": "Древо построено по <a data-ref=\"MAT 1:1-17\">Мф. 1:1–17</a> и <a data-ref=\"LUK 3:23-38\">Лк. 3:23–38</a>, а также <a data-ref=\"GEN 5:1-32\">Быт. 5:1–32</a>, <a data-ref=\"GEN 11:10-32\">Быт. 11:10–32</a>, <a data-ref=\"RUT 4:18-22\">Руфь 4:18–22</a> и <a data-ref=\"1CH 3:1-19\">1 Пар. 3:1–19</a>. На нём есть каждое имя обоих евангельских списков; имена сверены с Синодальным переводом и Библией короля Иакова на этом сайте."
+     },
+     {
+      "en": "Ages are those of the Hebrew text as the King James Version gives them. Dates (597 BC, 538 BC) follow this site’s timeline.",
+      "ru": "Возраст указан по еврейскому тексту, как его передаёт Синодальный перевод. Даты (597 и 538 гг. до н. э.) соответствуют хронологии этого сайта."
+     }
+    ]
+   },
+   {
+    "title": {
+     "en": "Ellen G. White",
+     "ru": "Эллен Г. Уайт"
+    },
+    "items": [
+     {
+      "en": "Patriarchs and Prophets (1890), chapters 2, 6, 7, 10, 11, 13, 15, 16, 17, 21, 32, 44, 45, 62, 71 and 73; Prophets and Kings (1917); The Desire of Ages (1898); The Acts of the Apostles (1911); Christ’s Object Lessons (1900), page 290. Passages were found by searching this site’s copies of the first four books.",
+      "ru": "«Патриархи и пророки» (1890), главы 2, 6, 7, 10, 11, 13, 15, 16, 17, 21, 32, 44, 45, 62, 71 и 73; «Пророки и цари» (1917); «Желание веков» (1898); «Деяния апостолов» (1911); «Наглядные уроки Христа» (1900), с. 290. Отрывки найдены поиском по текстам первых четырёх книг на этом сайте."
+     }
+    ]
+   },
+   {
+    "title": {
+     "en": "Also consulted",
+     "ru": "Также использовано"
+    },
+    "links": [
+     {
+      "title": {
+       "en": "Julius Africanus, Epistle to Aristides (New Advent)",
+       "ru": "Юлий Африкан, Послание к Аристиду (New Advent, англ.)"
+      },
+      "href": "https://www.newadvent.org/fathers/0614.htm"
+     },
+     {
+      "title": {
+       "en": "Dictionary of Christian Biography: Africanus, Julius (Wikisource)",
+       "ru": "Dictionary of Christian Biography: Юлий Африкан (Wikisource, англ.)"
+      },
+      "href": "https://en.wikisource.org/wiki/Dictionary_of_Christian_Biography_and_Literature_to_the_End_of_the_Sixth_Century/Africanus,_Julius"
+     },
+     {
+      "title": {
+       "en": "Encyclopedia of the Bible: Genealogy of Jesus Christ (Bible Gateway)",
+       "ru": "Encyclopedia of the Bible: родословие Иисуса Христа (Bible Gateway, англ.)"
+      },
+      "href": "https://biblegateway.com/resources/encyclopedia-of-the-bible/genealogy-jesus-christ"
+     },
+     {
+      "title": {
+       "en": "Why Do Matthew and Luke’s Genealogies of Jesus Differ? (The Gospel Coalition Canada)",
+       "ru": "Почему родословия у Матфея и Луки различаются? (The Gospel Coalition Canada, англ.)"
+      },
+      "href": "https://ca.thegospelcoalition.org/columns/detrinitate/why-do-matthew-and-lukes-genealogies-of-jesus-differ/"
+     },
+     {
+      "title": {
+       "en": "Matthew 1:17 (Wikipedia)",
+       "ru": "Матфея 1:17 (Wikipedia, англ.)"
+      },
+      "href": "https://en.wikipedia.org/wiki/Matthew_1:17"
+     }
+    ]
+   }
+  ]
+ }
+}
