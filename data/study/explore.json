@@ -2,23 +2,36 @@
  "formatVersion": 1,
  "pages": [
   {
-   "id": "daniel-statue",
-   "file": "explore/daniel-statue.json",
+   "id": "daniel",
+   "was": [
+    "daniel-statue"
+   ],
+   "file": "explore/daniel.json",
    "icon": "statue",
    "title": {
-    "en": "The Statue in Nebuchadnezzar’s Dream",
-    "ru": "Истукан из сна Навуходоносора"
+    "en": "Book of Daniel",
+    "ru": "Книга пророка Даниила"
    },
    "summary": {
-    "en": "Gold, silver, bronze, iron and clay: the kingdoms of Daniel 2 on a map and a timeline, the evidence that survives, and the two main readings.",
-    "ru": "Золото, серебро, медь, железо и глина: царства из 2-й главы Книги Даниила на карте и на шкале времени, сохранившиеся свидетельства и два основных толкования."
+    "en": "Thirty-eight key stories from Daniel 1–12 in pictures with numbered points, what each shows and Ellen G. White’s comments; the statue and its kingdoms on a map and a timeline; and what excavation and ancient writers say about Babylon outside the Bible.",
+    "ru": "Тридцать восемь ключевых рассказов из глав 1–12 Книги Даниила в картинах с пронумерованными деталями, с объяснением и комментариями Эллен Г. Уайт; истукан и его царства на карте и на шкале времени; и то, что говорят о Вавилоне раскопки и древние авторы вне Библии."
    },
    "books": [
     "DAN"
    ],
    "chapters": [
+    "DAN 1",
     "DAN 2",
-    "DAN 7"
+    "DAN 3",
+    "DAN 4",
+    "DAN 5",
+    "DAN 6",
+    "DAN 7",
+    "DAN 8",
+    "DAN 9",
+    "DAN 10",
+    "DAN 11",
+    "DAN 12"
    ]
   },
   {

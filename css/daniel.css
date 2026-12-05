@@ -1,0 +1,145 @@
+/*
+ * The Book of Daniel (#/explore/daniel; js/views/explore/daniel.js).
+ * The page shares the plates, columns, bands, chapter cards and evidence
+ * lists of the other interactive studies (css/explore.css,
+ * css/revelation.css, css/feasts.css, css/lineage.css,
+ * css/life-of-jesus.css). Here: the statue of Daniel 2 as a section of the
+ * page (js/views/explore/daniel-statue.js): its picture with numbered
+ * parts, and the parts listed beside it.
+ */
+
+/* -------- the statue: reading switch, picture, parts -------- */
+
+.dn-statue {
+  margin-top: 1.25rem;
+}
+
+.dn-statue .statue-reading {
+  margin-top: 0;
+}
+
+.dn-statue-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(15rem, 1fr);
+  gap: 1.25rem clamp(1.25rem, 3vw, 2.25rem);
+  align-items: start;
+  margin: 1.5rem 0 2.25rem;
+}
+
+.dn-statue-figure {
+  margin: 0;
+}
+
+/* The picture and its full-screen button (css/pictures.css). */
+.dn-statue-picture {
+  position: relative;
+  overflow: hidden;
+  border: 1.5px solid var(--color-text);
+  background: var(--color-surface);
+}
+
+.dn-statue-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.dn-statue-caption {
+  margin-top: 0.6rem;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.dn-statue-caption b {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.dn-parts {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dn-part {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  column-gap: 0.75rem;
+  width: 100%;
+  min-height: 3.4rem;
+  padding: 0.5rem 0.85rem 0.5rem 0.65rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-text);
+  text-align: left;
+  cursor: pointer;
+}
+
+.dn-part:hover {
+  border-color: var(--color-accent);
+}
+
+.dn-part[aria-pressed="true"] {
+  border-color: var(--color-accent);
+  background: var(--color-accent-soft);
+}
+
+/* The part's number, as on the picture, ringed in its metal (the same disc in every theme). */
+.dn-part-number {
+  display: grid;
+  grid-row: 1 / 3;
+  place-items: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border: 3px solid var(--metal);
+  border-radius: 50%;
+  background: #fff;
+  color: #1b1c20;
+  font-size: 0.88rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.dn-part[aria-pressed="true"] .dn-part-number {
+  background: #1b1c20;
+  color: #fff;
+}
+
+.dn-part-label {
+  color: var(--color-text-muted);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.dn-part-kingdom {
+  font-family: var(--font-scripture);
+  font-size: 1.08rem;
+  line-height: 1.2;
+}
+
+/* -------- narrow screens -------- */
+
+@media (max-width: 55rem) {
+  .dn-statue-stage {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .dn-parts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 26.25rem) {
+  .dn-parts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

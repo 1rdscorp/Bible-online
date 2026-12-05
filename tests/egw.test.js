@@ -85,7 +85,7 @@ test('"Mar" (Maranatha) counts only in a citation label, not in free text', () =
 });
 
 test('every citation label in the study pages is a citation the site can link', () => {
-  for (const file of ['revelation-animals']) {
+  for (const file of ['revelation-animals', 'daniel']) {
     const text = readFileSync(new URL(`../data/study/explore/${file}.json`, import.meta.url), 'utf8');
     const labels = [...text.matchAll(/class=\\"cite-ref\\"[^>]*>([^<]+)</g)].map((m) => m[1]);
     assert.ok(labels.length > 50, file);

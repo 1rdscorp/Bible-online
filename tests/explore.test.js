@@ -1,11 +1,12 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { kingdomBounds, kingdomOf, railLayout, regionMetals, shortRef } from '../js/views/explore/daniel-statue.js';
+import { kingdomBounds, kingdomOf, pictureFor, regionMetals, shortRef } from '../js/views/explore/daniel-statue.js';
 import { formatYear, gridYears, namePlace, yearPosition } from '../js/views/explore/statue-timeline.js';
 import { parseRef } from '../js/research/refs.js';
 
-const statue = JSON.parse(readFileSync(new URL('../data/study/explore/daniel-statue.json', import.meta.url), 'utf8'));
+// The statue of Daniel 2, a section of the Book of Daniel page (tests/daniel.test.js checks the page).
+const statue = JSON.parse(readFileSync(new URL('../data/study/explore/daniel.json', import.meta.url), 'utf8'));
 const part = (id) => statue.parts.find((p) => p.id === id);
 
 test('each part stands for a kingdom in each reading; Babylon and the stone in both', () => {
@@ -62,31 +63,31 @@ test('timeline layout: positions, bar names, gridlines, years', () => {
   assert.equal(formatYear(0), 'AD 1');
 });
 
-test('the statue picture: the whole of it for full screen, the crop on the page, a number on each part', () => {
-  const { image, crop } = statue.stage;
-  const bytes = readFileSync(new URL(`../${image.src}`, import.meta.url));
-  assert.equal(bytes.subarray(8, 12).toString(), 'WEBP');
-  assert.ok(bytes.length < 200_000, 'small enough for a phone');
-  const [x, y, width, height] = crop;
-  assert.ok(x >= 0 && y >= 0 && x + width <= image.width && y + height <= image.height, 'the crop lies on the picture');
-  // Each part's number is on the picture and inside the crop, from the head down to the feet.
-  for (const p of statue.parts) assert.ok(p.at[0] > x && p.at[0] < x + width && p.at[1] > y && p.at[1] < y + height, p.id);
-  const down = ['head', 'chest', 'belly', 'legs', 'feet'].map((id) => part(id).at[1]);
+test('the statue pictures: the statue standing shows parts 1 to 5, the stone striking it all six', () => {
+  const [standing, struck] = statue.stage.pictures;
+  for (const picture of statue.stage.pictures) {
+    const bytes = readFileSync(new URL(`../${picture.image.src}`, import.meta.url));
+    assert.equal(bytes.subarray(8, 12).toString(), 'WEBP');
+    assert.ok(bytes.length < 400_000, 'small enough for a phone');
+    // The file keeps the shape the content says it has.
+    const chunk = bytes.subarray(12, 16).toString();
+    const [w, h] =
+      chunk === 'VP8X' ? [bytes.readUIntLE(24, 3) + 1, bytes.readUIntLE(27, 3) + 1] : chunk === 'VP8 ' ? [bytes.readUInt16LE(26) & 0x3fff, bytes.readUInt16LE(28) & 0x3fff] : [0, 1];
+    assert.ok(Math.abs(w / h - picture.image.width / picture.image.height) < 0.01, `${picture.id}: ${w}×${h}`);
+  }
+  assert.deepEqual(statue.parts.filter((p) => p.at.statue).map((p) => p.id), ['head', 'chest', 'belly', 'legs', 'feet']);
+  assert.deepEqual(statue.parts.filter((p) => p.at.stone).map((p) => p.id), ['head', 'chest', 'belly', 'legs', 'feet', 'stone']);
+  // On the standing statue the numbers run from the head down to the feet.
+  const down = ['head', 'chest', 'belly', 'legs', 'feet'].map((id) => part(id).at.statue[1]);
   assert.deepEqual(down, [...down].sort((a, b) => a - b));
-  // The picture's file keeps its shape (1493 × 2000 here).
-  const chunk = bytes.subarray(12, 16).toString();
-  const [w, h] =
-    chunk === 'VP8X' ? [bytes.readUIntLE(24, 3) + 1, bytes.readUIntLE(27, 3) + 1] : chunk === 'VP8 ' ? [bytes.readUInt16LE(26) & 0x3fff, bytes.readUInt16LE(28) & 0x3fff] : [0, 1];
-  assert.ok(Math.abs(w / h - image.width / image.height) < 0.01, `${w}×${h}`);
+  assert.equal(standing.id, 'statue');
+  assert.equal(struck.id, 'stone');
 });
 
-test('railLayout keeps the buttons level with their parts, without overlapping or running off the end', () => {
-  // Room for everything: each button centred on its part.
-  assert.deepEqual(railLayout([50, 150, 250], [20, 20, 20], 400), [40, 140, 240]);
-  // Too close: the second moves down to clear the first.
-  assert.deepEqual(railLayout([50, 60], [40, 40], 400, 4), [30, 74]);
-  // Past the bottom: the last one moves up, and the one above it with it.
-  assert.deepEqual(railLayout([300, 330], [40, 40], 340, 4), [256, 300]);
-  // Never above the top.
-  assert.deepEqual(railLayout([5], [40], 400), [0]);
+test('pictureFor: the first picture that shows a part, or the one on screen if the part is on it', () => {
+  assert.equal(pictureFor(statue.stage, part('head')).id, 'statue');
+  assert.equal(pictureFor(statue.stage, part('stone')).id, 'stone');
+  // Chosen by its number on the stone picture, the head stays there; chosen from the list, it goes back to the statue.
+  assert.equal(pictureFor(statue.stage, part('head'), 'stone').id, 'stone');
+  assert.equal(pictureFor(statue.stage, part('stone'), 'statue').id, 'stone');
 });

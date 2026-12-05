@@ -4,5 +4,5 @@ Thumbs.db
 *.log
 .cache/
 
-# Python bytecode (tools/build-statue.py)
+# Python bytecode
 __pycache__/

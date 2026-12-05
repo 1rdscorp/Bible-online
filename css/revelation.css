@@ -39,12 +39,6 @@
   align-items: end;
 }
 
-/* The title block borrows the statue page's type (.statue-mast) but not its
-   place in that page's grid. */
-.rv-mast {
-  grid-area: auto;
-}
-
 .rv-about {
   display: grid;
   gap: 0.6rem;
