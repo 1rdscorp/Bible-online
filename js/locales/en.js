@@ -632,7 +632,7 @@ export default {
     'life.onMap': 'On the map:',
     'life.stories': 'The stories',
     'life.storiesTitle': 'The key stories',
-    'life.storiesIntro': 'From the manger to the Mount of Olives, in order. Each story has the Bible account, what it shows, and what Ellen G. White wrote. The pictures are not made yet: each story shows the scene described and a ready image prompt.',
+    'life.storiesIntro': 'From the manger to the Mount of Olives, in order. Each story has the Bible account, what it shows, and what Ellen G. White wrote. Choose a number on a picture, or open it full screen.',
     'life.storyOf': 'Story {n} of {total}',
     'life.keyPoints': 'Key points',
     'life.openStory': 'Open the story: {title}',

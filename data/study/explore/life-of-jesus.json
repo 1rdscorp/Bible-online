@@ -20,7 +20,8 @@
    "en": "The Sea of Galilee at sunrise from the hills above Capernaum: a road winds down to the shore and the fishing boats; Jesus walks it with a few disciples.",
    "ru": "Галилейское море на восходе с холмов над Капернаумом: дорога спускается к берегу и рыбацким лодкам; по ней идёт Иисус с несколькими учениками."
   },
-  "prompt": "A wide panorama of the Sea of Galilee at sunrise seen from the green hills above Capernaum: a dusty road winding down through spring wildflowers to a small basalt fishing town and boats drawn up on the shore; on the road, seen from behind at a little distance, Jesus in a plain undyed mantle walking toward the lake with four or five disciples; the far shore and hills in golden haze. Style: realistic, historically grounded painting with natural light; accurate first-century Galilean dress, buildings and landscape; warm earth tones, fine detail. Wide banner format, about 11:6 (for example 1600 × 873 pixels), with the figures in the middle third. No text, letters, numbers, labels, borders, halos or watermarks."
+  "prompt": "A wide panorama of the Sea of Galilee at sunrise seen from the green hills above Capernaum: a dusty road winding down through spring wildflowers to a small basalt fishing town and boats drawn up on the shore; on the road, seen from behind at a little distance, Jesus in a plain undyed mantle walking toward the lake with four or five disciples; the far shore and hills in golden haze. Style: realistic, historically grounded painting with natural light; accurate first-century Galilean dress, buildings and landscape; warm earth tones, fine detail. Wide banner format, about 11:6 (for example 1600 × 873 pixels), with the figures in the middle third. No text, letters, numbers, labels, borders, halos or watermarks.",
+  "src": "img/life-of-jesus/banner.webp"
  },
  "intro": [
   {
@@ -269,7 +270,11 @@
      "text": {
       "en": "No room at the inn: the King of glory begins life among the poor.",
       "ru": "В гостинице нет места: Царь славы начинает жизнь среди бедных."
-     }
+     },
+     "at": [
+      432,
+      245
+     ]
     },
     {
      "title": {
@@ -283,7 +288,11 @@
      "text": {
       "en": "An angel had told each of them who the child was: Jesus, Emmanuel, “God with us”.",
       "ru": "Каждому из них ангел сказал, кто этот Младенец: Иисус, Еммануил — «с нами Бог»."
-     }
+     },
+     "at": [
+      385,
+      135
+     ]
     },
     {
      "title": {
@@ -297,7 +306,11 @@
      "text": {
       "en": "Angels brought the news to working men in the night fields, and they came with haste.",
       "ru": "Ангелы принесли весть простым труженикам в ночном поле, и они поспешили прийти."
-     }
+     },
+     "at": [
+      110,
+      150
+     ]
     },
     {
      "title": {
@@ -311,7 +324,11 @@
      "text": {
       "en": "Micah had named the town seven centuries before.",
       "ru": "Михей назвал этот город за семь веков до того."
-     }
+     },
+     "at": [
+      190,
+      95
+     ]
     }
    ],
    "columns": [
@@ -333,7 +350,13 @@
      "en": "While Bethlehem slept, only shepherds were ready for the news: in the fields where David had kept sheep they were talking of the promised Saviour and praying for His coming <span class=\"cite-ref\">DA 47</span>. Heaven is as near to ordinary people at their work today as it was that night <span class=\"cite-ref\">DA 48</span>. He accepted humanity after four thousand years of sin had weakened it, to share our sorrows and temptations and to give the example of a sinless life <span class=\"cite-ref\">DA 49</span>.",
      "ru": "Пока Вифлеем спал, к вести были готовы только пастухи: на полях, где некогда пас овец Давид, они говорили об обещанном Спасителе и молились о Его приходе <span class=\"cite-ref\">DA 47</span>. Небо и сегодня так же близко к простым людям за их трудом, как в ту ночь <span class=\"cite-ref\">DA 48</span>. Он принял человеческую природу, ослабленную четырьмя тысячами лет греха, чтобы разделить наши скорби и искушения и дать пример безгрешной жизни <span class=\"cite-ref\">DA 49</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/nativity.webp",
+    "thumb": "img/life-of-jesus/nativity-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "presentation",
@@ -381,7 +404,11 @@
      "text": {
       "en": "Two doves, allowed to those who could not afford a lamb.",
       "ru": "Две горлицы — жертва тех, кому не по средствам ягнёнок."
-     }
+     },
+     "at": [
+      100,
+      270
+     ]
     },
     {
      "title": {
@@ -395,7 +422,11 @@
      "text": {
       "en": "“A light to lighten the Gentiles, and the glory of thy people Israel.”",
       "ru": "«Свет к просвещению язычников и славу народа Твоего Израиля»."
-     }
+     },
+     "at": [
+      290,
+      205
+     ]
     },
     {
      "title": {
@@ -409,7 +440,11 @@
      "text": {
       "en": "A widow of great age who spoke of Him to all who looked for redemption.",
       "ru": "Вдова преклонных лет, говорившая о Нём всем, ожидавшим избавления."
-     }
+     },
+     "at": [
+      565,
+      205
+     ]
     },
     {
      "title": {
@@ -423,7 +458,11 @@
      "text": {
       "en": "Simeon told Mary that a sword would pierce her own soul.",
       "ru": "Симеон сказал Марии, что ей самой оружие пройдёт душу."
-     }
+     },
+     "at": [
+      185,
+      205
+     ]
     }
    ],
    "columns": [
@@ -445,7 +484,13 @@
      "en": "The law let the poor bring two doves instead of a lamb, and that is what Joseph and Mary brought <span class=\"cite-ref\">DA 50</span>. The priest went through the ceremony as on any other day and wrote the name “Jesus” on the roll of the firstborn, with no thought of who the child was <span class=\"cite-ref\">DA 52</span>. Simeon, moved by the Spirit, knew Him, and foretold both the light He would be to the nations and the sword that would pierce His mother <span class=\"cite-ref\">DA 55</span>.",
      "ru": "Закон позволял бедным принести вместо ягнёнка двух горлиц, и именно их принесли Иосиф и Мария <span class=\"cite-ref\">DA 50</span>. Священник совершил обряд, как в любой другой день, и вписал имя «Иисус» в список первенцев, не задумываясь о том, Кто этот Младенец <span class=\"cite-ref\">DA 52</span>. Симеон, движимый Духом, узнал Его и предсказал и свет, которым Он станет для народов, и меч, который пройдёт душу Его Матери <span class=\"cite-ref\">DA 55</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/presentation.webp",
+    "thumb": "img/life-of-jesus/presentation-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "magi",
@@ -496,7 +541,11 @@
      "text": {
       "en": "It led them to the land, and then to the house.",
       "ru": "Она привела их в эту землю, а затем к дому."
-     }
+     },
+     "at": [
+      160,
+      40
+     ]
     },
     {
      "title": {
@@ -510,7 +559,11 @@
      "text": {
       "en": "The gifts of foreigners; they worshipped a child in a poor home.",
       "ru": "Дары чужеземцев; они поклонились Младенцу в бедном доме."
-     }
+     },
+     "at": [
+      310,
+      215
+     ]
     },
     {
      "title": {
@@ -524,7 +577,11 @@
      "text": {
       "en": "He asked the priests where Christ should be born, then killed the boys of Bethlehem.",
       "ru": "Он узнал у священников, где должно родиться Христу, а затем избил младенцев Вифлеема."
-     }
+     },
+     "at": [
+      100,
+      125
+     ]
     },
     {
      "title": {
@@ -538,7 +595,11 @@
      "text": {
       "en": "“Out of Egypt have I called my son.”",
       "ru": "«Из Египта воззвал Я Сына Моего»."
-     }
+     },
+     "at": [
+      530,
+      100
+     ]
     }
    ],
    "columns": [
@@ -560,7 +621,13 @@
      "en": "The wise men had seen a strange light in the sky on the night of the birth, and then a star that lingered; searching the ancient records they found Balaam’s prophecy of a Star out of Jacob <span class=\"cite-ref\">DA 60</span>. Through the gifts of men from a heathen land God supplied the means for the journey into Egypt and the stay among strangers <span class=\"cite-ref\">DA 64–65</span>. At Nazareth Jesus then lived for nearly thirty years <span class=\"cite-ref\">DA 66–67</span>.",
      "ru": "Волхвы видели в ночь рождения необычный свет на небе, а затем звезду, которая не исчезала; исследуя древние записи, они нашли пророчество Валаама о Звезде от Иакова <span class=\"cite-ref\">DA 60</span>. Дарами людей из языческой страны Бог дал средства на путь в Египет и на жизнь среди чужих <span class=\"cite-ref\">DA 64–65</span>. Затем в Назарете Иисус прожил почти тридцать лет <span class=\"cite-ref\">DA 66–67</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/magi.webp",
+    "thumb": "img/life-of-jesus/magi-thumb.webp",
+    "width": 1585,
+    "height": 992
+   }
   },
   {
    "id": "boy-temple",
@@ -609,7 +676,11 @@
      "text": {
       "en": "He listened and asked questions; all who heard were astonished at His understanding.",
       "ru": "Он слушал и спрашивал; все слушавшие дивились Его разуму."
-     }
+     },
+     "at": [
+      270,
+      200
+     ]
     },
     {
      "title": {
@@ -623,7 +694,11 @@
      "text": {
       "en": "A day’s journey without Him, and three days to find Him.",
       "ru": "День пути без Него — и три дня поисков."
-     }
+     },
+     "at": [
+      115,
+      150
+     ]
     },
     {
      "title": {
@@ -637,7 +712,11 @@
      "text": {
       "en": "His first recorded words. They did not understand them.",
       "ru": "Его первые записанные слова. Они их не поняли."
-     }
+     },
+     "at": [
+      440,
+      195
+     ]
     },
     {
      "title": {
@@ -651,7 +730,11 @@
      "text": {
       "en": "Obedient to His parents, and known in the town as “the carpenter”.",
       "ru": "В повиновении у родителей; в городе Его знали как «плотника»."
-     }
+     },
+     "at": [
+      40,
+      120
+     ]
     }
    ],
    "columns": [
@@ -673,7 +756,13 @@
      "en": "He was not sent to the schools of the rabbis: His mother was His first teacher, and He learned from the Scriptures, from nature and from work <span class=\"cite-ref\">DA 70</span>. He worked at the carpenter’s trade with Joseph and did not use divine power to lighten His toil <span class=\"cite-ref\">DA 72</span>. Joseph and Mary lost Him through one day’s neglect and searched three days; so we can lose the Saviour’s presence by careless talk or neglect of prayer. She recommends a thoughtful hour each day spent on His life <span class=\"cite-ref\">DA 83</span>.",
      "ru": "Его не отдали в раввинские школы: первым учителем была Мать, а учился Он по Писаниям, у природы и в труде <span class=\"cite-ref\">DA 70</span>. Он занимался плотницким ремеслом вместе с Иосифом и не прибегал к Божественной силе, чтобы облегчить Свой труд <span class=\"cite-ref\">DA 72</span>. Иосиф и Мария потеряли Его из-за однодневного невнимания и искали три дня; так и мы можем лишиться присутствия Спасителя из-за пустых разговоров или небрежения молитвой. Она советует каждый день проводить час в размышлении о Его жизни <span class=\"cite-ref\">DA 83</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/boy-temple.webp",
+    "thumb": "img/life-of-jesus/boy-temple-thumb.webp",
+    "width": 1585,
+    "height": 992
+   }
   },
   {
    "id": "baptism",
@@ -722,7 +811,11 @@
      "text": {
       "en": "“The voice of one crying in the wilderness, Prepare ye the way of the Lord.”",
       "ru": "«Глас вопиющего в пустыне: приготовьте путь Господу»."
-     }
+     },
+     "at": [
+      130,
+      205
+     ]
     },
     {
      "title": {
@@ -736,7 +829,11 @@
      "text": {
       "en": "John hesitated. “Thus it becometh us to fulfil all righteousness.”",
       "ru": "Иоанн удерживал Его. «Так надлежит нам исполнить всякую правду»."
-     }
+     },
+     "at": [
+      300,
+      335
+     ]
     },
     {
      "title": {
@@ -750,7 +847,11 @@
      "text": {
       "en": "The Spirit came upon Him: the anointing that “Christ” means.",
       "ru": "На Него сошёл Дух: то помазание, которое и означает слово «Христос»."
-     }
+     },
+     "at": [
+      336,
+      45
+     ]
     },
     {
      "title": {
@@ -764,7 +865,11 @@
      "text": {
       "en": "“This is my beloved Son, in whom I am well pleased.”",
       "ru": "«Сей есть Сын Мой возлюбленный, в Котором Моё благоволение»."
-     }
+     },
+     "at": [
+      250,
+      60
+     ]
     }
    ],
    "columns": [
@@ -786,7 +891,13 @@
      "en": "He did not receive baptism as a confession of guilt of His own; He identified Himself with sinners, taking the steps we are to take <span class=\"cite-ref\">DA 111</span>. The words from heaven embrace humanity: God spoke to Jesus as our representative, and the same voice says to every believer, “This is My beloved child” <span class=\"cite-ref\">DA 113</span>. The baptism came in AD 27, the year Daniel’s prophecy had marked for the Anointed One <span class=\"cite-ref\">DA 233</span>.",
      "ru": "Он принял крещение не как признание собственной вины: Он отождествил Себя с грешниками и прошёл те шаги, которые должны пройти мы <span class=\"cite-ref\">DA 111</span>. Слова с неба относятся ко всему человечеству: Бог говорил с Иисусом как с нашим Представителем, и тот же голос говорит каждому верующему, что он — возлюбленное дитя <span class=\"cite-ref\">DA 113</span>. Крещение совершилось в 27 г. н. э. — в год, который пророчество Даниила указывало для Помазанника <span class=\"cite-ref\">DA 233</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/baptism.webp",
+    "thumb": "img/life-of-jesus/baptism-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "temptation",
@@ -834,7 +945,11 @@
      "text": {
       "en": "Appetite, and a doubt: “If thou be the Son of God.”",
       "ru": "Голод и сомнение: «Если Ты Сын Божий»."
-     }
+     },
+     "at": [
+      240,
+      345
+     ]
     },
     {
      "title": {
@@ -848,7 +963,11 @@
      "text": {
       "en": "Presumption. The tempter quoted a psalm, and left out part of it.",
       "ru": "Самонадеянность. Искуситель привёл псалом, опустив часть слов."
-     }
+     },
+     "at": [
+      205,
+      60
+     ]
     },
     {
      "title": {
@@ -862,7 +981,11 @@
      "text": {
       "en": "The crown without the cross, for one act of worship.",
       "ru": "Венец без креста — за один поклон."
-     }
+     },
+     "at": [
+      100,
+      150
+     ]
     },
     {
      "title": {
@@ -876,7 +999,11 @@
      "text": {
       "en": "The devil left Him for a season, and angels came and ministered to Him.",
       "ru": "Диавол отошёл от Него до времени, и ангелы приступили и служили Ему."
-     }
+     },
+     "at": [
+      560,
+      50
+     ]
     }
    ],
    "columns": [
@@ -898,7 +1025,13 @@
      "en": "Many think this conflict has no bearing on their own life, yet it is repeated in every human heart <span class=\"cite-ref\">DA 116</span>. He met it in our nature, after four thousand years had lessened the strength of the race, and began where the ruin began, with appetite <span class=\"cite-ref\">DA 117</span>. His only weapon was the word of God. Satan trembles and flees before the weakest soul who takes refuge in the name of Christ <span class=\"cite-ref\">DA 131</span>.",
      "ru": "Многие считают, что эта борьба не имеет отношения к их жизни, однако она повторяется в каждом человеческом сердце <span class=\"cite-ref\">DA 116</span>. Он вступил в неё в нашей природе, после того как четыре тысячи лет ослабили человеческий род, и начал там, где началось падение, — с аппетита <span class=\"cite-ref\">DA 117</span>. Его единственным оружием было Слово Божье. Сатана трепещет и бежит от самой слабой души, которая находит прибежище в имени Христа <span class=\"cite-ref\">DA 131</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/temptation.webp",
+    "thumb": "img/life-of-jesus/temptation-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "first-disciples",
@@ -946,7 +1079,11 @@
      "text": {
       "en": "“What seek ye?” “Come and see.” They stayed with Him that day.",
       "ru": "«Что вам надобно?» — «Пойдите и увидите». Они пробыли у Него день тот."
-     }
+     },
+     "at": [
+      255,
+      115
+     ]
     },
     {
      "title": {
@@ -960,7 +1097,11 @@
      "text": {
       "en": "Andrew first found his own brother. Jesus named him Cephas, a stone.",
       "ru": "Андрей первым нашёл своего брата. Иисус назвал его Кифой — камнем."
-     }
+     },
+     "at": [
+      100,
+      135
+     ]
     },
     {
      "title": {
@@ -974,7 +1115,11 @@
      "text": {
       "en": "The first to hear the words “Follow me.”",
       "ru": "Первый, кто услышал слова «Иди за Мною»."
-     }
+     },
+     "at": [
+      40,
+      100
+     ]
     },
     {
      "title": {
@@ -988,7 +1133,11 @@
      "text": {
       "en": "“Can there any good thing come out of Nazareth?” “Come and see.”",
       "ru": "«Из Назарета может ли быть что доброе?» — «Пойди и посмотри»."
-     }
+     },
+     "at": [
+      575,
+      82
+     ]
     }
    ],
    "columns": [
@@ -1010,7 +1159,13 @@
      "en": "With the calling of John, Andrew, Simon, Philip and Nathanael the foundation of the Christian church was laid. The example teaches personal effort: direct appeals to relatives, friends and neighbours <span class=\"cite-ref\">DA 141</span>. Philip did not argue with Nathanael’s prejudice; he said, “Come and see.” Nathanael had been praying under the fig tree for light, and came with an honest desire for truth <span class=\"cite-ref\">DA 140</span>.",
      "ru": "С призвания Иоанна, Андрея, Симона, Филиппа и Нафанаила было положено основание христианской церкви. Этот пример учит личному труду: прямому обращению к родным, друзьям и соседям <span class=\"cite-ref\">DA 141</span>. Филипп не стал спорить с предубеждением Нафанаила, а сказал: «Пойди и посмотри». Нафанаил молился под смоковницей о свете и пришёл с искренним желанием узнать истину <span class=\"cite-ref\">DA 140</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/first-disciples.webp",
+    "thumb": "img/life-of-jesus/first-disciples-thumb.webp",
+    "width": 1585,
+    "height": 992
+   }
   },
   {
    "id": "cana",
@@ -1058,7 +1213,11 @@
      "text": {
       "en": "“Whatsoever he saith unto you, do it.”",
       "ru": "«Что скажет Он вам, то сделайте»."
-     }
+     },
+     "at": [
+      140,
+      150
+     ]
     },
     {
      "title": {
@@ -1072,7 +1231,11 @@
      "text": {
       "en": "Kept for ritual washing; the servants filled them to the brim.",
       "ru": "Они стояли для обрядового омовения; слуги наполнили их до верха."
-     }
+     },
+     "at": [
+      300,
+      330
+     ]
     },
     {
      "title": {
@@ -1086,7 +1249,11 @@
      "text": {
       "en": "“Thou hast kept the good wine until now.”",
       "ru": "«Ты хорошее вино сберёг доселе»."
-     }
+     },
+     "at": [
+      575,
+      225
+     ]
     },
     {
      "title": {
@@ -1100,7 +1267,11 @@
      "text": {
       "en": "He “manifested forth his glory; and his disciples believed on him.”",
       "ru": "Он «явил славу Свою; и уверовали в Него ученики Его»."
-     }
+     },
+     "at": [
+      70,
+      150
+     ]
     }
    ],
    "columns": [
@@ -1122,7 +1293,13 @@
      "en": "He did not begin with some great work before the Sanhedrin but at a household gathering in a small village, showing His sympathy with people and His wish for their happiness <span class=\"cite-ref\">DA 144</span>. The wine He provided was unfermented, wholesome and refreshing <span class=\"cite-ref\">DA 149</span>. He reached hearts by going among people as one who desired their good: in the street, in homes, on the boats, in the synagogue and at the marriage feast <span class=\"cite-ref\">DA 151</span>.",
      "ru": "Он начал не с великого дела перед синедрионом, а с домашнего торжества в маленьком селении, показав Своё участие к людям и желание им счастья <span class=\"cite-ref\">DA 144</span>. Вино, которое Он дал, было неперебродившим, здоровым и освежающим <span class=\"cite-ref\">DA 149</span>. Он находил путь к сердцам, приходя к людям как Тот, Кто желает им добра: на улицах, в домах, в лодках, в синагоге и на брачном пиру <span class=\"cite-ref\">DA 151</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/cana.webp",
+    "thumb": "img/life-of-jesus/cana-thumb.webp",
+    "width": 1585,
+    "height": 992
+   }
   },
   {
    "id": "temple-cleansing",
@@ -1170,7 +1347,11 @@
      "text": {
       "en": "Oxen, sheep, doves and money-changers, in the place meant for prayer.",
       "ru": "Волы, овцы, голуби и меновщики — там, где должны молиться."
-     }
+     },
+     "at": [
+      540,
+      125
+     ]
     },
     {
      "title": {
@@ -1184,7 +1365,11 @@
      "text": {
       "en": "No one resisted Him.",
       "ru": "Никто не оказал Ему сопротивления."
-     }
+     },
+     "at": [
+      172,
+      228
+     ]
     },
     {
      "title": {
@@ -1198,7 +1383,11 @@
      "text": {
       "en": "The disciples remembered: “The zeal of thine house hath eaten me up.”",
       "ru": "Ученики вспомнили: «Ревность по доме Твоём снедает Меня»."
-     }
+     },
+     "at": [
+      300,
+      125
+     ]
     },
     {
      "title": {
@@ -1212,7 +1401,11 @@
      "text": {
       "en": "“Destroy this temple, and in three days I will raise it up.” He spoke of His body.",
       "ru": "«Разрушьте храм сей, и Я в три дня воздвигну его». Он говорил о храме тела Своего."
-     }
+     },
+     "at": [
+      585,
+      70
+     ]
     }
    ],
    "columns": [
@@ -1234,7 +1427,13 @@
      "en": "In cleansing the temple He announced His mission as the Messiah and entered on His work. The courts filled with unholy traffic pictured the heart defiled by selfish passion; only Christ can cleanse that temple, and He will not force His way in <span class=\"cite-ref\">DA 161</span>. The traders fled from a man who looked like a poor Galilean without rank, because for a moment divinity flashed through humanity <span class=\"cite-ref\">DA 162</span>.",
      "ru": "Очищением храма Он возвестил о Себе как о Мессии и приступил к Своему делу. Дворы, наполненные нечестивым торгом, изображали сердце, осквернённое себялюбивыми страстями; очистить этот храм может только Христос, и Он не войдёт в него насильно <span class=\"cite-ref\">DA 161</span>. Торговцы бежали от Человека, по виду бедного галилеянина без звания, потому что на миг сквозь человеческое просияло Божественное <span class=\"cite-ref\">DA 162</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/temple-cleansing.webp",
+    "thumb": "img/life-of-jesus/temple-cleansing-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "nicodemus",
@@ -1282,7 +1481,11 @@
      "text": {
       "en": "A Pharisee and a member of the council. He appears three times in John.",
       "ru": "Фарисей и член совета. В Евангелии от Иоанна он появляется трижды."
-     }
+     },
+     "at": [
+      545,
+      200
+     ]
     },
     {
      "title": {
@@ -1296,7 +1499,11 @@
      "text": {
       "en": "“Except a man be born again, he cannot see the kingdom of God.”",
       "ru": "«Если кто не родится свыше, не может увидеть Царствия Божия»."
-     }
+     },
+     "at": [
+      150,
+      200
+     ]
     },
     {
      "title": {
@@ -1310,7 +1517,11 @@
      "text": {
       "en": "You hear it and cannot trace it: so is everyone born of the Spirit.",
       "ru": "Голос его слышишь, а пути не знаешь: так бывает со всяким, рождённым от Духа."
-     }
+     },
+     "at": [
+      130,
+      38
+     ]
     },
     {
      "title": {
@@ -1324,7 +1535,11 @@
      "text": {
       "en": "Israel looked and lived. So must the Son of man be lifted up.",
       "ru": "Израиль взглянул и остался жив. Так должно быть вознесену Сыну Человеческому."
-     }
+     },
+     "at": [
+      355,
+      305
+     ]
     }
    ],
    "columns": [
@@ -1346,7 +1561,13 @@
      "en": "The wind is known by what it moves; so the Spirit’s work on the heart is seen in its results, though no one can tell the hour or trace the process <span class=\"cite-ref\">DA 172</span>. The light from the cross shows the love of God, and that love is drawing us; if we do not resist, we are led to the foot of the cross in repentance <span class=\"cite-ref\">DA 175–176</span>. Nicodemus hid the truth in his heart, and for three years there was little fruit; after the cross he came forward boldly, and spent his wealth to sustain the young church <span class=\"cite-ref\">DA 176–177</span>.",
      "ru": "Ветер узнают по тому, что он колышет; так и действие Духа на сердце видно по плодам, хотя никто не может назвать час или проследить, как это происходит <span class=\"cite-ref\">DA 172</span>. Свет креста открывает любовь Божью, и эта любовь влечёт нас; если мы не противимся, она приводит нас в покаянии к подножию креста <span class=\"cite-ref\">DA 175–176</span>. Никодим скрыл истину в сердце, и три года плодов почти не было видно; после креста он смело выступил вперёд и отдал своё богатство на поддержку молодой церкви <span class=\"cite-ref\">DA 176–177</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/nicodemus.webp",
+    "thumb": "img/life-of-jesus/nicodemus-thumb.webp",
+    "width": 1585,
+    "height": 992
+   }
   },
   {
    "id": "samaritan-woman",
@@ -1394,7 +1615,11 @@
      "text": {
       "en": "“Jesus therefore, being wearied with his journey, sat thus on the well.”",
       "ru": "«Иисус, утрудившись от пути, сел у колодезя»."
-     }
+     },
+     "at": [
+      275,
+      225
+     ]
     },
     {
      "title": {
@@ -1408,7 +1633,11 @@
      "text": {
       "en": "She came for water, and left her jar behind to tell the town.",
       "ru": "Она пришла за водой — и оставила свой водонос, чтобы рассказать о Нём городу."
-     }
+     },
+     "at": [
+      365,
+      218
+     ]
     },
     {
      "title": {
@@ -1422,7 +1651,11 @@
      "text": {
       "en": "His plainest claim to be the Messiah, made to a Samaritan woman.",
       "ru": "Самое прямое свидетельство о том, что Он Мессия, услышала самарянка."
-     }
+     },
+     "at": [
+      165,
+      205
+     ]
     },
     {
      "title": {
@@ -1436,7 +1669,11 @@
      "text": {
       "en": "The townspeople coming through the fields: “the Saviour of the world.”",
       "ru": "Горожане идут к Нему через поля: «Спаситель мира, Христос»."
-     }
+     },
+     "at": [
+      565,
+      140
+     ]
     }
    ],
    "columns": [
@@ -1458,7 +1695,13 @@
      "en": "He who made the ocean rested, weary, at the well, and depended on a stranger’s kindness for a drink of water; by asking a favour He awakened trust <span class=\"cite-ref\">DA 183–184</span>. As soon as she had found the Saviour, the woman brought others to Him, and proved a more effective missionary than His own disciples. Every true disciple is born into the kingdom of God as a missionary: the one who receives becomes a giver <span class=\"cite-ref\">DA 195</span>.",
      "ru": "Сотворивший океан, утомлённый, отдыхал у колодца и зависел от доброты незнакомки, чтобы напиться воды; попросив об одолжении, Он пробудил доверие <span class=\"cite-ref\">DA 183–184</span>. Едва найдя Спасителя, эта женщина привела к Нему других и оказалась более успешным миссионером, чем Его ученики. Каждый истинный ученик рождается в Царстве Божьем миссионером: получивший становится дающим <span class=\"cite-ref\">DA 195</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/samaritan-woman.webp",
+    "thumb": "img/life-of-jesus/samaritan-woman-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "bethesda",
@@ -1506,7 +1749,11 @@
      "text": {
       "en": "A multitude of the sick lay waiting for the moving of the water.",
       "ru": "Множество больных лежало, ожидая движения воды."
-     }
+     },
+     "at": [
+      440,
+      110
+     ]
     },
     {
      "title": {
@@ -1520,7 +1767,11 @@
      "text": {
       "en": "“I have no man … to put me into the pool.”",
       "ru": "«Не имею человека, который опустил бы меня в купальню»."
-     }
+     },
+     "at": [
+      490,
+      240
+     ]
     },
     {
      "title": {
@@ -1534,7 +1785,11 @@
      "text": {
       "en": "“Rise, take up thy bed, and walk.” It was the Sabbath.",
       "ru": "«Встань, возьми постель твою и ходи». Была суббота."
-     }
+     },
+     "at": [
+      500,
+      312
+     ]
     },
     {
      "title": {
@@ -1548,7 +1803,11 @@
      "text": {
       "en": "“My Father worketh hitherto, and I work.” They sought the more to kill Him.",
       "ru": "«Отец Мой доныне делает, и Я делаю». Они ещё более искали убить Его."
-     }
+     },
+     "at": [
+      120,
+      140
+     ]
     }
    ],
    "columns": [
@@ -1570,7 +1829,13 @@
      "en": "Jesus gave the man no assurance of divine help; he might have stopped to doubt and lost his one chance. He believed Christ’s word, acted on it, and received strength. Spiritual healing comes the same way: we are not to wait until we feel that we are made whole, but to believe His word and rise <span class=\"cite-ref\">DA 203</span>. God’s work of sustaining life never stops, and the demands on Him are even greater on the Sabbath than on other days; healing was in harmony with the Sabbath law <span class=\"cite-ref\">DA 206–207</span>.",
      "ru": "Иисус не давал больному никаких заверений в Божественной помощи; тот мог бы начать сомневаться и упустить единственную возможность. Он поверил слову Христа, поступил по нему и получил силу. Так же приходит и духовное исцеление: не следует ждать, пока почувствуешь себя здоровым, — нужно поверить Его слову и встать <span class=\"cite-ref\">DA 203</span>. Божий труд поддержания жизни не прекращается никогда, и в субботу от Него требуется даже больше, чем в другие дни; исцеление согласовалось с законом о субботе <span class=\"cite-ref\">DA 206–207</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/bethesda.webp",
+    "thumb": "img/life-of-jesus/bethesda-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "nazareth",
@@ -1618,7 +1883,11 @@
      "text": {
       "en": "Good news to the poor, liberty to captives, sight to the blind.",
       "ru": "Благая весть нищим, освобождение пленным, прозрение слепым."
-     }
+     },
+     "at": [
+      278,
+      205
+     ]
     },
     {
      "title": {
@@ -1632,7 +1901,11 @@
      "text": {
       "en": "They knew His family, and could get no further.",
       "ru": "Они знали Его семью — и дальше этого пойти не смогли."
-     }
+     },
+     "at": [
+      600,
+      215
+     ]
     },
     {
      "title": {
@@ -1646,7 +1919,11 @@
      "text": {
       "en": "God’s mercy to two foreigners was more than they could bear to hear.",
       "ru": "О милости Божьей к двум чужеземцам они слышать не захотели."
-     }
+     },
+     "at": [
+      150,
+      150
+     ]
     },
     {
      "title": {
@@ -1660,7 +1937,11 @@
      "text": {
       "en": "They meant to throw Him down; He passed through the midst of them.",
       "ru": "Его хотели свергнуть; Он прошёл посреди них."
-     }
+     },
+     "at": [
+      435,
+      38
+     ]
     }
    ],
    "columns": [
@@ -1682,7 +1963,13 @@
      "en": "He stood before them as a living expositor of the prophecies about Himself <span class=\"cite-ref\">DA 236–237</span>. When His words touched their pride they hurried Him to the brow of a precipice; angels were with Him in that crowd as they were with Lot in Sodom and with Elisha, and He passed out of their hands <span class=\"cite-ref\">DA 240</span>. He could not give them up without one more call to repentance, and near the end of His work in Galilee He came again <span class=\"cite-ref\">DA 241</span>.",
      "ru": "Он стоял перед ними как живой толкователь пророчеств о Себе <span class=\"cite-ref\">DA 236–237</span>. Когда Его слова задели их гордость, Его потащили к краю обрыва; ангелы были с Ним в этой толпе, как некогда с Лотом в Содоме и с Елисеем, и Он ушёл из их рук <span class=\"cite-ref\">DA 240</span>. Он не мог оставить их без ещё одного призыва к покаянию и в конце Своего труда в Галилее пришёл снова <span class=\"cite-ref\">DA 241</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/nazareth.webp",
+    "thumb": "img/life-of-jesus/nazareth-thumb.webp",
+    "width": 1585,
+    "height": 992
+   }
   },
   {
    "id": "fishers",
@@ -1731,7 +2018,11 @@
      "text": {
       "en": "He taught the crowd on the shore from Simon’s boat.",
       "ru": "Из лодки Симона Он учил народ, стоявший на берегу."
-     }
+     },
+     "at": [
+      100,
+      160
+     ]
     },
     {
      "title": {
@@ -1745,7 +2036,11 @@
      "text": {
       "en": "“We have toiled all the night … nevertheless at thy word I will let down the net.”",
       "ru": "«Мы трудились всю ночь и ничего не поймали, но по слову Твоему закину сеть»."
-     }
+     },
+     "at": [
+      480,
+      205
+     ]
     },
     {
      "title": {
@@ -1759,7 +2054,11 @@
      "text": {
       "en": "“Depart from me; for I am a sinful man, O Lord.”",
       "ru": "«Выйди от меня, Господи! потому что я человек грешный»."
-     }
+     },
+     "at": [
+      300,
+      205
+     ]
     },
     {
      "title": {
@@ -1773,7 +2072,11 @@
      "text": {
       "en": "Peter and Andrew, James and John “forsook all, and followed him.”",
       "ru": "Пётр и Андрей, Иаков и Иоанн «оставили всё и последовали за Ним»."
-     }
+     },
+     "at": [
+      560,
+      125
+     ]
     }
    ],
    "columns": [
@@ -1795,7 +2098,13 @@
      "en": "Peter was disheartened that night, thinking of John the Baptist in prison and of the little that seemed to come of Christ’s work <span class=\"cite-ref\">DA 245</span>. The sight of the miracle showed him his own unholiness in the presence of divinity. Until then none of the disciples had fully joined Jesus as fellow workers <span class=\"cite-ref\">DA 246</span>. He chose unlearned fishermen because they had not been schooled in the traditions of their time; they were men of native ability, humble and teachable <span class=\"cite-ref\">DA 250</span>.",
      "ru": "В ту ночь Пётр был подавлен, думая об Иоанне Крестителе в темнице и о том, как мало, казалось, приносит дело Христа <span class=\"cite-ref\">DA 245</span>. Чудо показало ему собственную нечистоту в присутствии Божества. До этого времени никто из учеников не соединился с Иисусом полностью как соработник <span class=\"cite-ref\">DA 246</span>. Он избрал неучёных рыбаков, потому что они не были воспитаны на преданиях своего времени; это были люди природных дарований, смиренные и готовые учиться <span class=\"cite-ref\">DA 250</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/fishers.webp",
+    "thumb": "img/life-of-jesus/fishers-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "capernaum",
@@ -1843,7 +2152,11 @@
      "text": {
       "en": "He taught with authority, and an unclean spirit obeyed Him.",
       "ru": "Он учил как власть имеющий, и нечистый дух повиновался Ему."
-     }
+     },
+     "at": [
+      575,
+      245
+     ]
     },
     {
      "title": {
@@ -1857,7 +2170,11 @@
      "text": {
       "en": "The fever left Simon’s wife’s mother. At sunset all the city was at the door.",
       "ru": "Тёщу Симона оставила горячка. На закате весь город собрался у дверей."
-     }
+     },
+     "at": [
+      432,
+      150
+     ]
     },
     {
      "title": {
@@ -1871,7 +2188,11 @@
      "text": {
       "en": "Before day He went out to pray; then on to the next towns.",
       "ru": "Задолго до рассвета Он вышел помолиться, а затем пошёл в ближние селения."
-     }
+     },
+     "at": [
+      140,
+      235
+     ]
     },
     {
      "title": {
@@ -1885,7 +2206,11 @@
      "text": {
       "en": "“Son, thy sins be forgiven thee.” Then: “Arise, and take up thy bed.”",
       "ru": "«Чадо! прощаются тебе грехи твои». И затем: «Встань, возьми постель твою»."
-     }
+     },
+     "at": [
+      330,
+      30
+     ]
     }
    ],
    "columns": [
@@ -1907,7 +2232,13 @@
      "en": "Capernaum lay on the highway from Damascus to Jerusalem and Egypt, so that people of many lands heard Him there and carried the report home <span class=\"cite-ref\">DA 252–253</span>. His teaching was unlike the cold, formal lessons of the scribes <span class=\"cite-ref\">DA 253</span>. The paralytic wanted relief from the burden of sin even more than a healed body <span class=\"cite-ref\">DA 267</span>. It took nothing less than creative power to restore that body, and the same power renews the heart <span class=\"cite-ref\">DA 269–270</span>.",
      "ru": "Капернаум стоял на большой дороге из Дамаска в Иерусалим и Египет, так что люди из многих стран слышали Его там и несли весть домой <span class=\"cite-ref\">DA 252–253</span>. Его учение не походило на холодные, заученные уроки книжников <span class=\"cite-ref\">DA 253</span>. Расслабленный желал освобождения от бремени греха даже больше, чем исцеления тела <span class=\"cite-ref\">DA 267</span>. Чтобы восстановить это тело, требовалась не меньшая сила, чем сила творения, и та же сила обновляет сердце <span class=\"cite-ref\">DA 269–270</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/capernaum.webp",
+    "thumb": "img/life-of-jesus/capernaum-thumb.webp",
+    "width": 1585,
+    "height": 992
+   }
   },
   {
    "id": "sermon",
@@ -1955,7 +2286,11 @@
      "text": {
       "en": "Then He chose twelve, “that they should be with him”.",
       "ru": "Затем Он избрал двенадцать, «чтобы с Ним были»."
-     }
+     },
+     "at": [
+      270,
+      170
+     ]
     },
     {
      "title": {
@@ -1969,7 +2304,11 @@
      "text": {
       "en": "Who is truly happy: the poor in spirit, the meek, the merciful, the pure in heart.",
       "ru": "Кто поистине счастлив: нищие духом, кроткие, милостивые, чистые сердцем."
-     }
+     },
+     "at": [
+      115,
+      165
+     ]
     },
     {
      "title": {
@@ -1983,7 +2322,11 @@
      "text": {
       "en": "The commandments carried from the act to the thought.",
       "ru": "Заповеди, обращённые не только к поступку, но и к помыслу."
-     }
+     },
+     "at": [
+      480,
+      85
+     ]
     },
     {
      "title": {
@@ -1997,7 +2340,11 @@
      "text": {
       "en": "The one who hears and does builds on rock.",
       "ru": "Слушающий и исполняющий строит на камне."
-     }
+     },
+     "at": [
+      115,
+      258
+     ]
     }
    ],
    "columns": [
@@ -2019,7 +2366,13 @@
      "en": "Choosing the Twelve was the first step in organizing the church that was to represent Him on earth <span class=\"cite-ref\">DA 291</span>. The sermon, though meant especially for them, was spoken in the hearing of the multitude <span class=\"cite-ref\">DA 298</span>. The people hoped for an earthly kingdom; without attacking their errors directly He set out to undo the work of false teaching and give them a right idea of His kingdom and His own character <span class=\"cite-ref\">DA 299</span>. Her book on this sermon is Thoughts From the Mount of Blessing (1896).",
      "ru": "Избрание Двенадцати было первым шагом к устройству церкви, которой предстояло представлять Его на земле <span class=\"cite-ref\">DA 291</span>. Проповедь, хотя и предназначалась прежде всего им, была сказана при народе <span class=\"cite-ref\">DA 298</span>. Люди надеялись на земное царство; не обличая их заблуждений прямо, Он стремился исправить плоды ложного воспитания и дать верное понятие о Своём Царстве и о Себе Самом <span class=\"cite-ref\">DA 299</span>. Этой проповеди посвящена её книга «Нагорная проповедь Христа» (1896)."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/sermon.webp",
+    "thumb": "img/life-of-jesus/sermon-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "nain",
@@ -2068,7 +2421,11 @@
      "text": {
       "en": "“Speak the word only, and my servant shall be healed.”",
       "ru": "«Скажи только слово, и выздоровеет слуга мой»."
-     }
+     },
+     "at": [
+      505,
+      50
+     ]
     },
     {
      "title": {
@@ -2082,7 +2439,11 @@
      "text": {
       "en": "Found in a Gentile; many will come from east and west.",
       "ru": "Она нашлась у язычника; многие придут с востока и запада."
-     }
+     },
+     "at": [
+      270,
+      155
+     ]
     },
     {
      "title": {
@@ -2096,7 +2457,11 @@
      "text": {
       "en": "Her only son. “He had compassion on her, and said unto her, Weep not.”",
       "ru": "Единственный сын. Он «сжалился над нею и сказал ей: не плачь»."
-     }
+     },
+     "at": [
+      120,
+      225
+     ]
     },
     {
      "title": {
@@ -2110,7 +2475,11 @@
      "text": {
       "en": "“Young man, I say unto thee, Arise.” And He delivered him to his mother.",
       "ru": "«Юноша! тебе говорю, встань!» И отдал его Иисус матери его."
-     }
+     },
+     "at": [
+      410,
+      290
+     ]
     }
    ],
    "columns": [
@@ -2132,7 +2501,13 @@
      "en": "The Jewish elders urged that the centurion was worthy; the centurion said, “I am not worthy.” He trusted not in his own goodness but in Christ’s mercy <span class=\"cite-ref\">DA 316–317</span>. At Nain He could not hold back His sympathy even though He was about to turn her grief to joy <span class=\"cite-ref\">DA 318</span>. He who stood by that mother watches with every mourner now, and His word is no less powerful than when it was spoken to the young man of Nain <span class=\"cite-ref\">DA 319</span>.",
      "ru": "Иудейские старейшины уверяли, что сотник достоин; сам же он говорил: «Я недостоин». Он полагался не на свою добродетель, а на милость Христа <span class=\"cite-ref\">DA 316–317</span>. В Наине Он не смог удержать сострадания, хотя и собирался обратить её горе в радость <span class=\"cite-ref\">DA 318</span>. Тот, Кто стоял рядом с этой матерью, и теперь рядом с каждым скорбящим, и слово Его так же сильно, как тогда, когда оно было сказано юноше из Наина <span class=\"cite-ref\">DA 319</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/nain.webp",
+    "thumb": "img/life-of-jesus/nain-thumb.webp",
+    "width": 1585,
+    "height": 992
+   }
   },
   {
    "id": "parables",
@@ -2181,7 +2556,11 @@
      "text": {
       "en": "The same seed everywhere; the difference is in the ground.",
       "ru": "Семя везде одно; различие — в почве."
-     }
+     },
+     "at": [
+      520,
+      50
+     ]
     },
     {
      "title": {
@@ -2195,7 +2574,11 @@
      "text": {
       "en": "Both grow together until the harvest.",
       "ru": "То и другое растёт вместе до жатвы."
-     }
+     },
+     "at": [
+      450,
+      92
+     ]
     },
     {
      "title": {
@@ -2209,7 +2592,11 @@
      "text": {
       "en": "The kingdom begins small and works unseen.",
       "ru": "Царство начинается с малого и действует незаметно."
-     }
+     },
+     "at": [
+      300,
+      45
+     ]
     },
     {
      "title": {
@@ -2223,7 +2610,11 @@
      "text": {
       "en": "Worth all a man has; and at the end, a separation.",
       "ru": "Оно стоит всего, что есть у человека; а в конце — разделение."
-     }
+     },
+     "at": [
+      42,
+      255
+     ]
     }
    ],
    "columns": [
@@ -2245,7 +2636,13 @@
      "en": "The Desire of Ages only notes that beside the sea that day He spoke His first parables <span class=\"cite-ref\">DA 333</span>. Her book on them is Christ’s Object Lessons: in His parables the unknown was illustrated by the known, divine truths by the earthly things the people knew best <span class=\"cite-ref\">COL 17</span>. The sower is Christ, who left His home of security and peace to sow; the seed is the word of God <span class=\"cite-ref\">COL 33–36</span>.",
      "ru": "В «Желании веков» лишь отмечено, что в тот день у моря Он произнёс Свои первые притчи <span class=\"cite-ref\">DA 333</span>. Им посвящена её книга «Наглядные уроки Христа»: в притчах неизвестное пояснялось известным, Божественные истины — земными вещами, лучше всего знакомыми людям <span class=\"cite-ref\">COL 17</span>. Сеятель — это Христос, оставивший Свой дом, где были безопасность и мир, чтобы сеять; семя — слово Божье <span class=\"cite-ref\">COL 33–36</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/parables.webp",
+    "thumb": "img/life-of-jesus/parables-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "storm",
@@ -2294,7 +2691,11 @@
      "text": {
       "en": "“Master, carest thou not that we perish?”",
       "ru": "«Учитель! неужели Тебе нужды нет, что мы погибаем?»"
-     }
+     },
+     "at": [
+      240,
+      200
+     ]
     },
     {
      "title": {
@@ -2308,7 +2709,11 @@
      "text": {
       "en": "“What manner of man is this, that even the wind and the sea obey him?”",
       "ru": "«Кто же Сей, что и ветер и море повинуются Ему?»"
-     }
+     },
+     "at": [
+      345,
+      165
+     ]
     },
     {
      "title": {
@@ -2322,7 +2727,11 @@
      "text": {
       "en": "No chain could hold him. They found him clothed, and in his right mind.",
       "ru": "Его не удерживали никакие цепи. Его нашли одетым и в здравом уме."
-     }
+     },
+     "at": [
+      545,
+      133
+     ]
     },
     {
      "title": {
@@ -2336,7 +2745,11 @@
      "text": {
       "en": "He told in Decapolis what great things Jesus had done for him.",
       "ru": "Он проповедовал в Десятиградии, что сотворил с ним Иисус."
-     }
+     },
+     "at": [
+      585,
+      190
+     ]
     }
    ],
    "columns": [
@@ -2358,7 +2771,13 @@
      "en": "When He was awakened to meet the storm He was in perfect peace; He rested not in His own almighty power but in the Father’s care, and so may we <span class=\"cite-ref\">DA 336</span>. The two restored demoniacs were the first missionaries Christ sent to the Decapolis. They had heard Him only a few minutes, but they could tell what they knew, what they had seen and felt of His power; that is what everyone can do whose heart has been touched <span class=\"cite-ref\">DA 340</span>.",
      "ru": "Когда Его разбудили навстречу буре, Он был совершенно спокоен; Он полагался не на Своё всемогущество, а на заботу Отца, — так можем и мы <span class=\"cite-ref\">DA 336</span>. Двое исцелённых бесноватых стали первыми миссионерами, которых Христос послал в Десятиградие. Они слушали Его лишь несколько минут, но могли рассказать то, что знали, что видели и испытали от Его силы; это может каждый, чьего сердца Он коснулся <span class=\"cite-ref\">DA 340</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/storm.webp",
+    "thumb": "img/life-of-jesus/storm-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "jairus",
@@ -2406,7 +2825,11 @@
      "text": {
       "en": "A ruler of the synagogue at Jesus’ feet: his only daughter lay dying.",
       "ru": "Начальник синагоги у ног Иисуса: его единственная дочь при смерти."
-     }
+     },
+     "at": [
+      445,
+      125
+     ]
     },
     {
      "title": {
@@ -2420,7 +2843,11 @@
      "text": {
       "en": "Twelve years ill. “Daughter, thy faith hath made thee whole.”",
       "ru": "Двенадцать лет болезни. «Дщерь! вера твоя спасла тебя»."
-     }
+     },
+     "at": [
+      250,
+      295
+     ]
     },
     {
      "title": {
@@ -2434,7 +2861,11 @@
      "text": {
       "en": "Spoken when the message came that she was dead.",
       "ru": "Это сказано, когда пришла весть, что она умерла."
-     }
+     },
+     "at": [
+      290,
+      185
+     ]
     },
     {
      "title": {
@@ -2448,7 +2879,11 @@
      "text": {
       "en": "He took her by the hand. She was twelve years old.",
       "ru": "Он взял её за руку. Ей было двенадцать лет."
-     }
+     },
+     "at": [
+      470,
+      230
+     ]
     }
    ],
    "columns": [
@@ -2470,7 +2905,13 @@
      "en": "He spoke to the child softly, in the familiar language of her home <span class=\"cite-ref\">DA 343</span>. The crowd that pressed on Him felt nothing; the woman who touched Him believing received healing. So it is with faith: to talk of religious things in a casual way, or to believe about Christ, brings no power; saving faith is the touch that takes Him as a personal Saviour <span class=\"cite-ref\">DA 347</span>.",
      "ru": "Он обратился к девочке тихо, на родном языке её дома <span class=\"cite-ref\">DA 343</span>. Теснившаяся вокруг толпа ничего не ощутила; женщина, прикоснувшаяся с верой, получила исцеление. Так и с верой: говорить о духовном между прочим или просто верить сведениям о Христе — не даёт силы; спасающая вера есть прикосновение, принимающее Его как личного Спасителя <span class=\"cite-ref\">DA 347</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/jairus.webp",
+    "thumb": "img/life-of-jesus/jairus-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "five-thousand",
@@ -2520,7 +2961,11 @@
      "text": {
       "en": "A boy’s food, found by Andrew. He gave thanks and distributed.",
       "ru": "Еда мальчика, которого нашёл Андрей. Он воздал благодарение и раздал."
-     }
+     },
+     "at": [
+      290,
+      312
+     ]
     },
     {
      "title": {
@@ -2534,7 +2979,11 @@
      "text": {
       "en": "“Gather up the fragments that remain, that nothing be lost.”",
       "ru": "«Соберите оставшиеся куски, чтобы ничего не пропало»."
-     }
+     },
+     "at": [
+      70,
+      185
+     ]
     },
     {
      "title": {
@@ -2548,7 +2997,11 @@
      "text": {
       "en": "He sent the disciples away and went up the mountain alone to pray.",
       "ru": "Он отослал учеников, а Сам взошёл на гору помолиться наедине."
-     }
+     },
+     "at": [
+      420,
+      110
+     ]
     },
     {
      "title": {
@@ -2562,7 +3015,11 @@
      "text": {
       "en": "In the fourth watch He came walking on the sea, and Peter stepped out to Him.",
       "ru": "В четвёртую стражу Он пришёл по морю, и Пётр вышел к Нему из лодки."
-     }
+     },
+     "at": [
+      560,
+      88
+     ]
     }
    ],
    "columns": [
@@ -2584,7 +3041,13 @@
      "en": "He told Philip, “Give ye them to eat”, to test the disciple’s faith <span class=\"cite-ref\">DA 365</span>. “Gather up the fragments” teaches that nothing is to be wasted, in temporal things or spiritual <span class=\"cite-ref\">DA 368</span>. The disciples joined the crowd in wanting Him crowned at once <span class=\"cite-ref\">DA 377–378</span>. When trouble comes we are often like Peter, looking at the waves instead of the Saviour; He did not call Peter to Him to let him perish <span class=\"cite-ref\">DA 382</span>.",
      "ru": "Он сказал Филиппу: «Вы дайте им есть», испытывая веру ученика <span class=\"cite-ref\">DA 365</span>. Слова «соберите оставшиеся куски» учат ничего не растрачивать — ни в земном, ни в духовном <span class=\"cite-ref\">DA 368</span>. Ученики вместе с народом желали немедленно провозгласить Его царём <span class=\"cite-ref\">DA 377–378</span>. В беде мы часто подобны Петру: смотрим на волны, а не на Спасителя; Он позвал Петра к Себе не для того, чтобы дать ему погибнуть <span class=\"cite-ref\">DA 382</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/five-thousand.webp",
+    "thumb": "img/life-of-jesus/five-thousand-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "bread-of-life",
@@ -2632,7 +3095,11 @@
      "text": {
       "en": "“Labour not for the meat which perisheth.”",
       "ru": "«Старайтесь не о пище тленной»."
-     }
+     },
+     "at": [
+      520,
+      92
+     ]
     },
     {
      "title": {
@@ -2646,7 +3113,11 @@
      "text": {
       "en": "“I am the bread of life: he that cometh to me shall never hunger.”",
       "ru": "«Я есмь хлеб жизни; приходящий ко Мне не будет алкать»."
-     }
+     },
+     "at": [
+      150,
+      155
+     ]
     },
     {
      "title": {
@@ -2660,7 +3131,11 @@
      "text": {
       "en": "Many of His disciples went back and walked no more with Him.",
       "ru": "Многие из учеников Его отошли от Него и уже не ходили с Ним."
-     }
+     },
+     "at": [
+      600,
+      170
+     ]
     },
     {
      "title": {
@@ -2674,7 +3149,11 @@
      "text": {
       "en": "“Lord, to whom shall we go? thou hast the words of eternal life.”",
       "ru": "«Господи! к кому нам идти? Ты имеешь глаголы вечной жизни»."
-     }
+     },
+     "at": [
+      345,
+      185
+     ]
     }
    ],
    "columns": [
@@ -2696,7 +3175,13 @@
      "en": "To eat His flesh and drink His blood is to receive Him as a personal Saviour, to take in His word until it becomes the life of the soul <span class=\"cite-ref\">DA 389–390</span>. The test was too great: the enthusiasm of those who had wanted to crown Him by force grew cold <span class=\"cite-ref\">DA 391</span>. Those who turned away came under another spirit and joined His enemies. He knew what they would do, and gave them the truth plainly rather than hold them by false hopes <span class=\"cite-ref\">DA 392–394</span>.",
      "ru": "Есть Его плоть и пить Его кровь — значит принять Его как личного Спасителя, усваивать Его слово, пока оно не станет жизнью души <span class=\"cite-ref\">DA 389–390</span>. Испытание оказалось слишком трудным: пыл тех, кто хотел силой провозгласить Его царём, остыл <span class=\"cite-ref\">DA 391</span>. Отвернувшимися овладел иной дух, и они примкнули к Его врагам. Он знал, как они поступят, и всё же прямо сказал им истину, не желая удерживать их ложными надеждами <span class=\"cite-ref\">DA 392–394</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/bread-of-life.webp",
+    "thumb": "img/life-of-jesus/bread-of-life-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "syrophoenician",
@@ -2745,7 +3230,11 @@
      "text": {
       "en": "He entered a house and wanted no one to know; He could not be hid.",
       "ru": "Он вошёл в дом и не хотел, чтобы кто узнал; но не мог утаиться."
-     }
+     },
+     "at": [
+      470,
+      98
+     ]
     },
     {
      "title": {
@@ -2759,7 +3248,11 @@
      "text": {
       "en": "Yet she cried, “Thou Son of David”.",
       "ru": "И всё же она взывала: «Сын Давидов»."
-     }
+     },
+     "at": [
+      440,
+      225
+     ]
     },
     {
      "title": {
@@ -2773,7 +3266,11 @@
      "text": {
       "en": "“Truth, Lord: yet the dogs eat of the crumbs.”",
       "ru": "«Так, Господи! но и псы едят крохи»."
-     }
+     },
+     "at": [
+      110,
+      165
+     ]
     },
     {
      "title": {
@@ -2787,7 +3284,11 @@
      "text": {
       "en": "Her daughter was made whole from that very hour.",
       "ru": "Дочь её исцелилась в тот же час."
-     }
+     },
+     "at": [
+      262,
+      135
+     ]
     }
    ],
    "columns": [
@@ -2809,7 +3310,13 @@
      "en": "He received her as the Jews would have done, so that His disciples might see how cold and heartless that treatment was, and then how He Himself dealt with her <span class=\"cite-ref\">DA 400</span>. This was the only miracle of that journey; it was for this that He went to the borders of Tyre and Sidon <span class=\"cite-ref\">DA 402</span>. The wall of pride that divided Jew and Gentile was to be broken down: no one is shut out from His love by race, rank or creed <span class=\"cite-ref\">DA 403</span>.",
      "ru": "Он принял её так, как приняли бы иудеи, чтобы ученики увидели, как холодно и бессердечно такое обращение, а затем — как поступает Он Сам <span class=\"cite-ref\">DA 400</span>. Это было единственное чудо того путешествия; ради него Он и пришёл в пределы Тирские и Сидонские <span class=\"cite-ref\">DA 402</span>. Стена гордости, разделявшая иудеев и язычников, должна была пасть: никто не лишён Его любви из-за происхождения, положения или вероисповедания <span class=\"cite-ref\">DA 403</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/syrophoenician.webp",
+    "thumb": "img/life-of-jesus/syrophoenician-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "peter-confession",
@@ -2857,7 +3364,11 @@
      "text": {
       "en": "“Thou art the Christ, the Son of the living God.”",
       "ru": "«Ты — Христос, Сын Бога Живаго»."
-     }
+     },
+     "at": [
+      215,
+      185
+     ]
     },
     {
      "title": {
@@ -2871,7 +3382,11 @@
      "text": {
       "en": "The church is built on Christ, and the gates of hell shall not prevail.",
       "ru": "Церковь созидается на Христе, и врата ада не одолеют её."
-     }
+     },
+     "at": [
+      400,
+      60
+     ]
     },
     {
      "title": {
@@ -2885,7 +3400,11 @@
      "text": {
       "en": "Peter rebuked Him: “Get thee behind me, Satan.”",
       "ru": "Пётр стал прекословить Ему: «Отойди от Меня, сатана!»"
-     }
+     },
+     "at": [
+      345,
+      190
+     ]
     },
     {
      "title": {
@@ -2899,7 +3418,11 @@
      "text": {
       "en": "“What is a man profited, if he shall gain the whole world, and lose his own soul?”",
       "ru": "«Какая польза человеку, если он приобретёт весь мир, а душе своей повредит?»"
-     }
+     },
+     "at": [
+      480,
+      195
+     ]
     }
    ],
    "columns": [
@@ -2921,7 +3444,13 @@
      "en": "The truth Peter confessed is the foundation of the believer’s faith <span class=\"cite-ref\">DA 412</span>. “Peter” means a stone, a rolling stone; he was not the rock on which the church was founded, for the gates of hell did prevail against him when he denied his Lord. The church is built on Christ, the Rock, and in giving the keys Jesus honoured Peter as the representative of the whole body of believers <span class=\"cite-ref\">DA 413</span>. To take the cross then meant the most shameful of deaths <span class=\"cite-ref\">DA 416–417</span>.",
      "ru": "Истина, которую исповедал Пётр, — основание веры каждого верующего <span class=\"cite-ref\">DA 412</span>. «Пётр» значит камень, катящийся камень; он не был той скалой, на которой основана церковь, ибо врата ада одолели его, когда он отрёкся от Господа. Церковь построена на Христе, Скале, а вручая ключи, Иисус почтил Петра как представителя всех верующих <span class=\"cite-ref\">DA 413</span>. Взять крест означало тогда самую позорную смерть <span class=\"cite-ref\">DA 416–417</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/peter-confession.webp",
+    "thumb": "img/life-of-jesus/peter-confession-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "transfiguration",
@@ -2969,7 +3498,11 @@
      "text": {
       "en": "As He prayed, the fashion of His countenance was altered.",
       "ru": "Когда Он молился, вид лица Его изменился."
-     }
+     },
+     "at": [
+      328,
+      105
+     ]
     },
     {
      "title": {
@@ -2983,7 +3516,11 @@
      "text": {
       "en": "They spoke of His decease, which He should accomplish at Jerusalem.",
       "ru": "Они говорили об исходе Его, который Ему надлежало совершить в Иерусалиме."
-     }
+     },
+     "at": [
+      200,
+      115
+     ]
     },
     {
      "title": {
@@ -2997,7 +3534,11 @@
      "text": {
       "en": "“This is my beloved Son … hear ye him.” Then they saw “Jesus only”.",
       "ru": "«Сей есть Сын Мой Возлюбленный… Его слушайте». И они «никого не увидели, кроме одного Иисуса»."
-     }
+     },
+     "at": [
+      125,
+      40
+     ]
     },
     {
      "title": {
@@ -3011,7 +3552,11 @@
      "text": {
       "en": "“Lord, I believe; help thou mine unbelief.”",
       "ru": "«Верую, Господи! помоги моему неверию»."
-     }
+     },
+     "at": [
+      40,
+      135
+     ]
     }
    ],
    "columns": [
@@ -3033,7 +3578,13 @@
      "en": "The scene was the kingdom of glory in miniature: Christ the King; Moses, who died and was raised, standing for those who will come from their graves; Elijah, taken to heaven without dying, for those who will be alive when Christ comes <span class=\"cite-ref\">DA 421–422</span>. In the valley the father’s cry, “help Thou mine unbelief”, was enough; and the nine had failed because of unbelief and want of prayer <span class=\"cite-ref\">DA 428–431</span>.",
      "ru": "Эта картина была Царством славы в малом виде: Христос — Царь; Моисей, умерший и воскрешённый, представляет тех, кто выйдет из могил; Илия, взятый на небо без смерти, — тех, кто будет жив при пришествии Христа <span class=\"cite-ref\">DA 421–422</span>. В долине оказалось достаточно крика отца «помоги моему неверию»; а девять учеников не смогли помочь из-за неверия и недостатка молитвы <span class=\"cite-ref\">DA 428–431</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/transfiguration.webp",
+    "thumb": "img/life-of-jesus/transfiguration-thumb.webp",
+    "width": 1585,
+    "height": 992
+   }
   },
   {
    "id": "tabernacles",
@@ -3081,7 +3632,11 @@
      "text": {
       "en": "“How knoweth this man letters, having never learned?”",
       "ru": "«Как Он знает Писания, не учившись?»"
-     }
+     },
+     "at": [
+      592,
+      58
+     ]
     },
     {
      "title": {
@@ -3095,7 +3650,11 @@
      "text": {
       "en": "On the last, great day of the feast: “If any man thirst, let him come unto me, and drink.”",
       "ru": "В последний, великий день праздника: «Кто жаждет, иди ко Мне и пей»."
-     }
+     },
+     "at": [
+      258,
+      38
+     ]
     },
     {
      "title": {
@@ -3109,7 +3668,11 @@
      "text": {
       "en": "Sent to arrest Him, they came back saying, “Never man spake like this man.”",
       "ru": "Посланные схватить Его, они вернулись со словами: «Никогда человек не говорил так, как Этот Человек»."
-     }
+     },
+     "at": [
+      420,
+      180
+     ]
     },
     {
      "title": {
@@ -3123,7 +3686,11 @@
      "text": {
       "en": "“Neither do I condemn thee: go, and sin no more.”",
       "ru": "«И Я не осуждаю тебя; иди и впредь не греши»."
-     }
+     },
+     "at": [
+      375,
+      285
+     ]
     }
    ],
    "columns": [
@@ -3145,7 +3712,13 @@
      "en": "She describes the priest drawing a flagon of water and carrying it up the temple steps to the sound of trumpets; it was then that Jesus cried, “If any man thirst” <span class=\"cite-ref\">DA 448–449, 453</span>. In pardoning the woman He did not palliate sin or lessen the sense of guilt; He sought not to condemn but to save, and her accusers, not she, went away condemned <span class=\"cite-ref\">DA 461–462</span>.",
      "ru": "Она описывает, как священник зачерпывал сосуд воды и под звуки труб нёс его по ступеням храма; тогда и раздался возглас Иисуса: «Кто жаждет» <span class=\"cite-ref\">DA 448–449, 453</span>. Прощая женщину, Он не оправдывал греха и не умалял вины; Он стремился не осудить, а спасти, и осуждёнными ушли не она, а её обвинители <span class=\"cite-ref\">DA 461–462</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/tabernacles.webp",
+    "thumb": "img/life-of-jesus/tabernacles-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "blind-man",
@@ -3194,7 +3767,11 @@
      "text": {
       "en": "Neither he nor his parents: the works of God were to be shown in him.",
       "ru": "Ни он, ни родители его: на нём должны были явиться дела Божьи."
-     }
+     },
+     "at": [
+      250,
+      118
+     ]
     },
     {
      "title": {
@@ -3208,7 +3785,11 @@
      "text": {
       "en": "“He went his way therefore, and washed, and came seeing.”",
       "ru": "«Он пошёл и умылся, и пришёл зрячим»."
-     }
+     },
+     "at": [
+      410,
+      165
+     ]
     },
     {
      "title": {
@@ -3222,7 +3803,11 @@
      "text": {
       "en": "“One thing I know, that, whereas I was blind, now I see.” They cast him out.",
       "ru": "«Одно знаю, что я был слеп, а теперь вижу». И выгнали его вон."
-     }
+     },
+     "at": [
+      600,
+      185
+     ]
     },
     {
      "title": {
@@ -3236,7 +3821,11 @@
      "text": {
       "en": "Jesus found him. “The good shepherd giveth his life for the sheep.”",
       "ru": "Иисус нашёл его. «Пастырь добрый полагает жизнь свою за овец»."
-     }
+     },
+     "at": [
+      110,
+      195
+     ]
     }
    ],
    "columns": [
@@ -3258,7 +3847,13 @@
      "en": "The Jews generally believed that every affliction was the penalty of some sin of the sufferer or his parents. Suffering does come from the breaking of God’s law, but that truth had been perverted, and Jesus corrected it <span class=\"cite-ref\">DA 470–471</span>. There was no healing virtue in the clay or the pool; the virtue was in Christ <span class=\"cite-ref\">DA 471</span>. Cast out by the rabbis, the man was sought out by the Shepherd, who knows each of His sheep by name <span class=\"cite-ref\">DA 473–480</span>.",
      "ru": "Иудеи обычно считали, что всякое страдание — наказание за грех самого страдающего или его родителей. Страдание действительно происходит от нарушения Божьего закона, но эта истина была извращена, и Иисус исправил её <span class=\"cite-ref\">DA 470–471</span>. Целебной силы не было ни в брении, ни в купальне: сила была во Христе <span class=\"cite-ref\">DA 471</span>. Изгнанного раввинами человека отыскал Пастырь, Который знает каждую Свою овцу по имени <span class=\"cite-ref\">DA 473–480</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/blind-man.webp",
+    "thumb": "img/life-of-jesus/blind-man-thumb.webp",
+    "width": 1585,
+    "height": 992
+   }
   },
   {
    "id": "good-samaritan",
@@ -3307,7 +3902,11 @@
      "text": {
       "en": "He knew the law: love God, and thy neighbour as thyself.",
       "ru": "Закон он знал: возлюби Бога и ближнего твоего, как самого себя."
-     }
+     },
+     "at": [
+      455,
+      292
+     ]
     },
     {
      "title": {
@@ -3321,7 +3920,11 @@
      "text": {
       "en": "Each saw him, and passed by on the other side.",
       "ru": "Каждый увидел его и прошёл мимо."
-     }
+     },
+     "at": [
+      452,
+      80
+     ]
     },
     {
      "title": {
@@ -3335,7 +3938,11 @@
      "text": {
       "en": "Oil and wine, his own beast, an inn, two pence, and a promise to return.",
       "ru": "Масло и вино, свой осёл, гостиница, два динария и обещание вернуться."
-     }
+     },
+     "at": [
+      215,
+      235
+     ]
     },
     {
      "title": {
@@ -3349,7 +3956,11 @@
      "text": {
       "en": "He turned the question round: not who is my neighbour, but to whom am I a neighbour.",
       "ru": "Он перевернул вопрос: не кто мой ближний, а кому ближний я."
-     }
+     },
+     "at": [
+      350,
+      242
+     ]
     }
    ],
    "columns": [
@@ -3371,7 +3982,13 @@
      "en": "This was no imaginary scene but something that had happened, and the priest and the Levite were among His hearers <span class=\"cite-ref\">DA 499</span>. Our neighbour is not only one of our own church or faith; it has no reference to race, colour or class. Our neighbour is everyone who needs our help <span class=\"cite-ref\">DA 503</span>. In the Samaritan Jesus gave a picture of Himself and His mission: man had been robbed, bruised and left to perish, and He left His glory to come to our rescue <span class=\"cite-ref\">DA 503–504</span>.",
      "ru": "Это был не вымысел, а действительный случай, и священник с левитом находились среди слушавших <span class=\"cite-ref\">DA 499</span>. Ближний — не только член нашей церкви или единоверец; раса, цвет кожи и сословие здесь ни при чём. Ближний — всякий, кто нуждается в нашей помощи <span class=\"cite-ref\">DA 503</span>. В образе самарянина Иисус изобразил Себя и Своё дело: человек был ограблен, изранен и оставлен погибать, и Он оставил Свою славу, чтобы прийти на помощь <span class=\"cite-ref\">DA 503–504</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/good-samaritan.webp",
+    "thumb": "img/life-of-jesus/good-samaritan-thumb.webp",
+    "width": 1585,
+    "height": 992
+   }
   },
   {
    "id": "prodigal",
@@ -3417,7 +4034,11 @@
      "text": {
       "en": "“This man receiveth sinners, and eateth with them.”",
       "ru": "«Он принимает грешников и ест с ними»."
-     }
+     },
+     "at": [
+      550,
+      150
+     ]
     },
     {
      "title": {
@@ -3431,7 +4052,11 @@
      "text": {
       "en": "The shepherd goes after it until he finds it.",
       "ru": "Пастух идёт за ней, пока не найдёт."
-     }
+     },
+     "at": [
+      498,
+      145
+     ]
     },
     {
      "title": {
@@ -3445,7 +4070,11 @@
      "text": {
       "en": "Lost in the house; she lights a candle and sweeps.",
       "ru": "Потеряна в доме; женщина зажигает свечу и метёт."
-     }
+     },
+     "at": [
+      70,
+      135
+     ]
     },
     {
      "title": {
@@ -3459,7 +4088,11 @@
      "text": {
       "en": "“When he was yet a great way off, his father saw him, and had compassion, and ran.”",
       "ru": "«Когда он был ещё далеко, увидел его отец его и сжалился; и, побежав, пал ему на шею»."
-     }
+     },
+     "at": [
+      330,
+      150
+     ]
     }
    ],
    "columns": [
@@ -3481,7 +4114,13 @@
      "en": "The Desire of Ages does not retell these parables; they are in Christ’s Object Lessons <span class=\"cite-ref\">COL 185, 198</span>. There she writes that the strayed sheep cannot find its own way back and must be sought, and that God makes the first advance: while we were in rebellion He went out to seek us <span class=\"cite-ref\">COL 187–189</span>.",
      "ru": "В «Желании веков» эти притчи не пересказываются; они разобраны в «Наглядных уроках Христа» <span class=\"cite-ref\">COL 185, 198</span>. Там она пишет, что заблудившаяся овца не может сама найти дорогу назад и её нужно искать и что первый шаг делает Бог: когда мы ещё противились Ему, Он вышел искать нас <span class=\"cite-ref\">COL 187–189</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/prodigal.webp",
+    "thumb": "img/life-of-jesus/prodigal-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "lazarus",
@@ -3531,7 +4170,11 @@
      "text": {
       "en": "The home He loved. “Lord, behold, he whom thou lovest is sick.”",
       "ru": "Дом, который Он любил. «Господи! вот, кого Ты любишь, болен»."
-     }
+     },
+     "at": [
+      300,
+      170
+     ]
     },
     {
      "title": {
@@ -3545,7 +4188,11 @@
      "text": {
       "en": "“Our friend Lazarus sleepeth; but I go, that I may awake him out of sleep.”",
       "ru": "«Лазарь, друг наш, уснул; но Я иду разбудить его»."
-     }
+     },
+     "at": [
+      200,
+      140
+     ]
     },
     {
      "title": {
@@ -3559,7 +4206,11 @@
      "text": {
       "en": "The shortest verse in the Bible.",
       "ru": "Один из самых коротких стихов Библии."
-     }
+     },
+     "at": [
+      90,
+      175
+     ]
     },
     {
      "title": {
@@ -3573,7 +4224,11 @@
      "text": {
       "en": "“Loose him, and let him go.”",
       "ru": "«Развяжите его, пусть идёт»."
-     }
+     },
+     "at": [
+      495,
+      165
+     ]
     }
    ],
    "columns": [
@@ -3595,7 +4250,13 @@
      "en": "Had Christ been in the sickroom Lazarus would not have died, so He stayed away; this crowning miracle was to set the seal of God on His work and His claim to divinity <span class=\"cite-ref\">DA 528–529</span>. In Christ is life original, unborrowed, underived <span class=\"cite-ref\">DA 530</span>. He wept not only for that grave: the weight of the grief of ages was upon Him <span class=\"cite-ref\">DA 534</span>. Martha’s words that the body had lain four days left His enemies no room to call it a deception <span class=\"cite-ref\">DA 534–535</span>.",
      "ru": "Будь Христос у постели больного, Лазарь не умер бы, поэтому Он не пришёл сразу; это венчающее чудо должно было положить печать Божью на Его дело и на Его Божественность <span class=\"cite-ref\">DA 528–529</span>. Во Христе — жизнь изначальная, незаимствованная, ни от кого не производная <span class=\"cite-ref\">DA 530</span>. Он плакал не только об этой могиле: на Нём лежало бремя скорби всех веков <span class=\"cite-ref\">DA 534</span>. Слова Марфы о том, что тело лежит уже четыре дня, не оставили Его врагам возможности назвать случившееся обманом <span class=\"cite-ref\">DA 534–535</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/lazarus.webp",
+    "thumb": "img/life-of-jesus/lazarus-thumb.webp",
+    "width": 1585,
+    "height": 992
+   }
   },
   {
    "id": "children",
@@ -3643,7 +4304,11 @@
      "text": {
       "en": "They brought young children for Him to touch, and the disciples rebuked them.",
       "ru": "Они принесли детей, чтобы Он прикоснулся к ним, а ученики не допускали."
-     }
+     },
+     "at": [
+      440,
+      175
+     ]
     },
     {
      "title": {
@@ -3657,7 +4322,11 @@
      "text": {
       "en": "He was much displeased with the disciples. “Of such is the kingdom of God.”",
       "ru": "Он вознегодовал на учеников. «Таковых есть Царствие Божие»."
-     }
+     },
+     "at": [
+      215,
+      218
+     ]
     },
     {
      "title": {
@@ -3671,7 +4340,11 @@
      "text": {
       "en": "“Jesus beholding him loved him, and said unto him, One thing thou lackest.”",
       "ru": "«Иисус, взглянув на него, полюбил его и сказал ему: одного тебе недостаёт»."
-     }
+     },
+     "at": [
+      585,
+      130
+     ]
     },
     {
      "title": {
@@ -3685,7 +4358,11 @@
      "text": {
       "en": "“With men it is impossible, but not with God.”",
       "ru": "«Человекам это невозможно, но не Богу»."
-     }
+     },
+     "at": [
+      585,
+      205
+     ]
     }
    ],
    "columns": [
@@ -3707,7 +4384,13 @@
      "en": "Jesus knows the burden of every mother’s heart; He had a mother who struggled with poverty <span class=\"cite-ref\">DA 512</span>. Children are the most open to the gospel and can be Christians with an experience suited to their years <span class=\"cite-ref\">DA 515</span>. He looked at the young ruler, loved him, and longed to give him the peace he lacked. One thing was wanting, but it was a vital principle: he needed the love of God in the soul, and he chose his possessions instead <span class=\"cite-ref\">DA 519–520</span>.",
      "ru": "Иисус знает бремя сердца каждой матери: у Него Самого была Мать, боровшаяся с нуждой <span class=\"cite-ref\">DA 512</span>. Дети более всех восприимчивы к Евангелию и могут быть христианами с опытом, соответствующим их возрасту <span class=\"cite-ref\">DA 515</span>. Он взглянул на юношу, полюбил его и желал дать ему мир, которого тому недоставало. Не хватало одного, но это было главное: ему нужна была любовь Божья в душе, а он предпочёл своё имение <span class=\"cite-ref\">DA 519–520</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/children.webp",
+    "thumb": "img/life-of-jesus/children-thumb.webp",
+    "width": 1585,
+    "height": 992
+   }
   },
   {
    "id": "zacchaeus",
@@ -3755,7 +4438,11 @@
      "text": {
       "en": "“Jesus, thou Son of David, have mercy on me.” He would not be silenced.",
       "ru": "«Иисус, Сын Давидов! помилуй меня». Его не смогли заставить замолчать."
-     }
+     },
+     "at": [
+      545,
+      330
+     ]
     },
     {
      "title": {
@@ -3769,7 +4456,11 @@
      "text": {
       "en": "A chief tax collector, rich and small of stature, ran ahead and climbed up.",
       "ru": "Начальник мытарей, богатый и малого роста, забежал вперёд и влез на дерево."
-     }
+     },
+     "at": [
+      340,
+      92
+     ]
     },
     {
      "title": {
@@ -3783,7 +4474,11 @@
      "text": {
       "en": "The crowd murmured that He had gone to be guest with a sinner.",
       "ru": "Все роптали, что Он зашёл к грешному человеку."
-     }
+     },
+     "at": [
+      175,
+      255
+     ]
     },
     {
      "title": {
@@ -3797,7 +4492,11 @@
      "text": {
       "en": "Half to the poor, and fourfold to anyone he had wronged.",
       "ru": "Половину — нищим, и вчетверо тому, кого обидел."
-     }
+     },
+     "at": [
+      500,
+      85
+     ]
     }
    ],
    "columns": [
@@ -3819,7 +4518,13 @@
      "en": "Zacchaeus climbed a wide-branching fig tree to see over the crowd <span class=\"cite-ref\">DA 553</span>. Love and loyalty to his new Master unsealed his lips, and his first act was to make the wrong right <span class=\"cite-ref\">DA 554</span>. No repentance is genuine that does not work reformation; the righteousness of Christ is not a cloak for unconfessed sin but a principle of life that transforms the character <span class=\"cite-ref\">DA 555–556</span>. Salvation comes when Christ is received as a personal Saviour <span class=\"cite-ref\">DA 556</span>.",
      "ru": "Закхей влез на раскидистую смоковницу, чтобы видеть поверх толпы <span class=\"cite-ref\">DA 553</span>. Любовь и верность новому Господину открыли его уста, и первым его делом было исправить причинённое зло <span class=\"cite-ref\">DA 554</span>. Покаяние, не ведущее к исправлению, не подлинно; праведность Христа — не покров для неисповеданного греха, а начало жизни, преобразующее характер <span class=\"cite-ref\">DA 555–556</span>. Спасение приходит, когда Христа принимают как личного Спасителя <span class=\"cite-ref\">DA 556</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/zacchaeus.webp",
+    "thumb": "img/life-of-jesus/zacchaeus-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "anointing",
@@ -3867,7 +4572,11 @@
      "text": {
       "en": "Martha served, and Lazarus was one of those at table with Him.",
       "ru": "Марфа служила, а Лазарь был одним из возлежавших с Ним."
-     }
+     },
+     "at": [
+      400,
+      160
+     ]
     },
     {
      "title": {
@@ -3881,7 +4590,11 @@
      "text": {
       "en": "A pound of spikenard, very costly; the house was filled with the odour.",
       "ru": "Фунт нардового чистого драгоценного мира; дом наполнился благоуханием."
-     }
+     },
+     "at": [
+      325,
+      360
+     ]
     },
     {
      "title": {
@@ -3895,7 +4608,11 @@
      "text": {
       "en": "“Why was not this ointment sold for three hundred pence?” He kept the bag.",
       "ru": "«Для чего бы не продать это миро за триста динариев?» У него был денежный ящик."
-     }
+     },
+     "at": [
+      560,
+      150
+     ]
     },
     {
      "title": {
@@ -3909,7 +4626,11 @@
      "text": {
       "en": "She anointed His body beforehand for burial.",
       "ru": "Она заранее помазала тело Его к погребению."
-     }
+     },
+     "at": [
+      400,
+      270
+     ]
     }
    ],
    "columns": [
@@ -3931,7 +4652,13 @@
      "en": "Simon of Bethany was a Pharisee whom Jesus had healed of leprosy, and the feast was his thanks <span class=\"cite-ref\">DA 557</span>. Judas was the treasurer and had secretly taken from the common store <span class=\"cite-ref\">DA 559</span>. What Mary had meant for His dead body she poured on Him living, and it went with Him into the darkness of His trial <span class=\"cite-ref\">DA 560</span>. As far as the gospel spreads, her gift will shed its fragrance <span class=\"cite-ref\">DA 563</span>. Judas went from the rebuke to sell his Lord for thirty pieces of silver <span class=\"cite-ref\">DA 564</span>.",
      "ru": "Симон из Вифании был фарисеем, которого Иисус исцелил от проказы, и пир был выражением его благодарности <span class=\"cite-ref\">DA 557</span>. Иуда был казначеем и тайно брал из общих средств <span class=\"cite-ref\">DA 559</span>. То, что Мария готовила для Его мёртвого тела, она излила на Него живого, и это благоухание сопровождало Его во мраке испытаний <span class=\"cite-ref\">DA 560</span>. Всюду, куда дойдёт Евангелие, её дар будет источать своё благоухание <span class=\"cite-ref\">DA 563</span>. Иуда же, услышав упрёк, пошёл продать своего Господа за тридцать сребреников <span class=\"cite-ref\">DA 564</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/anointing.webp",
+    "thumb": "img/life-of-jesus/anointing-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "triumphal-entry",
@@ -3981,7 +4708,11 @@
      "text": {
       "en": "“Behold, thy King cometh unto thee, meek, and sitting upon an ass.”",
       "ru": "«Се, Царь твой грядёт к тебе кроткий, сидя на ослице»."
-     }
+     },
+     "at": [
+      300,
+      228
+     ]
     },
     {
      "title": {
@@ -3995,7 +4726,11 @@
      "text": {
       "en": "The honours of a royal entry, offered by pilgrims and children.",
       "ru": "Почести царского въезда, оказанные паломниками и детьми."
-     }
+     },
+     "at": [
+      470,
+      370
+     ]
     },
     {
      "title": {
@@ -4009,7 +4744,11 @@
      "text": {
       "en": "Told to silence them, He said the stones would cry out.",
       "ru": "На требование запретить им Он ответил, что тогда возопиют камни."
-     }
+     },
+     "at": [
+      70,
+      292
+     ]
     },
     {
      "title": {
@@ -4023,7 +4762,11 @@
      "text": {
       "en": "“If thou hadst known … the things which belong unto thy peace!”",
       "ru": "«О, если бы и ты… узнал, что служит к миру твоему!»"
-     }
+     },
+     "at": [
+      225,
+      135
+     ]
     }
    ],
    "columns": [
@@ -4045,7 +4788,13 @@
      "en": "Never before had He permitted such a demonstration. He foresaw that it would bring Him to the cross, but He meant to present Himself publicly as the Redeemer and to draw every eye to the sacrifice that was to crown His mission <span class=\"cite-ref\">DA 571</span>. At the brow of the hill the procession halted, and He wept: not for His own suffering, but because the sight of Jerusalem pierced His heart <span class=\"cite-ref\">DA 575–576</span>.",
      "ru": "Никогда прежде Он не допускал подобного торжества. Он предвидел, что оно приведёт Его на крест, но желал открыто явить Себя Искупителем и обратить все взоры к жертве, которой предстояло увенчать Его миссию <span class=\"cite-ref\">DA 571</span>. На вершине шествие остановилось, и Он заплакал — не о Своих страданиях: Его сердце пронзил вид Иерусалима <span class=\"cite-ref\">DA 575–576</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/triumphal-entry.webp",
+    "thumb": "img/life-of-jesus/triumphal-entry-thumb.webp",
+    "width": 1585,
+    "height": 992
+   }
   },
   {
    "id": "temple-last",
@@ -4095,7 +4844,11 @@
      "text": {
       "en": "Leaves and no fruit: an acted parable.",
       "ru": "Листья без плода: притча в действии."
-     }
+     },
+     "at": [
+      50,
+      195
+     ]
     },
     {
      "title": {
@@ -4109,7 +4862,11 @@
      "text": {
       "en": "Traders driven out; the blind and lame healed; children crying Hosanna.",
       "ru": "Торговцы изгнаны; слепые и хромые исцелены; дети восклицают «осанна»."
-     }
+     },
+     "at": [
+      300,
+      60
+     ]
     },
     {
      "title": {
@@ -4123,7 +4880,11 @@
      "text": {
       "en": "“Render therefore unto Caesar the things which are Caesar’s; and unto God the things that are God’s.”",
       "ru": "«Отдавайте кесарево кесарю, а Божие Богу»."
-     }
+     },
+     "at": [
+      478,
+      148
+     ]
     },
     {
      "title": {
@@ -4137,7 +4898,11 @@
      "text": {
       "en": "“She of her want did cast in all that she had.”",
       "ru": "«Она от скудости своей положила всё, что имела»."
-     }
+     },
+     "at": [
+      520,
+      235
+     ]
     }
    ],
    "columns": [
@@ -4159,7 +4924,13 @@
      "en": "The fig tree, pretentious with leaves, was a symbol of the Jewish nation <span class=\"cite-ref\">DA 582–583</span>. The second cleansing came three years after the first, and conditions were worse than before <span class=\"cite-ref\">DA 589–590</span>. His answer about the tribute was no evasion: they should give the state its due so long as this did not conflict with a higher duty <span class=\"cite-ref\">DA 602</span>. It is the motive that gives character to our acts; the widow’s deed has moved thousands to give <span class=\"cite-ref\">DA 615–616</span>.",
      "ru": "Смоковница, пышно одетая листвой, была символом иудейского народа <span class=\"cite-ref\">DA 582–583</span>. Второе очищение храма произошло через три года после первого, и положение стало хуже прежнего <span class=\"cite-ref\">DA 589–590</span>. Его ответ о подати не был уклончивым: государству следует отдавать должное, пока это не противоречит высшему долгу <span class=\"cite-ref\">DA 602</span>. Ценность поступку придаёт побуждение; пример вдовы подвиг к жертвенности тысячи людей <span class=\"cite-ref\">DA 615–616</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/temple-last.webp",
+    "thumb": "img/life-of-jesus/temple-last-thumb.webp",
+    "width": 1585,
+    "height": 992
+   }
   },
   {
    "id": "olivet",
@@ -4207,7 +4978,11 @@
      "text": {
       "en": "“There shall not be left here one stone upon another.”",
       "ru": "«Не останется здесь камня на камне»."
-     }
+     },
+     "at": [
+      535,
+      90
+     ]
     },
     {
      "title": {
@@ -4221,7 +4996,11 @@
      "text": {
       "en": "When shall these things be? And what is the sign of Thy coming?",
       "ru": "Когда это будет? И какой признак Твоего пришествия?"
-     }
+     },
+     "at": [
+      560,
+      292
+     ]
     },
     {
      "title": {
@@ -4235,7 +5014,11 @@
      "text": {
       "en": "Deceivers, wars, persecution; the gospel in all the world; then the end.",
       "ru": "Обольстители, войны, гонения; Евангелие по всему миру; и тогда — конец."
-     }
+     },
+     "at": [
+      470,
+      30
+     ]
     },
     {
      "title": {
@@ -4249,7 +5032,11 @@
      "text": {
       "en": "No one knows the day. The ten virgins, the talents, the sheep and the goats.",
       "ru": "О дне том никто не знает. Десять дев, таланты, овцы и козлы."
-     }
+     },
+     "at": [
+      150,
+      195
+     ]
     }
    ],
    "columns": [
@@ -4271,7 +5058,13 @@
      "en": "He did not answer by taking up separately the destruction of Jerusalem and the day of His coming; He mingled the two, in mercy to disciples who could not yet have borne the whole <span class=\"cite-ref\">DA 628</span>. The prophecy that the gospel would go to all the world is to be fulfilled again before the end <span class=\"cite-ref\">DA 633</span>. When the nations are gathered there will be but two classes, and their destiny will turn on what they did or neglected to do for Him in the person of the poor and the suffering <span class=\"cite-ref\">DA 637</span>.",
      "ru": "Он не стал говорить отдельно о разрушении Иерусалима и о дне Своего пришествия; Он соединил оба события — из милости к ученикам, которые ещё не могли вместить всего <span class=\"cite-ref\">DA 628</span>. Пророчеству о проповеди Евангелия всему миру предстоит исполниться вновь перед концом <span class=\"cite-ref\">DA 633</span>. Когда соберутся народы, окажется лишь два разряда людей, и участь их определится тем, что они сделали или не сделали для Него в лице бедных и страдающих <span class=\"cite-ref\">DA 637</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/olivet.webp",
+    "thumb": "img/life-of-jesus/olivet-thumb.webp",
+    "width": 1585,
+    "height": 992
+   }
   },
   {
    "id": "last-supper",
@@ -4319,7 +5112,11 @@
      "text": {
       "en": "“If I then, your Lord and Master, have washed your feet; ye also ought to wash one another’s feet.”",
       "ru": "«Если Я, Господь и Учитель, умыл ноги вам, то и вы должны умывать ноги друг другу»."
-     }
+     },
+     "at": [
+      345,
+      340
+     ]
     },
     {
      "title": {
@@ -4333,7 +5130,11 @@
      "text": {
       "en": "“Lord, is it I?” Judas took the sop and went out, “and it was night.”",
       "ru": "«Не я ли, Господи?» Иуда, приняв кусок, вышел; «а была ночь»."
-     }
+     },
+     "at": [
+      590,
+      112
+     ]
     },
     {
      "title": {
@@ -4347,7 +5148,11 @@
      "text": {
       "en": "“This do in remembrance of me.” The new covenant in His blood.",
       "ru": "«Сие творите в Моё воспоминание». Новый завет в Его крови."
-     }
+     },
+     "at": [
+      300,
+      172
+     ]
     },
     {
      "title": {
@@ -4361,7 +5166,11 @@
      "text": {
       "en": "The Father’s house, the vine and the branches, the Comforter, and His prayer for all who would believe.",
       "ru": "Дом Отца, лоза и ветви, Утешитель и молитва о всех, кто уверует."
-     }
+     },
+     "at": [
+      470,
+      218
+     ]
     }
    ],
    "columns": [
@@ -4383,7 +5192,13 @@
      "en": "There was strife over the highest place, and no one would take the servant’s part; He took it, and washed the feet of Judas with the rest <span class=\"cite-ref\">DA 644–645</span>. The washing is the preparation He appointed for the supper <span class=\"cite-ref\">DA 650</span>. He stood at the point of transition between two economies and their two great feasts: the Passover was to pass away, and the Lord’s Supper to take its place as the memorial of His death <span class=\"cite-ref\">DA 652</span>. Judas was present and received the emblems <span class=\"cite-ref\">DA 653</span>.",
      "ru": "Шёл спор о первом месте, и никто не хотел взять на себя дело слуги; его взял Он — и умыл ноги Иуде вместе с остальными <span class=\"cite-ref\">DA 644–645</span>. Умовение ног — приготовление к вечере, которое установил Он Сам <span class=\"cite-ref\">DA 650</span>. Он стоял на рубеже двух эпох и двух великих праздников: Пасхе предстояло отойти, а Вечере Господней — занять её место как воспоминанию о Его смерти <span class=\"cite-ref\">DA 652</span>. Иуда присутствовал и принял символы <span class=\"cite-ref\">DA 653</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/last-supper.webp",
+    "thumb": "img/life-of-jesus/last-supper-thumb.webp",
+    "width": 1585,
+    "height": 992
+   }
   },
   {
    "id": "gethsemane",
@@ -4432,7 +5247,11 @@
      "text": {
       "en": "“What, could ye not watch with me one hour?”",
       "ru": "«Так ли не могли вы один час бодрствовать со Мною?»"
-     }
+     },
+     "at": [
+      150,
+      182
+     ]
     },
     {
      "title": {
@@ -4446,7 +5265,11 @@
      "text": {
       "en": "“O my Father, if it be possible, let this cup pass from me: nevertheless not as I will, but as thou wilt.”",
       "ru": "«Отче Мой! если возможно, да минует Меня чаша сия; впрочем, не как Я хочу, но как Ты»."
-     }
+     },
+     "at": [
+      505,
+      215
+     ]
     },
     {
      "title": {
@@ -4460,7 +5283,11 @@
      "text": {
       "en": "An angel strengthened Him; His sweat was as great drops of blood.",
       "ru": "Ангел укреплял Его; пот Его был, как капли крови."
-     }
+     },
+     "at": [
+      552,
+      35
+     ]
     },
     {
      "title": {
@@ -4474,7 +5301,11 @@
      "text": {
       "en": "Judas kissed Him; Peter struck; Jesus healed the wound, and all the disciples fled.",
       "ru": "Иуда поцеловал Его; Пётр ударил мечом; Иисус исцелил рану, и все ученики бежали."
-     }
+     },
+     "at": [
+      500,
+      148
+     ]
     }
    ],
    "columns": [
@@ -4496,7 +5327,13 @@
      "en": "The sins of the world weighed on Him, and the sense of God’s wrath against sin was crushing out His life <span class=\"cite-ref\">DA 687</span>. The awful moment had come that was to decide the destiny of the world: He might even then have refused the cup. He chose to save man at any cost to Himself <span class=\"cite-ref\">DA 690–693</span>. The angel came not to take the cup from His hand but to strengthen Him to drink it <span class=\"cite-ref\">DA 693</span>. At “I am He” the angel moved between Him and the mob, and they staggered back <span class=\"cite-ref\">DA 694</span>.",
      "ru": "На Нём лежали грехи мира, и сознание Божьего гнева против греха лишало Его жизненных сил <span class=\"cite-ref\">DA 687</span>. Настала страшная минута, которой предстояло решить судьбу мира: Он и тогда ещё мог отказаться от чаши. Он решил спасти человека любой ценой <span class=\"cite-ref\">DA 690–693</span>. Ангел пришёл не для того, чтобы взять чашу из Его рук, а чтобы укрепить Его испить её <span class=\"cite-ref\">DA 693</span>. При словах «Это Я» ангел встал между Ним и толпой, и она отшатнулась <span class=\"cite-ref\">DA 694</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/gethsemane.webp",
+    "thumb": "img/life-of-jesus/gethsemane-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "trials",
@@ -4544,7 +5381,11 @@
      "text": {
       "en": "Questioned by night; struck by an officer for His answer.",
       "ru": "Допрос ночью; служитель ударил Его за ответ."
-     }
+     },
+     "at": [
+      360,
+      142
+     ]
     },
     {
      "title": {
@@ -4558,7 +5399,11 @@
      "text": {
       "en": "“I adjure thee by the living God.” “Thou hast said.” They called it blasphemy.",
       "ru": "«Заклинаю Тебя Богом живым». — «Ты сказал». Они назвали это богохульством."
-     }
+     },
+     "at": [
+      435,
+      132
+     ]
     },
     {
      "title": {
@@ -4572,7 +5417,11 @@
      "text": {
       "en": "“The Lord turned, and looked upon Peter … And Peter went out, and wept bitterly.”",
       "ru": "«Господь, обратившись, взглянул на Петра… И, выйдя вон, горько заплакал»."
-     }
+     },
+     "at": [
+      200,
+      232
+     ]
     },
     {
      "title": {
@@ -4586,7 +5435,11 @@
      "text": {
       "en": "“I have sinned in that I have betrayed the innocent blood.”",
       "ru": "«Согрешил я, предав кровь невинную»."
-     }
+     },
+     "at": [
+      475,
+      35
+     ]
     }
    ],
    "columns": [
@@ -4608,7 +5461,13 @@
      "en": "To the oath He could not remain silent: there was a time to speak, and He knew that to answer now made His death certain <span class=\"cite-ref\">DA 706–707</span>. While the cock’s crow still rang in Peter’s ears, the Saviour turned from the frowning judges and looked full on him; in that face he read pity and sorrow, but no anger <span class=\"cite-ref\">DA 712–713</span>. Judas confessed before the court and threw down the silver; the priests answered, “What is that to us?” <span class=\"cite-ref\">DA 722</span>.",
      "ru": "На заклинание Он не мог ответить молчанием: настало время говорить, и Он знал, что этот ответ делает Его смерть неизбежной <span class=\"cite-ref\">DA 706–707</span>. Крик петуха ещё звучал в ушах Петра, когда Спаситель отвернулся от хмурых судей и посмотрел прямо на него; в этом лице он прочёл сострадание и скорбь, но не гнев <span class=\"cite-ref\">DA 712–713</span>. Иуда признался перед судом и бросил серебро; священники ответили: «Что нам до того?» <span class=\"cite-ref\">DA 722</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/trials.webp",
+    "thumb": "img/life-of-jesus/trials-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "pilate",
@@ -4656,7 +5515,11 @@
      "text": {
       "en": "“My kingdom is not of this world.” Pilate asked, “What is truth?”",
       "ru": "«Царство Моё не от мира сего». Пилат спросил: «Что есть истина?»"
-     }
+     },
+     "at": [
+      150,
+      132
+     ]
     },
     {
      "title": {
@@ -4670,7 +5533,11 @@
      "text": {
       "en": "He hoped for a miracle. Jesus answered him nothing.",
       "ru": "Он надеялся увидеть чудо. Иисус ничего ему не отвечал."
-     }
+     },
+     "at": [
+      500,
+      85
+     ]
     },
     {
      "title": {
@@ -4684,7 +5551,11 @@
      "text": {
       "en": "Pilate’s wife sent a warning; the crowd chose a murderer.",
       "ru": "Жена Пилата послала предостережение; народ выбрал убийцу."
-     }
+     },
+     "at": [
+      520,
+      225
+     ]
     },
     {
      "title": {
@@ -4698,7 +5569,11 @@
      "text": {
       "en": "Scourged and crowned with thorns. Pilate washed his hands. “We have no king but Caesar.”",
       "ru": "Бичевание и терновый венец. Пилат умыл руки. «Нет у нас царя, кроме кесаря»."
-     }
+     },
+     "at": [
+      300,
+      152
+     ]
     }
    ],
    "columns": [
@@ -4720,7 +5595,13 @@
      "en": "Pilate asked “What is truth?” and did not wait for the answer <span class=\"cite-ref\">DA 727</span>. Herod questioned Him at length and had the sick brought in to see a miracle; Christ kept a profound silence <span class=\"cite-ref\">DA 729</span>. In answer to Christ’s prayer an angel visited Pilate’s wife in a dream <span class=\"cite-ref\">DA 732</span>. With “We have no king but Caesar” the nation withdrew from the rule of God <span class=\"cite-ref\">DA 737–738</span>. Had Pilate stood firm at the first, he would have broken the chain that was to bind him in guilt <span class=\"cite-ref\">DA 732</span>; washing his hands could not remove it <span class=\"cite-ref\">DA 738</span>.",
      "ru": "Пилат спросил: «Что есть истина?» — и не стал ждать ответа <span class=\"cite-ref\">DA 727</span>. Ирод долго расспрашивал Его и велел привести больных, чтобы увидеть чудо; Христос хранил глубокое молчание <span class=\"cite-ref\">DA 729</span>. В ответ на молитву Христа ангел посетил жену Пилата во сне <span class=\"cite-ref\">DA 732</span>. Словами «нет у нас царя, кроме кесаря» народ отверг над собой власть Бога <span class=\"cite-ref\">DA 737–738</span>. Устои Пилат с самого начала, он разорвал бы цепь, которой предстояло связать его виной <span class=\"cite-ref\">DA 732</span>; умовение рук снять её не могло <span class=\"cite-ref\">DA 738</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/pilate.webp",
+    "thumb": "img/life-of-jesus/pilate-thumb.webp",
+    "width": 1585,
+    "height": 992
+   }
   },
   {
    "id": "calvary",
@@ -4768,7 +5649,11 @@
      "text": {
       "en": "A passer-by was made to carry the cross after Him.",
       "ru": "Проходившего мимо заставили нести за Ним крест."
-     }
+     },
+     "at": [
+      355,
+      292
+     ]
     },
     {
      "title": {
@@ -4782,7 +5667,11 @@
      "text": {
       "en": "“Father, forgive them.” To one thief: “Thou shalt be with me in paradise.”",
       "ru": "«Отче! прости им». Одному из разбойников: «Будешь со Мною в раю»."
-     }
+     },
+     "at": [
+      150,
+      75
+     ]
     },
     {
      "title": {
@@ -4796,7 +5685,11 @@
      "text": {
       "en": "From the sixth hour to the ninth. “My God, my God, why hast thou forsaken me?”",
       "ru": "От шестого часа до девятого. «Боже Мой, Боже Мой! для чего Ты Меня оставил?»"
-     }
+     },
+     "at": [
+      480,
+      95
+     ]
     },
     {
      "title": {
@@ -4810,7 +5703,11 @@
      "text": {
       "en": "The veil of the temple was torn from top to bottom. “Truly this was the Son of God.”",
       "ru": "Завеса в храме раздралась сверху донизу. «Воистину Он был Сын Божий»."
-     }
+     },
+     "at": [
+      300,
+      35
+     ]
     }
    ],
    "columns": [
@@ -4832,7 +5729,13 @@
      "en": "His prayer for His enemies took in the whole world, every sinner who had lived or would live <span class=\"cite-ref\">DA 744–745</span>. It was not the spear thrust or the pain of the cross that caused His death <span class=\"cite-ref\">DA 772</span>: the guilt of every descendant of Adam pressed on His heart, and the sense of sin, bringing the Father’s wrath on Him as our substitute, broke it <span class=\"cite-ref\">DA 753</span>. He could not see through the tomb, but by faith He was victor <span class=\"cite-ref\">DA 756</span>. The veil was torn at the hour of the evening sacrifice: type had met antitype <span class=\"cite-ref\">DA 756–757</span>.",
      "ru": "Его молитва о врагах охватила весь мир — каждого грешника, жившего или ещё не родившегося <span class=\"cite-ref\">DA 744–745</span>. Причиной Его смерти были не удар копья и не крестные муки <span class=\"cite-ref\">DA 772</span>: на Его сердце давила вина всех потомков Адама, и сознание греха, навлёкшего на Него как на нашего Заместителя гнев Отца, разбило это сердце <span class=\"cite-ref\">DA 753</span>. Он не видел, что будет по ту сторону гроба, но победил верою <span class=\"cite-ref\">DA 756</span>. Завеса разорвалась в час вечерней жертвы: прообраз встретился со своим исполнением <span class=\"cite-ref\">DA 756–757</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/calvary.webp",
+    "thumb": "img/life-of-jesus/calvary-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "tomb",
@@ -4880,7 +5783,11 @@
      "text": {
       "en": "A rich councillor went boldly to Pilate and asked for the body.",
       "ru": "Богатый член совета осмелился войти к Пилату и просить тело."
-     }
+     },
+     "at": [
+      250,
+      205
+     ]
     },
     {
      "title": {
@@ -4894,7 +5801,11 @@
      "text": {
       "en": "He brought about a hundred pounds of myrrh and aloes.",
       "ru": "Он принёс состав из смирны и алоя, литр около ста."
-     }
+     },
+     "at": [
+      470,
+      222
+     ]
     },
     {
      "title": {
@@ -4908,7 +5819,11 @@
      "text": {
       "en": "They saw where He was laid, “and rested the sabbath day according to the commandment.”",
       "ru": "Они посмотрели, где Его положили, и «в субботу остались в покое по заповеди»."
-     }
+     },
+     "at": [
+      115,
+      218
+     ]
     },
     {
      "title": {
@@ -4922,7 +5837,11 @@
      "text": {
       "en": "The priests remembered His words about the third day.",
       "ru": "Священники вспомнили Его слова о третьем дне."
-     }
+     },
+     "at": [
+      590,
+      222
+     ]
     }
    ],
    "columns": [
@@ -4944,7 +5863,13 @@
      "en": "At last Jesus was at rest; He rested through the Sabbath, as after creation, His work complete <span class=\"cite-ref\">DA 769</span>. Joseph and Nicodemus, who had not confessed Him in His life, did for Him what the poor disciples could not have done <span class=\"cite-ref\">DA 773–774</span>. The stone was sealed with the Roman seal and a guard of a hundred soldiers was posted; the very efforts made to prevent the resurrection are the strongest proof of it <span class=\"cite-ref\">DA 778</span>.",
      "ru": "Наконец Иисус обрёл покой; Он покоился в субботу, как после творения, завершив Своё дело <span class=\"cite-ref\">DA 769</span>. Иосиф и Никодим, не исповедавшие Его при жизни, сделали для Него то, чего не могли сделать бедные ученики <span class=\"cite-ref\">DA 773–774</span>. Камень запечатали римской печатью и поставили стражу из ста воинов; сами усилия помешать воскресению стали сильнейшим его доказательством <span class=\"cite-ref\">DA 778</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/tomb.webp",
+    "thumb": "img/life-of-jesus/tomb-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "resurrection",
@@ -4992,7 +5917,11 @@
      "text": {
       "en": "An earthquake; the keepers shook and became as dead men.",
       "ru": "Землетрясение; стерегущие пришли в трепет и стали как мёртвые."
-     }
+     },
+     "at": [
+      592,
+      150
+     ]
     },
     {
      "title": {
@@ -5006,7 +5935,11 @@
      "text": {
       "en": "“Why seek ye the living among the dead?” The linen clothes lay in their place.",
       "ru": "«Что вы ищете живого между мёртвыми?» Пелены лежали на своём месте."
-     }
+     },
+     "at": [
+      528,
+      198
+     ]
     },
     {
      "title": {
@@ -5020,7 +5953,11 @@
      "text": {
       "en": "“Mary.” “Rabboni.” She was sent to tell the disciples.",
       "ru": "«Мария!» — «Раввуни!» Её Он послал возвестить ученикам."
-     }
+     },
+     "at": [
+      190,
+      242
+     ]
     },
     {
      "title": {
@@ -5034,7 +5971,11 @@
      "text": {
       "en": "The priests paid them to say the body was stolen while they slept.",
       "ru": "Священники заплатили им, чтобы они говорили, будто тело украли, пока они спали."
-     }
+     },
+     "at": [
+      270,
+      106
+     ]
     }
    ],
    "columns": [
@@ -5056,7 +5997,13 @@
      "en": "The soldiers saw the angel remove the stone as if it were a pebble and heard him call, “Son of God, come forth; Thy Father calls Thee” <span class=\"cite-ref\">DA 779–780</span>. He came out by the life that was in Himself: only Deity could say, “I am the resurrection, and the life” <span class=\"cite-ref\">DA 785</span>. The priests’ story refuted itself: if the guards slept, how did they know? <span class=\"cite-ref\">DA 781–782</span>. To Mary He said, “Detain Me not”: He would not receive homage until He knew His sacrifice was accepted by the Father <span class=\"cite-ref\">DA 790</span>.",
      "ru": "Воины видели, как ангел отодвинул камень, словно гальку, и слышали, как он призвал Сына Божьего выйти, ибо Его зовёт Отец <span class=\"cite-ref\">DA 779–780</span>. Он вышел силой жизни, которая была в Нём Самом: только Божество могло сказать «Я есмь воскресение и жизнь» <span class=\"cite-ref\">DA 785</span>. Рассказ священников опровергал сам себя: если стражи спали, откуда им знать? <span class=\"cite-ref\">DA 781–782</span>. Марии Он сказал: «Не удерживай Меня» — Он не хотел принимать поклонение, пока не узнает, что Его жертва принята Отцом <span class=\"cite-ref\">DA 790</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/resurrection.webp",
+    "thumb": "img/life-of-jesus/resurrection-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "emmaus",
@@ -5105,7 +6052,11 @@
      "text": {
       "en": "“We trusted that it had been he which should have redeemed Israel.”",
       "ru": "«А мы надеялись было, что Он есть Тот, Который должен избавить Израиля»."
-     }
+     },
+     "at": [
+      240,
+      192
+     ]
     },
     {
      "title": {
@@ -5119,7 +6070,11 @@
      "text": {
       "en": "He expounded in all the Scriptures the things concerning Himself.",
       "ru": "Он изъяснял им сказанное о Нём во всём Писании."
-     }
+     },
+     "at": [
+      320,
+      192
+     ]
     },
     {
      "title": {
@@ -5133,7 +6088,11 @@
      "text": {
       "en": "He made as though He would have gone further; they constrained Him.",
       "ru": "Он показывал вид, что хочет идти далее; они удерживали Его."
-     }
+     },
+     "at": [
+      405,
+      192
+     ]
     },
     {
      "title": {
@@ -5147,7 +6106,11 @@
      "text": {
       "en": "Their eyes were opened; He vanished; they went back to Jerusalem that same hour.",
       "ru": "Глаза их открылись; Он стал невидим; в тот же час они вернулись в Иерусалим."
-     }
+     },
+     "at": [
+      530,
+      55
+     ]
     }
    ],
    "columns": [
@@ -5169,7 +6132,13 @@
      "en": "Emmaus was a little town eight miles from Jerusalem, and these two had no prominent place in His work <span class=\"cite-ref\">DA 795</span>. Beginning at Moses, the Alpha of Bible history, He explained the Scriptures first: had He made Himself known at once, their hearts would have been satisfied and they would have looked no further <span class=\"cite-ref\">DA 796–799</span>. Had they not pressed Him to stay, they would not have known who had walked with them <span class=\"cite-ref\">DA 800</span>.",
      "ru": "Еммаус был небольшим селением в восьми милях от Иерусалима, и эти двое не занимали видного места в Его деле <span class=\"cite-ref\">DA 795</span>. Начав с Моисея — альфы библейской истории, Он сначала объяснил Писания: открой Он Себя сразу, их сердца удовлетворились бы и они не стали бы искать большего <span class=\"cite-ref\">DA 796–799</span>. Если бы они не уговорили Его остаться, они не узнали бы, Кто шёл с ними <span class=\"cite-ref\">DA 800</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/emmaus.webp",
+    "thumb": "img/life-of-jesus/emmaus-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   },
   {
    "id": "upper-room",
@@ -5217,7 +6186,11 @@
      "text": {
       "en": "The same day at evening: “Peace be unto you.”",
       "ru": "В тот же первый день недели вечером: «Мир вам!»"
-     }
+     },
+     "at": [
+      372,
+      48
+     ]
     },
     {
      "title": {
@@ -5231,7 +6204,11 @@
      "text": {
       "en": "“Handle me, and see.” He ate broiled fish before them.",
       "ru": "«Осяжите Меня и рассмотрите». Он ел перед ними печёную рыбу."
-     }
+     },
+     "at": [
+      330,
+      205
+     ]
     },
     {
      "title": {
@@ -5245,7 +6222,11 @@
      "text": {
       "en": "He opened their understanding of the Scriptures and breathed on them.",
       "ru": "Он отверз им ум к уразумению Писаний и дунул на них."
-     }
+     },
+     "at": [
+      215,
+      135
+     ]
     },
     {
      "title": {
@@ -5259,7 +6240,11 @@
      "text": {
       "en": "“My Lord and my God.”",
       "ru": "«Господь мой и Бог мой!»"
-     }
+     },
+     "at": [
+      450,
+      242
+     ]
     }
    ],
    "columns": [
@@ -5281,7 +6266,13 @@
      "en": "The risen body bore the marks of the cross, and He ate before them to show that He was no spirit <span class=\"cite-ref\">DA 803</span>. In breathing the Spirit on them He fitted them for their duties in the church <span class=\"cite-ref\">DA 805</span>. He did not overwhelm Thomas with reproach or argue with him; He revealed Himself, and the doubter threw himself at His feet <span class=\"cite-ref\">DA 807–808</span>. Many who, like Thomas, wait for every cause of doubt to be removed will never have their wish, for God gives evidence enough for faith, not the end of all questions <span class=\"cite-ref\">DA 808</span>.",
      "ru": "Воскресшее тело несло следы креста, и Он ел перед ними, чтобы показать, что Он не дух <span class=\"cite-ref\">DA 803</span>. Дунув и дав им Духа, Он приготовил их к обязанностям в церкви <span class=\"cite-ref\">DA 805</span>. Он не осыпал Фому упрёками и не спорил с ним; Он открыл ему Себя, и сомневавшийся пал к Его ногам <span class=\"cite-ref\">DA 807–808</span>. Многие, подобно Фоме, ждут, пока будет устранён всякий повод к сомнению, и не дождутся: Бог даёт достаточно оснований для веры, но не избавляет от всех вопросов <span class=\"cite-ref\">DA 808</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/upper-room.webp",
+    "thumb": "img/life-of-jesus/upper-room-thumb.webp",
+    "width": 1585,
+    "height": 992
+   }
   },
   {
    "id": "galilee-shore",
@@ -5329,7 +6320,11 @@
      "text": {
       "en": "Seven disciples. “Cast the net on the right side of the ship.”",
       "ru": "Семеро учеников. «Закиньте сеть по правую сторону лодки»."
-     }
+     },
+     "at": [
+      560,
+      105
+     ]
     },
     {
      "title": {
@@ -5343,7 +6338,11 @@
      "text": {
       "en": "John knew Him first; Peter plunged into the sea.",
       "ru": "Первым узнал Его Иоанн; Пётр бросился в море."
-     }
+     },
+     "at": [
+      175,
+      218
+     ]
     },
     {
      "title": {
@@ -5357,7 +6356,11 @@
      "text": {
       "en": "“Come and dine.” A hundred and fifty-three great fishes, and the net unbroken.",
       "ru": "«Придите, обедайте». Сто пятьдесят три большие рыбы — и сеть не прорвалась."
-     }
+     },
+     "at": [
+      240,
+      350
+     ]
     },
     {
      "title": {
@@ -5371,7 +6374,11 @@
      "text": {
       "en": "Three times asked, three times charged; then, “Follow me.”",
       "ru": "Трижды спрошен, трижды получил поручение; и затем: «Иди за Мною»."
-     }
+     },
+     "at": [
+      385,
+      152
+     ]
     }
    ],
    "columns": [
@@ -5393,7 +6400,13 @@
      "en": "Three times Peter had openly denied his Lord, and three times Jesus drew from him the assurance of his love, so that the others might trust him again <span class=\"cite-ref\">DA 811–812</span>. The first work given him was to feed the lambs. The one qualification Christ named for the ministry was love for Himself; knowledge, eloquence and zeal are all needed, but without that love the work fails <span class=\"cite-ref\">DA 815</span>. Each is to follow Christ without anxiety about the task assigned to another <span class=\"cite-ref\">DA 816</span>.",
      "ru": "Трижды Пётр открыто отрёкся от Господа, и трижды Иисус получил от него уверение в любви, чтобы и другие могли снова ему доверять <span class=\"cite-ref\">DA 811–812</span>. Первым порученным ему делом было пасти агнцев. Единственное условие служения, которое назвал Христос, — любовь к Нему; знание, красноречие и ревность нужны, но без этой любви труд бесплоден <span class=\"cite-ref\">DA 815</span>. Каждому следует идти за Христом, не тревожась о том, что поручено другому <span class=\"cite-ref\">DA 816</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/galilee-shore.webp",
+    "thumb": "img/life-of-jesus/galilee-shore-thumb.webp",
+    "width": 1585,
+    "height": 992
+   }
   },
   {
    "id": "ascension",
@@ -5442,7 +6455,11 @@
      "text": {
       "en": "“Go ye therefore, and teach all nations … and, lo, I am with you alway.”",
       "ru": "«Итак, идите, научите все народы… и се, Я с вами во все дни»."
-     }
+     },
+     "at": [
+      45,
+      100
+     ]
     },
     {
      "title": {
@@ -5456,7 +6473,11 @@
      "text": {
       "en": "Wait for the Spirit; then Jerusalem, Judea, Samaria, the uttermost part of the earth.",
       "ru": "Ждите Духа; затем Иерусалим, Иудея, Самария и до края земли."
-     }
+     },
+     "at": [
+      420,
+      275
+     ]
     },
     {
      "title": {
@@ -5470,7 +6491,11 @@
      "text": {
       "en": "While He blessed them He was parted from them.",
       "ru": "Когда благословлял их, стал отдаляться от них."
-     }
+     },
+     "at": [
+      545,
+      55
+     ]
     },
     {
      "title": {
@@ -5484,7 +6509,11 @@
      "text": {
       "en": "“This same Jesus … shall so come in like manner as ye have seen him go into heaven.”",
       "ru": "«Сей Иисус… придёт таким же образом, как вы видели Его восходящим на небо»."
-     }
+     },
+     "at": [
+      505,
+      192
+     ]
     }
    ],
    "columns": [
@@ -5506,7 +6535,13 @@
      "en": "About five hundred believers gathered on the mountainside in Galilee <span class=\"cite-ref\">DA 818–819</span>. The commission was given not to the eleven only but to all who believe: everyone who receives Christ is called to work for others <span class=\"cite-ref\">DA 822</span>. For the place of His ascension He chose Olivet and led them across the summit to the vicinity of Bethany <span class=\"cite-ref\">DA 829–830</span>. He went up in the form of humanity, hands stretched out in blessing, and the promise was given that this same Jesus will come again <span class=\"cite-ref\">DA 831–832</span>.",
      "ru": "На склоне горы в Галилее собралось около пятисот верующих <span class=\"cite-ref\">DA 818–819</span>. Поручение было дано не только одиннадцати, но всем верующим: каждый принявший Христа призван трудиться для других <span class=\"cite-ref\">DA 822</span>. Местом вознесения Он избрал Елеон и провёл учеников через вершину к окрестностям Вифании <span class=\"cite-ref\">DA 829–830</span>. Он вознёсся в человеческом облике, простерев руки в благословении, и было дано обещание, что Сей Иисус придёт снова <span class=\"cite-ref\">DA 831–832</span>."
     }
-   ]
+   ],
+   "image": {
+    "src": "img/life-of-jesus/ascension.webp",
+    "thumb": "img/life-of-jesus/ascension-thumb.webp",
+    "width": 1586,
+    "height": 992
+   }
   }
  ],
  "map": {
@@ -8133,7 +9168,12 @@
      "en": "A broad-shouldered, grey-bearded fisherman with a weathered, open face.",
      "ru": "Широкоплечий седобородый рыбак с обветренным, открытым лицом."
     },
-    "prompt": "A broad-shouldered Galilean fisherman of about forty-five with a short curly grey beard, weathered skin and direct, warm eyes, a fishing net over one shoulder, the lake shore behind him."
+    "prompt": "A broad-shouldered Galilean fisherman of about forty-five with a short curly grey beard, weathered skin and direct, warm eyes, a fishing net over one shoulder, the lake shore behind him.",
+    "image": {
+     "src": "img/life-of-jesus/apostle-peter.webp",
+     "width": 800,
+     "height": 1000
+    }
    },
    {
     "id": "andrew",
@@ -8198,7 +9238,12 @@
      "en": "A lean, thoughtful fisherman, a little younger than his brother.",
      "ru": "Худощавый задумчивый рыбак, немного моложе брата."
     },
-    "prompt": "A lean Galilean fisherman in his late thirties with a dark beard touched with grey and thoughtful, friendly eyes, holding a coiled rope, a boat drawn up on the shore behind him."
+    "prompt": "A lean Galilean fisherman in his late thirties with a dark beard touched with grey and thoughtful, friendly eyes, holding a coiled rope, a boat drawn up on the shore behind him.",
+    "image": {
+     "src": "img/life-of-jesus/apostle-andrew.webp",
+     "width": 800,
+     "height": 1000
+    }
    },
    {
     "id": "james",
@@ -8263,7 +9308,12 @@
      "en": "A strong, intense man in his thirties with a dark beard.",
      "ru": "Сильный, порывистый мужчина лет тридцати с тёмной бородой."
     },
-    "prompt": "A strong, intense Galilean man in his mid-thirties with thick dark hair and beard and a determined jaw, sleeves rolled, mending a sail, storm clouds over the lake behind him."
+    "prompt": "A strong, intense Galilean man in his mid-thirties with thick dark hair and beard and a determined jaw, sleeves rolled, mending a sail, storm clouds over the lake behind him.",
+    "image": {
+     "src": "img/life-of-jesus/apostle-james.webp",
+     "width": 800,
+     "height": 1000
+    }
    },
    {
     "id": "john",
@@ -8328,7 +9378,12 @@
      "en": "A young man in his twenties, beardless or lightly bearded, with a keen, gentle look.",
      "ru": "Юноша лет двадцати с небольшим, без бороды или с лёгкой бородкой, с ясным и мягким взглядом."
     },
-    "prompt": "A young Galilean man of about twenty-two with dark wavy hair, a first light beard and keen, gentle eyes, holding a small scroll against his chest, soft morning light on a stone wall behind him."
+    "prompt": "A young Galilean man of about twenty-two with dark wavy hair, a first light beard and keen, gentle eyes, holding a small scroll against his chest, soft morning light on a stone wall behind him.",
+    "image": {
+     "src": "img/life-of-jesus/apostle-john.webp",
+     "width": 800,
+     "height": 1000
+    }
    },
    {
     "id": "philip",
@@ -8393,7 +9448,12 @@
      "en": "A careful, practical man in his thirties counting on his fingers.",
      "ru": "Осмотрительный, практичный мужчина лет тридцати, считающий на пальцах."
     },
-    "prompt": "A careful, practical-looking Galilean man in his thirties with a neat dark beard and a slightly furrowed brow, holding a small leather purse and looking up as if calculating, a crowd on a green hillside faint behind him."
+    "prompt": "A careful, practical-looking Galilean man in his thirties with a neat dark beard and a slightly furrowed brow, holding a small leather purse and looking up as if calculating, a crowd on a green hillside faint behind him.",
+    "image": {
+     "src": "img/life-of-jesus/apostle-philip.webp",
+     "width": 800,
+     "height": 1000
+    }
    },
    {
     "id": "bartholomew",
@@ -8458,7 +9518,12 @@
      "en": "A quiet, sincere man sitting under a fig tree.",
      "ru": "Тихий, искренний человек, сидящий под смоковницей."
     },
-    "prompt": "A quiet, sincere-looking Galilean man of about thirty with a full dark beard and an open, honest face, seated in the dappled shade of a fig tree with hands folded, looking up."
+    "prompt": "A quiet, sincere-looking Galilean man of about thirty with a full dark beard and an open, honest face, seated in the dappled shade of a fig tree with hands folded, looking up.",
+    "image": {
+     "src": "img/life-of-jesus/apostle-bartholomew.webp",
+     "width": 800,
+     "height": 1000
+    }
    },
    {
     "id": "matthew",
@@ -8523,7 +9588,12 @@
      "en": "A well-dressed clerk rising from a tax table, coins left behind.",
      "ru": "Хорошо одетый сборщик, встающий из-за стола; монеты оставлены."
     },
-    "prompt": "A well-dressed Jewish tax official of about thirty-five with a trimmed beard, ink-stained fingers and an astonished, grateful expression, rising from a wooden table with coins, a ledger scroll and a stylus left behind."
+    "prompt": "A well-dressed Jewish tax official of about thirty-five with a trimmed beard, ink-stained fingers and an astonished, grateful expression, rising from a wooden table with coins, a ledger scroll and a stylus left behind.",
+    "image": {
+     "src": "img/life-of-jesus/apostle-matthew.webp",
+     "width": 800,
+     "height": 1000
+    }
    },
    {
     "id": "thomas",
@@ -8588,7 +9658,12 @@
      "en": "A serious man with searching eyes and a hesitant, half-raised hand.",
      "ru": "Серьёзный человек с испытующим взглядом и нерешительно приподнятой рукой."
     },
-    "prompt": "A serious Galilean man of about thirty-five with a dark beard, deep-set searching eyes and a doubtful, questioning expression, one hand half raised as if to touch something, lamplight in a closed room."
+    "prompt": "A serious Galilean man of about thirty-five with a dark beard, deep-set searching eyes and a doubtful, questioning expression, one hand half raised as if to touch something, lamplight in a closed room.",
+    "image": {
+     "src": "img/life-of-jesus/apostle-thomas.webp",
+     "width": 800,
+     "height": 1000
+    }
    },
    {
     "id": "james-less",
@@ -8653,7 +9728,12 @@
      "en": "A small, modest man standing a little behind the others.",
      "ru": "Невысокий скромный человек, стоящий чуть позади остальных."
     },
-    "prompt": "A small, modest Galilean man of about thirty with a short beard and calm, attentive eyes, standing slightly in the background with a travelling staff, half in shadow."
+    "prompt": "A small, modest Galilean man of about thirty with a short beard and calm, attentive eyes, standing slightly in the background with a travelling staff, half in shadow.",
+    "image": {
+     "src": "img/life-of-jesus/apostle-james-less.webp",
+     "width": 800,
+     "height": 1000
+    }
    },
    {
     "id": "thaddaeus",
@@ -8718,7 +9798,12 @@
      "en": "A warm-faced man in mid-life asking a question.",
      "ru": "Мужчина средних лет с добрым лицом, задающий вопрос."
     },
-    "prompt": "A warm-faced Galilean man of about forty with a broad dark beard and kind, puzzled eyes, one hand open as if asking a question, lamplight on a plastered wall behind him."
+    "prompt": "A warm-faced Galilean man of about forty with a broad dark beard and kind, puzzled eyes, one hand open as if asking a question, lamplight on a plastered wall behind him.",
+    "image": {
+     "src": "img/life-of-jesus/apostle-thaddaeus.webp",
+     "width": 800,
+     "height": 1000
+    }
    },
    {
     "id": "simon-zealot",
@@ -8783,7 +9868,12 @@
      "en": "A lean, fierce-eyed man with a short sword-belt laid aside.",
      "ru": "Сухощавый человек с горящим взглядом; снятый пояс для меча лежит рядом."
     },
-    "prompt": "A lean, sinewy Galilean man of about thirty with a sharp dark beard and fierce, burning eyes now softened, a short empty dagger sheath laid on a stone beside him, rocky hills behind."
+    "prompt": "A lean, sinewy Galilean man of about thirty with a sharp dark beard and fierce, burning eyes now softened, a short empty dagger sheath laid on a stone beside him, rocky hills behind.",
+    "image": {
+     "src": "img/life-of-jesus/apostle-simon-zealot.webp",
+     "width": 800,
+     "height": 1000
+    }
    },
    {
     "id": "judas",
@@ -8848,7 +9938,12 @@
      "en": "A capable-looking man with a money bag, eyes turned aside.",
      "ru": "Человек делового вида с денежным мешком, отводящий взгляд."
     },
-    "prompt": "A capable, well-groomed Judean man of about thirty-five with a reddish-brown beard and guarded, calculating eyes turned aside, one hand closed on a leather money bag at his belt, deep shadow behind him."
+    "prompt": "A capable, well-groomed Judean man of about thirty-five with a reddish-brown beard and guarded, calculating eyes turned aside, one hand closed on a leather money bag at his belt, deep shadow behind him.",
+    "image": {
+     "src": "img/life-of-jesus/apostle-judas.webp",
+     "width": 800,
+     "height": 1000
+    }
    }
   ],
   "listsTitle": {
@@ -9629,6 +10724,10 @@
   {
    "en": "The Life of Jesus. Scripture quotations from the King James Version. Ellen G. White’s books are in the public domain. The order of events follows the common harmony of the four Gospels; exact dates are not known.",
    "ru": "Жизнь Иисуса Христа. Библейские цитаты приведены по Синодальному переводу. Книги Эллен Г. Уайт находятся в общественном достоянии. Порядок событий соответствует общепринятому согласованию четырёх Евангелий; точные даты неизвестны."
+  },
+  {
+   "en": "The pictures were made with an AI image generator from the prompts kept with each story. They are illustrations, not records: nobody knows how these people looked, and a picture may not follow the text in every detail. The numbered points follow the Bible.",
+   "ru": "Рисунки созданы с помощью генератора изображений по промптам, которые хранятся при каждом рассказе. Это иллюстрации, а не свидетельства: никто не знает, как выглядели эти люди, и рисунок может не во всём следовать тексту. Пронумерованные пункты следуют Библии."
   }
  ]
 }
