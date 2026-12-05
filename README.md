@@ -236,6 +236,16 @@ Word highlights work in KJV+ as elsewhere, and the words stay tappable.
     - **Why two lists?** The lists side by side, the three explanations Christians have given for their differences (a brother's marriage, as Julius Africanus reported; Luke gives Mary's line; the throne and the family), and what to notice: the three fourteens, the kings passed over, the four women, the second Cainan. The outside links under "Also consulted" are the only ones on the page that leave the site.
     - **In English and Russian.** The Russian text is an AI translation made for the site; names and Bible quotations follow the Synodal translation. The image prompts are in English only.
 
+  - The fifth is **the life of Jesus** (`#/explore/life-of-jesus`), linked from twenty-four chapters of the Gospels and from Acts 1 (the list is in `data/study/explore.json`) and from the introductions to Matthew, Mark, Luke and John.
+    - **Eight parts of His life,** from the birth to the ascension. Choosing one narrows the stories to that part and shows its road on the map; choosing it again shows the whole life. The choice is kept in the URL (`?period=…`).
+    - **The map:** every place the Gospels name as one He visited (36 markers), on the detailed basemap: the page's listing says `"basemap": "detail"`, and `js/main.js` gives such a page `data/geo/basemap.json` in place of the wide one. A place's card has what happened there, the references, and the stories that belong to it. "Jerusalem, close up" zooms far in, to the 11 places in and around the city (`"local": true`), which are a short walk apart; for that the map takes a `maxZoom` of its own (`js/geo/map.js`; twelve stays the default). Four places that Scripture names but does not locate (the wilderness of the temptation, the mount of the sermon, the temple, the upper room) are the page's own, with coordinates in its data (`"own"`), and the page says which markers are traditional. Roads are straight lines between the places named.
+    - **Forty-seven stories,** built like the lineage page: numbered points, the key verse in the translation being read, "What happened", "What it shows", and Ellen G. White's comments with the page of *The Desire of Ages* (the parables: *Christ's Object Lessons*). Every page reference was checked against the site's copy of the book.
+    - **The pictures** (`img/life-of-jesus/`, WebP: the stories 1600 wide with a 480-wide `-thumb` copy for the gallery, the apostles' portraits `apostle-<id>.webp` 800 wide, and `banner.webp` above the title) were supplied by the site's owner, made from the prompts kept in the data. Each story's picture has its numbered points and the full-screen view, as on the lineage page. Where a point names someone or something the picture does not show, its number sits on the nearest thing that fits. To replace a picture, save the new file under the same name, set its `width` and `height` and each point's `"at"` (on a grid 640 wide) in `data/study/explore/life-of-jesus.json`, then run `node tools/build-study.mjs` and `node tools/build-offline.mjs`. A story, apostle or banner without a picture shows a framed slot with the scene and its prompt to copy.
+    - **Everything in order:** a harmony of the four Gospels as a table of 115 events, each with its references by Gospel, its place, the chapter of *The Desire of Ages* that covers it, and a link to its story if it has one.
+    - **The Twelve Apostles:** a card for each (what the Gospels say, what became of him, later tradition marked as tradition, Ellen G. White), and the four lists side by side; `tests/life-of-jesus.test.js` checks their order against the King James text.
+    - **Outside the Bible:** what Tacitus, Pliny, Suetonius, Lucian, Thallus, Josephus, Mara bar Serapion and the Talmud say, each with what it shows and a caution, and five finds of archaeology. Each has one link to the passage or a fuller account; with the sources, these are the only links on the page that leave the site, and only `https` addresses are let through.
+    - **In English and Russian.** The Russian text is an AI translation made for the site; its Bible quotations are in the words of the Synodal translation (every quotation in both languages was checked against the site's texts). Ellen G. White is paraphrased, with the page numbers of the English edition. The image prompts are in English only.
+
 - **Adventist commentary** (`#/commentary`), linked next to Interactive studies on the book list. It holds classic Seventh-day Adventist books that are now in the public domain:
   - Ellen G. White's **Conflict of the Ages**, which retells the Bible story chapter by chapter: *Patriarchs and Prophets* (1890; the 1913 edition), *Prophets and Kings* (1917), *The Desire of Ages* (1898) and *The Acts of the Apostles* (1911).
 
@@ -353,10 +363,10 @@ To add another interface language:
 index.html            App shell: header, settings panel, <main> where views render
 sw.js                 Service worker: the offline copy of the site (file list by tools/build-offline.mjs)
 manifest.webmanifest  The installed app's name, icons and look; icons/ holds the PNG icons
-img/                  Pictures a page shows: daniel-statue/ the statue of Daniel 2, revelation/ the picture plates of the animals of Revelation, feasts/ those of the feasts of the Bible, lineage/ those of the lineage of Jesus
+img/                  Pictures a page shows: daniel-statue/ the statue of Daniel 2, revelation/ the picture plates of the animals of Revelation, feasts/ those of the feasts of the Bible, lineage/ those of the lineage of Jesus, life-of-jesus/ those of the life of Jesus
 css/                  themes.css (colour tokens), base, layout, picker, reader, parallel, translate,
                       search, study, research (the Research panel), pages (study pages, maps),
-                      explore (the statue), revelation (the animals of Revelation), feasts (what the feasts page adds to it), lineage (the family tree, its card and the picture slots), commentary, audio (the player), formatting (a formatted
+                      explore (the statue), revelation (the animals of Revelation), feasts (what the feasts page adds to it), lineage (the family tree, its card and the picture slots), life-of-jesus (the parts of His life, the table of events, the Twelve, the evidence), commentary, audio (the player), formatting (a formatted
                       text's headings, poetry, footnotes), plans (reading plans), topics
 js/
   main.js             Entry point: routes → views, translation choice, keyboard, last-read
@@ -388,7 +398,7 @@ js/
   views/              Book/chapter picker, reader (single + parallel), verse alignment,
                       search page, My Study, Translations page, book introductions, timeline,
                       maps, commentary, reading plans, topics, messages; templates/ holds the study-page building blocks;
-                      explore/ holds the interactive studies (the statue of Daniel 2, the animals of Revelation, the feasts of the Bible with its calendar arithmetic, the lineage of Jesus with its family tree)
+                      explore/ holds the interactive studies (the statue of Daniel 2, the animals of Revelation, the feasts of the Bible with its calendar arithmetic, the lineage of Jesus with its family tree, the life of Jesus with its map, stories and table of events)
 data/                 translations.json + one JSON file per translation; research.json lists the
                       research data: xref/ (cross-references), strongs/ (dictionaries), geo/
                       (places, basemap), study/ (introductions, timeline, maps), commentary/, audio/.
@@ -428,4 +438,5 @@ tests/                node --test suites
 - [x] **Topics:** Torrey's New Topical Textbook (624 topics, 38,571 references) in English and Russian (titles and an AI translation of every statement), a searchable list, topic pages that quote the verses in your translation, and a Topics tab in the Research panel
 - [x] **The feasts of the Bible:** a third interactive study, with fifteen picture plates, Ellen G. White's comments and a feast calendar with a date finder, in English and Russian
 - [x] **The lineage of Jesus:** a fourth interactive study, with the family tree of both Gospel genealogies, sixteen picture plates with Ellen G. White's comments, a map with five journeys, and why the two lists differ, in English and Russian
+- [x] **The life of Jesus:** a fifth interactive study, with a map of every place He visited, forty-seven picture stories with Ellen G. White's comments, a harmony of the four Gospels, the Twelve Apostles and the evidence outside the Bible, in English and Russian
 - [ ] Later: cloud sync

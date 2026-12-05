@@ -44,7 +44,7 @@ import { centerOn, clampView, minZoom, panBy, toBase, toScreen, zoomAround } fro
 
 const SVG = 'http://www.w3.org/2000/svg';
 const MAX_HEIGHT = 0.78; // of the window height, outside full screen
-const MAX_ZOOM = 12;
+const MAX_ZOOM = 12; // unless the map sets its own (map.maxZoom)
 const TAP_REACH = 18; // px: how far from a dot a tap still selects it
 const SETTLE_MS = 140; // after the last move, lay out every name
 const DRAG_START = 3; // px the mouse moves before a press becomes a drag
@@ -65,7 +65,8 @@ let instances = 0; // for ids that are unique on the page
 
 /**
  * @param {object} options
- * @param {object} options.map        one entry of data/study/maps.json (its `places` may include extra ids)
+ * @param {object} options.map        one entry of data/study/maps.json (its `places` may include extra ids;
+ *                                    `maxZoom`: how far it zooms in, for a map with places a short walk apart)
  * @param {object} options.basemap    data/geo/basemap.json
  * @param {object} options.places     data/geo/places.json "places"
  * @param {(place) => string} options.nameOf  a place's name in the interface language
@@ -185,7 +186,7 @@ export function createMapView({ map, basemap, places, nameOf, localize, label, o
     proj = projection(map.bounds, Math.min(width, height / ratio));
     const [W, S, E, N] = basemap.bounds;
     const extent = [proj.x(W), proj.y(N), proj.x(E), proj.y(S)];
-    limits = { width, height, extent, minK: minZoom(extent, width, height, 1), maxK: MAX_ZOOM };
+    limits = { width, height, extent, minK: minZoom(extent, width, height, 1), maxK: map.maxZoom ?? MAX_ZOOM };
     home = centerOn(proj.width / 2, proj.height / 2, 1, limits);
     view = keep ? centerOn(proj.x(keep.lon), proj.y(keep.lat), keep.k, limits) : home;
     keep = null;
