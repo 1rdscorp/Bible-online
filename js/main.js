@@ -453,6 +453,12 @@ async function showExplorePage(route, isCurrent, rerender) {
     mount(renderExploreIndex({ pages }), { title: t('explore.title'), preserve: rerender });
     return;
   }
+  // A page that has moved (the statue of Daniel 2 is now part of the Book of Daniel) opens at its new address, with its query.
+  const moved = pages.find((page) => page.was?.includes(route.pageId));
+  if (moved) {
+    navigate(exploreHref(moved.id, new URLSearchParams(route.params).toString()), { replace: true });
+    return;
+  }
   const entry = pages.find((page) => page.id === route.pageId);
   const render = EXPLORE_VIEWS[route.pageId];
   if (!entry || !render) {
@@ -478,6 +484,7 @@ async function showExplorePage(route, isCurrent, rerender) {
     partId: route.params.part ?? null,
     params: route.params,
     readingId: route.params.reading ?? null,
+    rerender,
     passageText,
     // Keep the choice in the URL (for sharing) without a history entry per click.
     onChange: (state) => replaceHash(exploreHref(entry.id, new URLSearchParams(Object.entries(state).filter(([, value]) => value)).toString())),
@@ -487,7 +494,7 @@ async function showExplorePage(route, isCurrent, rerender) {
   mount(view.element, { title: localizeText(data.title), preserve: rerender });
 }
 
-/** Under a chapter, links to the interactive studies about it (Daniel 2: the statue). */
+/** Under a chapter, links to the interactive studies about it (any chapter of Daniel: the Book of Daniel). */
 async function addExploreLinks(view, book, chapter) {
   let pages;
   try {

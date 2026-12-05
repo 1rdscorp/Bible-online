@@ -201,8 +201,9 @@ describe('explore pages (data/study/explore.json)', () => {
     assert.deepEqual(problems, []);
   });
 
+  // The statue is a section of the Book of Daniel page; tests/daniel.test.js checks the rest of that page.
   test('the statue of Daniel 2: parts, both readings, kingdoms, map, timeline, evidence, notes', () => {
-    const statue = readJson('data/study/explore/daniel-statue.json');
+    const statue = readJson('data/study/explore/daniel.json');
     const problems = [];
     const readings = statue.readings.map((reading) => reading.id);
     assert.deepEqual(readings, ['traditional', 'scholarly']);
@@ -226,9 +227,14 @@ describe('explore pages (data/study/explore.json)', () => {
 
     problems.push(...plain(statue.title, 'title'), ...plain(statue.eyebrow, 'eyebrow'), ...rich(statue.summary, 'summary'), ...refProblems(statue.passage, 'passage'));
     for (const reading of statue.readings) problems.push(...plain(reading.title, `reading ${reading.id}`), ...rich(reading.note, `reading ${reading.id}.note`));
-    problems.push(...rich(statue.stage.start, 'stage.start'), ...plain(statue.stage.figure, 'stage.figure'));
-    if (!/^img\/[a-z0-9-]+\/[a-z0-9-]+\.webp$/.test(statue.stage.image?.src ?? '')) problems.push('stage.image: a WebP in img/');
-    if (!(statue.stage.crop?.length === 4)) problems.push('stage.crop: [x, y, width, height]');
+    problems.push(...rich(statue.stage.start, 'stage.start'), ...plain(statue.statue.title, 'statue.title'), ...rich(statue.statue.intro, 'statue.intro'));
+    // Two pictures: the statue standing, and the stone striking it.
+    const pictures = statue.stage.pictures.map((picture) => picture.id);
+    assert.deepEqual(pictures, ['statue', 'stone']);
+    for (const picture of statue.stage.pictures) {
+      problems.push(...plain(picture.label, `stage.pictures.${picture.id}.label`));
+      if (!/^img\/[a-z0-9-]+\/[a-z0-9-]+\.webp$/.test(picture.image?.src ?? '') || !(picture.image.width > 0 && picture.image.height > 0)) problems.push(`stage.pictures.${picture.id}: a WebP in img/, with its size`);
+    }
 
     const evidenceIds = new Set(statue.evidence.items.map((item) => item.id));
     const checkKingdom = (part, kingdom, label) => {
@@ -250,7 +256,13 @@ describe('explore pages (data/study/explore.json)', () => {
       for (const key of ['title', 'short', 'label', 'refs']) problems.push(...plain(part[key], `${part.id}.${key}`));
       if (!['gold', 'silver', 'bronze', 'iron', 'mix', 'stone'].includes(part.metal)) problems.push(`${part.id}: unknown metal ${part.metal}`);
       if (!part.verses?.length) problems.push(`${part.id}: no verses`);
-      if (!(Array.isArray(part.at) && part.at.length === 2 && part.at.every(Number.isFinite))) problems.push(`${part.id}: its number's place on the picture, "at": [x, y]`);
+      // The part's number on each picture that shows it: "at": { statue: [x, y], stone: [x, y] }, in the picture's own pixels.
+      const shownOn = Object.keys(part.at ?? {});
+      if (!shownOn.length || shownOn.some((id) => !pictures.includes(id))) problems.push(`${part.id}: "at" names the pictures that show it`);
+      for (const picture of statue.stage.pictures) {
+        const at = part.at?.[picture.id];
+        if (at && !(at.length === 2 && at[0] > 0 && at[0] < picture.image.width && at[1] > 0 && at[1] < picture.image.height)) problems.push(`${part.id}: its number is off the ${picture.id} picture`);
+      }
       for (const ref of part.verses ?? []) problems.push(...refProblems(ref, `${part.id}.verses`));
       if (part.kingdom) checkKingdom(part, part.kingdom, part.id);
       else for (const reading of readings) part.kingdoms?.[reading] ? checkKingdom(part, part.kingdoms[reading], `${part.id}.${reading}`) : problems.push(`${part.id}: no kingdom for ${reading}`);

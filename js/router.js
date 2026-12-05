@@ -20,7 +20,7 @@
  *   #/maps        maps      the list of maps
  *   #/maps/paul   maps      one map (route.mapId = "paul")
  *   #/explore     explore   interactive studies
- *   #/explore/daniel-statue  explore  one of them (route.pageId)
+ *   #/explore/daniel         explore  one of them (route.pageId)
  *   #/commentary  commentary  the commentary library
  *   #/commentary/desire-of-ages     commentary  one book's chapters (route.workId)
  *   #/commentary/desire-of-ages/4   commentary  one chapter (route.partId)

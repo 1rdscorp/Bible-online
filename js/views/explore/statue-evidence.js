@@ -1,5 +1,5 @@
 /**
- * The statue page's "What survives": tablets, cylinders, scrolls and early
+ * "What survives" on the Book of Daniel page: tablets, cylinders, scrolls and early
  * readers that bear on Daniel 2, as cards filtered by kingdom, each tagged
  * with what it does for the chapter (confirms a detail, adds context, an
  * open question, an early reading). Content: the page data's `evidence`.

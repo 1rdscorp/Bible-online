@@ -1,6 +1,6 @@
 /**
- * The statue page's timeline (#/explore/daniel-statue): one row per part of
- * the statue, a bar for the kingdom it stands for in the chosen reading,
+ * The statue's timeline on the Book of Daniel page (#/explore/daniel): one
+ * row per part of the statue, a bar for the kingdom it stands for in the chosen reading,
  * a row of markers for events, and the events listed below with filters.
  *
  * Selecting a bar opens that part; a marker scrolls to its event in the

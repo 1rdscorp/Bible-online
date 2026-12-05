@@ -1,29 +1,28 @@
 /**
- * #/explore/daniel-statue: the statue of Nebuchadnezzar's dream (Daniel 2).
+ * The statue of Nebuchadnezzar's dream (Daniel 2): a section of the Book of
+ * Daniel page (#/explore/daniel; js/views/explore/daniel.js lays the page
+ * out and owns the URL).
  *
- * At the top, a picture of the statue on a glazed-brick wall (as on
- * Babylon's Ishtar Gate) stays in view beside the selected part's dossier.
- * The picture's parts are numbered, 1 to 6, as are the parts listed beside
- * it, the way the animals of Revelation are; choosing a number or a part
- * opens its dossier: its verses (in the translation being read), the
- * kingdom it stands for in the chosen reading, facts and figures, the
- * kingdom on the map, the material, where readers differ, and the evidence
- * for it. The picture opens full screen, the whole of it, where choosing a
- * number shows what's behind it (js/ui/picture-viewer.js). Below: a
- * timeline whose bars move with the reading, the evidence that survives,
- * research notes, the chapters to read, sources.
+ * Two of the book's pictures carry the study: the statue standing (parts 1
+ * to 5) and the stone striking its feet (part 6). The parts are numbered on
+ * the picture and listed beside it, the way the animals of Revelation are;
+ * choosing a number or a part opens its dossier: its verses (in the
+ * translation being read), the kingdom it stands for in the chosen reading,
+ * facts and figures, the kingdom on the map, the material, where readers
+ * differ, and the evidence for it. The pictures open full screen
+ * (js/ui/picture-viewer.js). The page puts the timeline, whose bars move
+ * with the reading, and the evidence that survives further down.
  *
  * Two readings are offered, because the text names only the first kingdom:
  * the Roman sequence (Babylon, Medo-Persia, Greece, Rome; reading id
  * "traditional") and the Greek sequence (Babylon, Media, Persia, Greece;
- * "scholarly"). Content: data/study/explore/daniel-statue.json, whose rich
- * text links every verse it cites. ?part=…&reading=… keep the choice in
- * the URL.
+ * "scholarly"). Content: data/study/explore/daniel.json (readings, stage,
+ * parts, regions, landmarks, timeline, evidence), whose rich text links
+ * every verse it cites.
  */
 import { chapterTitle, t } from '../../i18n.js';
 import { createMapView } from '../../geo/map.js';
 import { formatRef, parseRef } from '../../research/refs.js';
-import { pageHref, PAGES } from '../../router.js';
 import { el } from '../../ui/dom.js';
 import { fullScreenButton, numberPins, openPictureViewer, pictureSvg } from '../../ui/picture-viewer.js';
 import { localize, placeName } from '../maps.js';
@@ -65,16 +64,12 @@ export function regionMetals(part, kingdom) {
 }
 
 /**
- * Tops for the buttons beside the figure (px): each as level with its part
- * as it can be (`centers`), moved down just enough to clear the one above,
- * then up again where they would run past the bottom (`total`). Long names
- * (Russian, a phone) need it: the legs and the feet are close together.
+ * The picture that shows a part: the one on screen if the part is on it
+ * (`keep`, a picture's id), otherwise the first that has it. The statue's
+ * parts are on both pictures; the stone only on the second.
  */
-export function railLayout(centers, heights, total, gap = 4) {
-  const tops = centers.map((center, i) => center - heights[i] / 2);
-  for (let i = 0; i < tops.length; i += 1) tops[i] = Math.max(tops[i], i === 0 ? 0 : tops[i - 1] + heights[i - 1] + gap);
-  for (let i = tops.length - 1; i >= 0; i -= 1) tops[i] = Math.min(tops[i], i === tops.length - 1 ? total - heights[i] : tops[i + 1] - gap - heights[i]);
-  return tops.map((top) => Math.max(0, top));
+export function pictureFor(stage, part, keep = null) {
+  return stage.pictures.find((picture) => picture.id === keep && part.at[picture.id]) ?? stage.pictures.find((picture) => part.at[picture.id]) ?? stage.pictures[0];
 }
 
 /** "2:32", "2:37–38": a reference without the book's name. */
@@ -90,12 +85,15 @@ export function shortRef(ref) {
  * @param {object} options.basemap     the wide basemap
  * @param {string} options.partId
  * @param {string} options.readingId
- * @param {(state: { part, reading }) => void} options.onChange  to keep the URL in step
+ * @param {() => void} options.onChange  a part or a reading was chosen (the page keeps the URL in step from state())
  * @param {(ref) => Promise<{ text, lang, name }|null>} options.passageText
+ * @returns {{ study: HTMLElement, timeline: object, evidence: object, state: () => { part, reading }, destroy: () => void }}
  */
-export function renderDanielStatue({ data, places, basemap, partId, readingId, onChange, passageText }) {
+export function createStatueStudy({ data, places, basemap, partId, readingId, onChange, passageText }) {
   let part = data.parts.find((p) => p.id === partId) ?? data.parts[0];
   let reading = data.readings.some((r) => r.id === readingId) ? readingId : data.readings[0].id;
+  let shown = pictureFor(data.stage, part); // the picture on the page
+  let pins = null;
 
   // The map's places: the Bible's, plus historical sites from this page.
   const mapPlaces = { ...places };
@@ -103,52 +101,38 @@ export function renderDanielStatue({ data, places, basemap, partId, readingId, o
     mapPlaces[id] = { name: landmark.name.en, ru: landmark.name.ru, lon: landmark.lon, lat: landmark.lat, type: 'landmark', score: 500, verses: [], note: landmark.note };
   }
 
-  /* -------- the stage: the picture of the statue, its numbered parts -------- */
+  /* -------- the stage: the picture, its numbered parts, the parts beside it -------- */
 
-  // The picture, in its own pixels; the stage shows the crop round the statue and the stone.
-  const { image, crop } = data.stage;
-  const pictureLabel = localize(data.stage.figure);
-  const points = () => data.parts.map((p) => ({ at: p.at, title: localize(p.title) }));
-  const picture = pictureSvg({ image, view: crop, className: 'statue', label: pictureLabel });
-  picture.style.aspectRatio = `${crop[2]} / ${crop[3]}`;
-  const pins = numberPins(picture, points(), { onChoose: (n) => choose(data.parts[n - 1].id) });
-  const caption = el('p', { class: 'statue-caption' }, richHtml(localize(data.stage.start)));
-  const railButtons = new Map();
-  // Each part's button beside the picture sits level with its number.
-  const levelOf = (p) => (((p.at[1] - crop[1]) / crop[3]) * 100).toFixed(1);
+  // A part keeps its number on both pictures: the stone picture shows all six, the statue the first five.
+  const partsOn = (picture) => data.parts.filter((p) => p.at[picture.id]);
+  const pointsOn = (picture) => partsOn(picture).map((p) => ({ at: p.at[picture.id], title: localize(p.title) }));
+  const frame = el('div', { class: 'dn-statue-picture' });
 
-  function railButton(p) {
-    const button = el(
-      'button',
-      { type: 'button', class: 'statue-rail-button', 'data-metal': p.metal, 'aria-pressed': 'false' },
-      el('span', { class: 'statue-rail-number', 'aria-hidden': 'true' }, String(data.parts.indexOf(p) + 1)),
-      el('span', { class: 'statue-rail-part' }, localize(p.label)),
-      el('span', { class: 'statue-rail-kingdom' }),
-    );
-    button.addEventListener('click', () => choose(p.id));
-    railButtons.set(p.id, button);
-    return button;
+  function drawPicture() {
+    pins?.destroy();
+    const svg = pictureSvg({ image: shown.image, className: 'dn-statue-svg', label: localize(shown.label) });
+    frame.style.aspectRatio = `${shown.image.width} / ${shown.image.height}`;
+    pins = numberPins(svg, pointsOn(shown), { onChoose: (n) => choose(partsOn(shown)[n - 1].id, { keepPicture: true }) });
+    frame.replaceChildren(svg, fullScreenButton(openFullScreen));
   }
 
-  const rail = el(
-    'ul',
-    { class: 'statue-rail', role: 'list', 'aria-label': t('statue.parts') },
-    data.parts.filter((p) => p.id !== 'stone').map((p) => el('li', { style: `top:${levelOf(p)}%`, 'data-at': levelOf(p) }, railButton(p))),
+  const partButtons = new Map();
+  const partList = el(
+    'ol',
+    { class: 'dn-parts', 'aria-label': t('statue.parts') },
+    data.parts.map((p, index) => {
+      const button = el(
+        'button',
+        { type: 'button', class: 'dn-part', 'data-metal': p.metal, 'aria-pressed': 'false' },
+        el('span', { class: 'dn-part-number', 'aria-hidden': 'true' }, String(index + 1)),
+        el('span', { class: 'dn-part-label' }, localize(p.label)),
+        el('span', { class: 'dn-part-kingdom' }),
+      );
+      button.addEventListener('click', () => choose(p.id));
+      partButtons.set(p.id, button);
+      return el('li', {}, button);
+    }),
   );
-  // Lay the buttons out again when the picture's size or their names change.
-  function layoutRail() {
-    const height = rail.clientHeight;
-    if (!height) return;
-    const items = [...rail.children];
-    const tops = railLayout(items.map((li) => (Number(li.dataset.at) / 100) * height), items.map((li) => li.offsetHeight), height);
-    items.forEach((li, i) => {
-      li.style.top = `${tops[i].toFixed(1)}px`;
-      li.classList.add('is-placed');
-    });
-  }
-  const railObserver = typeof ResizeObserver === 'function' ? new ResizeObserver(() => layoutRail()) : null;
-  railObserver?.observe(rail);
-  const stoneButton = railButton(data.parts.find((p) => p.id === 'stone'));
 
   /** What's behind a number in full screen: the part's verses, its kingdom, the kingdom in brief. */
   function partInfo(p) {
@@ -160,29 +144,39 @@ export function renderDanielStatue({ data, places, basemap, partId, readingId, o
     ];
   }
 
+  /** Both pictures full screen, one after the other; the page follows the picture and the part last seen. */
   function openFullScreen() {
+    const { pictures } = data.stage;
     openPictureViewer({
-      title: localize(data.title),
-      label: pictureLabel,
-      image,
-      points: points(),
-      selected: data.parts.indexOf(part) + 1,
-      info: (n) => partInfo(data.parts[n - 1]),
-      onSelect: (n) => choose(data.parts[n - 1].id),
+      pictures: pictures.map((picture) => {
+        const on = partsOn(picture);
+        return {
+          title: localize(data.statue.title),
+          label: localize(picture.label),
+          image: picture.image,
+          points: pointsOn(picture),
+          selected: on.indexOf(part) + 1 || on.length,
+          info: (n) => partInfo(on[n - 1]),
+          onSelect: (n) => {
+            shown = picture;
+            choose(on[n - 1].id, { keepPicture: true });
+          },
+        };
+      }),
+      index: pictures.indexOf(shown),
+      onPicture: (i) => {
+        shown = pictures[i];
+        // A part the new picture doesn't show (the stone, on the first) gives way to the last it does.
+        choose((part.at[shown.id] ? part : partsOn(shown).at(-1)).id, { keepPicture: true });
+      },
     });
   }
 
   const stage = el(
     'div',
-    { class: 'statue-stage' },
-    el(
-      'div',
-      { class: 'statue-stage-inner' },
-      caption,
-      el('div', { class: 'statue-figure-row' }, el('div', { class: 'statue-picture' }, picture, fullScreenButton(openFullScreen)), rail),
-      el('div', { class: 'statue-stage-foot' }, stoneButton),
-    ),
-    frieze(),
+    { class: 'dn-statue-stage' },
+    el('figure', { class: 'dn-statue-figure' }, frame, el('figcaption', { class: 'dn-statue-caption' }, richHtml(localize(data.stage.start)))),
+    partList,
   );
 
   /* -------- the title and the reading switch -------- */
@@ -207,15 +201,6 @@ export function renderDanielStatue({ data, places, basemap, partId, readingId, o
       }),
     ),
     readingNote,
-  );
-
-  const mast = el(
-    'header',
-    { class: 'statue-mast' },
-    el('p', { class: 'statue-eyebrow' }, localize(data.eyebrow)),
-    el('h1', { class: 'view-title', id: 'view-title', tabindex: '-1' }, localize(data.title)),
-    el('p', { class: 'statue-lede' }, richHtml(localize(data.summary))),
-    readingSwitch,
   );
 
   /* -------- the map, kept while the dossier changes around it -------- */
@@ -367,82 +352,29 @@ export function renderDanielStatue({ data, places, basemap, partId, readingId, o
     renderMap(kingdom);
   }
 
-  /* -------- the sections below -------- */
+  /* -------- the timeline, and the study as the page places it -------- */
 
   const timeline = createStatueTimeline({ timeline: data.timeline, parts: data.parts, kingdomOf, onSelect: (id) => choose(id, { reveal: true }) });
-
-  const band = (id, title, intro, ...content) =>
-    el(
-      'section',
-      { class: 'statue-band', 'aria-labelledby': id },
-      el('h2', { id, tabindex: '-1' }, title),
-      intro && el('p', { class: 'statue-intro' }, richHtml(localize(intro))),
-      ...content,
-    );
-
-  const notes = el(
-    'div',
-    { class: 'statue-notes' },
-    data.notes.items.map((note, index) =>
-      el('details', { open: index === 0 }, el('summary', {}, el('h3', {}, localize(note.title))), el('div', { class: 'statue-note-body' }, richHtml(localize(note.body)))),
-    ),
-  );
-
-  const readList = el(
-    'ul',
-    { class: 'statue-read' },
-    [
-      [data.passage, t('statue.readDream')],
-      ['DAN 7:1-28', t('statue.readBeasts')],
-      ['DAN 8:1-27', t('statue.readRamGoat')],
-      ['DAN 11:1-45', t('statue.readKings')],
-    ].map(([text, about]) => el('li', {}, el('a', { href: verseHref(text) }, refLabel(parseRef(text))), ' — ', about)),
-  );
-
-  const sources = el(
-    'div',
-    { class: 'statue-sources' },
-    data.sources.groups.map((group) => el('section', {}, el('h3', {}, localize(group.title)), el('ul', { role: 'list' }, group.items.map((item) => el('li', {}, richHtml(localize(item))))))),
-  );
-
-  const jumps = [
-    ['statue-top', t('statue.jumpStatue')],
-    ['statue-timeline', t('statue.jumpTimeline')],
-    ['statue-evidence', t('statue.jumpEvidence')],
-    ['statue-research', t('statue.jumpResearch')],
-    ['statue-read', t('statue.jumpRead')],
-    ['statue-sources', t('statue.jumpSources')],
-  ];
-
-  const element = el(
-    'article',
-    { class: 'page statue-page', 'aria-labelledby': 'view-title' },
-    el(
-      'div',
-      { class: 'statue-topbar' },
-      el('p', { class: 'back' }, el('a', { class: 'back-link', href: pageHref(PAGES.explore) }, el('span', { 'aria-hidden': 'true' }, '←'), t('explore.back'))),
-      el('nav', { class: 'statue-jump', 'aria-label': t('page.onThisPage') }, el('ul', { role: 'list' }, jumps.map(([id, label]) => el('li', {}, el('a', { href: `#${id}`, 'data-jump': id }, label))))),
-    ),
-    el('section', { class: 'statue-hero', id: 'statue-top', tabindex: '-1', 'aria-labelledby': 'view-title' }, stage, mast, dossier),
-    band('statue-timeline', localize(data.timeline.title), data.timeline.intro, timeline.gantt, timeline.tools, timeline.list),
-    band('statue-evidence', localize(data.evidence.title), data.evidence.intro, evidence.tools, evidence.grid),
-    band('statue-research', localize(data.notes.title), data.notes.intro, notes),
-    band('statue-read', t('statue.read'), null, readList),
-    band('statue-sources', localize(data.sources.title), data.sources.intro, sources),
-    el('footer', { class: 'statue-footer' }, data.footer.map((paragraph) => el('p', {}, richHtml(localize(paragraph)))), el('p', {}, t('statue.mapCredits'))),
-  );
+  const study = el('div', { class: 'dn-statue' }, readingSwitch, stage, dossier);
 
   /* -------- choosing a part or a reading -------- */
 
   /**
    * @param {string} id
-   * @param {{ reveal?: boolean }} [options]  reveal: bring the dossier into
-   *   view and focus its title (chosen from the timeline or the pager)
+   * @param {{ reveal?: boolean, keepPicture?: boolean }} [options]  reveal:
+   *   bring the dossier into view and focus its title (chosen from the
+   *   timeline or the pager); keepPicture: stay on the picture on screen if
+   *   the part is on it (chosen by its number there)
    */
-  function choose(id, { reveal = false } = {}) {
+  function choose(id, { reveal = false, keepPicture = false } = {}) {
     const next = data.parts.find((p) => p.id === id);
     if (!next) return;
     part = next;
+    const picture = pictureFor(data.stage, part, keepPicture ? shown.id : null);
+    if (picture !== shown) {
+      shown = picture;
+      drawPicture();
+    }
     update();
     if (reveal) {
       const title = dossier.querySelector('#statue-part-title');
@@ -452,45 +384,29 @@ export function renderDanielStatue({ data, places, basemap, partId, readingId, o
   }
 
   function update() {
-    onChange({ part: part.id, reading });
-    pins.select(data.parts.indexOf(part) + 1);
-    for (const [id, button] of railButtons) {
+    pins.select(partsOn(shown).indexOf(part) + 1);
+    for (const [id, button] of partButtons) {
       button.setAttribute('aria-pressed', String(id === part.id));
-      button.querySelector('.statue-rail-kingdom').textContent = localize(kingdomOf(data.parts.find((p) => p.id === id), reading).rail);
+      button.querySelector('.dn-part-kingdom').textContent = localize(kingdomOf(data.parts.find((p) => p.id === id), reading).rail);
     }
-    layoutRail();
     for (const [id, button] of readingButtons) button.setAttribute('aria-pressed', String(id === reading));
     readingNote.replaceChildren(richHtml(localize(data.readings.find((r) => r.id === reading).note)));
     renderDossier();
     timeline.update({ reading, part: part.id });
+    onChange();
   }
 
+  drawPicture();
   update();
 
   return {
-    element,
+    study,
+    timeline,
+    evidence,
+    state: () => ({ part: part.id, reading }),
     destroy() {
-      railObserver?.disconnect();
-      pins.destroy();
+      pins?.destroy();
       map.destroy();
     },
   };
-}
-
-/** The band of rosettes under the stage, as on the Ishtar Gate. */
-function frieze() {
-  const SVG = 'http://www.w3.org/2000/svg';
-  const node = (name, attrs = {}, ...children) => {
-    const n = document.createElementNS(SVG, name);
-    for (const [key, value] of Object.entries(attrs)) n.setAttribute(key, String(value));
-    n.append(...children);
-    return n;
-  };
-  const petals = [0, 45, 90, 135, 180, 225, 270, 315].map((angle) => node('ellipse', { rx: 1.9, ry: 4.3, cy: -4.4, transform: `rotate(${angle})` }));
-  return node(
-    'svg',
-    { class: 'statue-frieze', viewBox: '0 0 400 22', preserveAspectRatio: 'xMidYMid slice', 'aria-hidden': 'true', focusable: 'false' },
-    node('defs', {}, node('pattern', { id: 'statue-rosette', width: 27, height: 22, patternUnits: 'userSpaceOnUse' }, node('g', { transform: 'translate(13.5 11)', fill: '#f1ecdc' }, ...petals, node('circle', { r: 2.5, fill: '#e2b33c' })))),
-    node('rect', { width: 400, height: 22, fill: 'url(#statue-rosette)' }),
-  );
 }
